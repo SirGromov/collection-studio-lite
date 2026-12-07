@@ -1,0 +1,1 @@
+"""Окна Collection Studio Lite."""

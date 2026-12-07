@@ -1,0 +1,157 @@
+### ФАЙЛ СО ВСЕМИ SNBT (тэгами), КОТОРЫЕ
+### ГЕНЕРИРУЮТСЯ ПРОГРАММОЙ. ПЛЕЙСХОЛДЕРЫ
+### РАБОТАЮТ ТОЛЬКО В РАМКАХ ОДНОЙ ОПЦИИ.
+### ИНЫЕ ПЛЕЙСХОЛДЕРЫ ПРОЧИТАНЫ НЕ БУДУТ
+### И ОСТАНУТСЯ ПРИ КОМПИЛЯЦИИ!!!!!!!!
+
+### ГЛАВНЫЕ ТЭГИ
+### Плейсхолдеры: %TAGS%                - Массив тэгов предмета
+###               %MASTER_TAG%          - Master-тэг предмета
+###               %VANILLA_ID%          - Vanilla ID предмета
+###               %VANILLA_VAR%         - Vanilla Var предмета
+###               %BUKKIT_ID%           - Bukkit ID предмета
+###               %BUKKIT_VAR%          - Bukkit Var предмета
+###               %ITEM_AMOUNT%         - Количество предмета
+###               %CONTENT_NAME%        - Имя предмета (ключ сообщения с заменой :)
+###               %CONTENT_ENCHANTS%    - Массив Bukkit-зачарований предмета
+###               %ITEM_SNBT%           - SNBT-тэг предмета
+###               %ENCRYPTED_TAGS%      - Base64 зашифрованный NBT-тэг
+###               %ENCRYPTED_ICON_TAGS% - Base64 зашифрованные NBT-тэг иконки
+nbt_decorator: '{"": %MASTER_TAG%}'
+master_tag: "{%TAGS%}"
+tags_separator: ","
+item_content_string: "%BUKKIT_ID%:%BUKKIT_VAR%:%ITEM_AMOUNT%:%CONTENT_NAME%:none:%CONTENT_ENCHANTS%:tags=%ENCRYPTED_TAGS%"
+item_icon_plain_string: "%BUKKIT_ID%:%BUKKIT_VAR%:1"
+item_icon_advanced_string: "%BUKKIT_ID%:%BUKKIT_VAR%:1:none:none:none:tags=%ENCRYPTED_ICON_TAGS%"
+author_tag: 'author:"%AUTHOR%"'
+boss_item_nbt: '{Count:%ITEM_AMOUNT%b,id:"minecraft:%VANILLA_ID%",Damage:%VANILLA_VAR%b,tag:%ITEM_SNBT%}'
+
+### ТЭГ ОТОБРАЖЕНИЯ
+### Плейсхолдеры: %NAME%  - Имя предмета (ключ сообщения)
+###               %COLOR% - Цвет кожаной брони (при наличии)
+display_name: 'display:{Name:"%NAME%"}'
+display_color: 'display:{color:%COLOR%}'
+display_name_color: 'display:{Name:"%NAME%",color:%COLOR%}'
+
+### ТЭГ АУКЦИОНА
+### Плейсхолдеры: %COLLECTION_NAME%  - Имя коллекции
+###               %COLLECTION_YEAR%  - Год коллекции
+###               %ITEM_CONTENT_KEY% - Ключ контента предмета
+###               %ITEM_RARITY%      - Редкость предмета
+###               %ITEM_IS_RERUN%    - Есть ли Rerun-обозначение
+content_tag: 'collection:{name:"%COLLECTION_NAME%",year:%COLLECTION_YEAR%,content:"%ITEM_CONTENT_KEY%",rarity:"%ITEM_RARITY%"}'
+content_tag_rerun: 'collection:{name:"%COLLECTION_NAME%",year:%COLLECTION_YEAR%,content:"%ITEM_CONTENT_KEY%",rarity:"%ITEM_RARITY%",rerun_mark:"%ITEM_IS_RERUN%"}'
+
+### ЗАЧАРОВАНИЯ
+### Плейсхолдеры: %ENCHANTS%          - Массив зачарований
+###               %ENCHANT_ID%        - ID зачарования
+###               %ENCHANT_LVL%       - Уровень зачарования
+###               %ENCHANT_BUKKIT_ID% - Bukkit ID зачарования
+enchants: 'ench:[%ENCHANTS%]'
+enchants_separator: ','
+enchant: '{id:%ENCHANT_ID%,lvl:%ENCHANT_LVL%}'
+content_enchant: '%ENCHANT_BUKKIT_ID%*%ENCHANT_LVL%'
+enchants_content_separator: ','
+
+### АТРИБУТЫ
+### Плейсхолдеры: %ATTRIBUTES%          - Массив атрибутов
+###               %ATTRIBUTE_NAME%      - Имя атрибута (ID)
+###               %ATTRIBUTE_SLOT%      - Слот атрибута
+###               %ATTRIBUTE_AMOUNT%    - Число атрибута
+###               %ATTRIBUTE_OPERATION% - Операция с числом
+###               %RANDOM_UUID%         - Случайно генерируемый UUID
+attributes: 'AttributeModifiers:[%ATTRIBUTES%]'
+attributes_separator: ','
+attribute: '{AttributeName:%ATTRIBUTE_NAME%,Name:%ATTRIBUTE_NAME%,Slot:%ATTRIBUTE_SLOT%,Amount:%ATTRIBUTE_AMOUNT%,Operation:%ATTRIBUTE_OPERATION%,UUIDMost:%RANDOM_UUID_MOST%,UUIDLeast:%RANDOM_UUID_LEAST%}'
+
+### СПРЯТАТЬ ПОМЕТКИ
+### Плейсхолдеры: %HIDE% - Скрытые пометки
+hide_flags: 'HideFlags:%HIDE%'
+hide_enchants: 1
+hide_attributes: 2
+hide_information: 32
+
+### ЭФФЕКТЫ
+### Плейсхолдеры: %EFFECTS%         - Массив эффектов
+###               %COLOR%           - Цвет зелья (при наличии)
+###               %EFFECT_ID%       - ID эффекта
+###               %EFFECT_LVL%      - Уровень эффекта
+###               %EFFECT_DURATION% - Длительность эффекта
+effects: 'Potion:"minecraft:water",CustomPotionEffects:[%EFFECTS%]'
+effects_color: 'Potion:"minecraft:water",CustomPotionEffects:[%EFFECTS%],CustomPotionColor:%COLOR%'
+effects_separator: ','
+effects_plain: 'Potion:"minecraft:water"'
+effect: '{Id:%EFFECT_ID%,Amplifier:%EFFECT_LVL%,Duration:%EFFECT_DURATION%}'
+
+### ТЭГИ СУЩНОСТИ
+### Плейсхолдеры: %ENTITY_TAGS%       - Массив тэгов сущности
+###               %ENTITY_ID%         - ID сущности
+###               %ENTITY_NAME%       - Имя сущности
+###               %ENTITY_ATTRIBUTES% - Массив атрибутов сущности
+###               %ATTRIBUTE_NAME%    - Имя атрибута
+###               %ATTRIBUTE_AMOUNT%  - Число атрибута
+###               %ENTITY_HEALTH%     - Здоровье сущности
+###               %EFFECTS%           - Массив эффектов сущности
+entity_tags: 'EntityTag:{%ENTITY_TAGS%}'
+entity_tags_separator: ','
+entity_type: 'id:"minecraft:%ENTITY_ID%"'
+entity_name: 'CustomName:"%ENTITY_NAME%",CustomNameVisible:1'
+entity_attributes: 'Attributes:[%ENTITY_ATTRIBUTES%]'
+entity_attributes_separator: ','
+entity_attribute: '{Name:"%ATTRIBUTE_NAME%",Base:%ATTRIBUTE_AMOUNT%}'
+entity_health: 'Health:%ENTITY_HEALTH%'
+boss_tag: 'PersistenceRequired:1'
+entity_effects: 'ActiveEffects:[%EFFECTS%]'
+
+hand_items_prefiller: ',HandItems:[{},{}]'
+armor_items_prefiller: ',ArmorItems:[{},{},{},{}]'
+hand_chances_prefiller: ',HandDropChances:[0.1f,0.1f]'
+armor_chances_prefiller: ',ArmorDropChances:[0.1f,0.1f,0.1f,0.1f]'
+equipment_prefiller: ',HandItems:[{},{}],ArmorItems:[{},{},{},{}]'
+chances_prefiller: ',HandDropChances:[0.1f,0.1f],ArmorDropChances:[0.1f,0.1f,0.1f,0.1f]'
+
+default_drop_chance: '0.1'
+default_item_nbt: '{}'
+
+hand_items: ',HandItems:[%MAINHAND_ITEM_NBT%,%OFFHAND_ITEM_NBT%]'
+armor_items: ',ArmorItems:[%FEET_ITEM_NBT%,%LEGS_ITEM_NBT%,%CHEST_ITEM_NBT%,%HEAD_ITEM_NBT%]'
+equipment: ',HandItems:[%MAINHAND_ITEM_NBT%,%OFFHAND_ITEM_NBT%],ArmorItems:[%FEET_ITEM_NBT%,%LEGS_ITEM_NBT%,%CHEST_ITEM_NBT%,%HEAD_ITEM_NBT%]'
+
+hand_chances: ',HandDropChances:[%MAINHAND_ITEM_CHANCE%,%OFFHAND_ITEM_CHANCE%]'
+armor_chances: ',ArmorDropChances:[%FEET_ITEM_CHANCE%,%LEGS_ITEM_CHANCE%,%CHEST_ITEM_CHANCE%,%HEAD_ITEM_CHANCE%]'
+chances: ',HandDropChances:[%MAINHAND_ITEM_CHANCE%,%OFFHAND_ITEM_CHANCE%],ArmorDropChances:[%FEET_ITEM_CHANCE%,%LEGS_ITEM_CHANCE%,%CHEST_ITEM_CHANCE%,%HEAD_ITEM_CHANCE%]'
+
+additional_unbreaking: ',Unbreakable:1}}'
+
+### ТЭГИ КНИГИ
+### Плейсхолдеры: %BOOK_AUTHOR%     - Автор книги
+###               %BOOK_GENERATION% - Поколение книги
+###               %BOOK_PAGES%      - Массив страниц книги
+###               %PAGE_TEXT%       - Текст страницы книги
+book_tags: 'title:"what are you doing here",author:"%BOOK_AUTHOR%",generation:%BOOK_GENERATION%,pages:[%BOOK_PAGES%]'
+book_page: '"{\"text\":\"%PAGE_TEXT%\"}"'
+book_pages_separator: ','
+
+### НЕГЕНЕРИРУЕМЫЕ ТЭГИ
+skull_nbt_start: 'SkullOwner'
+banner_nbt_start: 'BlockEntityTag'
+firework_nbt_start: 'Fireworks'
+
+### КАСТОМНЫЕ ТЭГИ
+### Плейсхолдеры: %CUSTOM_TAGS%         - Массив кастомных тэгов
+###               %ITEM_QUALITY%        - Качество предмета
+###               %ITEM_DIGGING_RADIUS% - Радиус копания предмета
+custom_tags: 'CustomTag:{%CUSTOM_TAGS%}'
+custom_tags_separator: ','
+quality_tag: 'survival-item-quality:%ITEM_QUALITY%'
+radius_tag: 'DiggingRadius:%ITEM_DIGGING_RADIUS%'
+battlepass_tag: 'survival-battlepass-item:"true"'
+
+### ТРЕБОВАНИЯ
+### Плейсхолдеры: %REQUIREMENTS%     - Массив требований предмета
+###               %ITEM_CONTENT_KEY% - Ключ контента предмета
+###               %REQUIREMENT_LVL%  - Уровень требования
+###               %REQUIREMENT_NAME% - Скилл требования
+requirements: 'skills:{list:[%REQUIREMENTS%],content_key:"%ITEM_CONTENT_KEY%"}'
+requirements_separator: ','
+requirement: '{level:%REQUIREMENT_LVL%,key:"%REQUIREMENT_NAME%"}'

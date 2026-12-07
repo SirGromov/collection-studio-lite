@@ -1,0 +1,11 @@
+nice_attribute_splitter:  '§8 |'
+plain_rerun_mark: Ⓡ
+colored_rerun_mark:  §aⓇ
+rarity: '§7Редкость:'
+drop: '§7Выпадает из:'
+quality: '§7Качество:'
+quality_star: ⭐
+requirements: '§7Требуемые навыки:'
+requirement_start: §f-
+requirement_lvl:  " §fуровень"
+boss_disclaimer: '§4§lВНИМАНИЕ! ДАННОЕ ЯП ПРИЗОВЁТ\n§4§lОЧЕНЬ СИЛЬНОГО МОБА! ТЩАТЕЛЬНО\n§4§lПРИГОТОВЬТЕСЬ ПЕРЕД ТЕМ, КАК\n§4§lЕГО ПРИЗЫВАТЬ!'

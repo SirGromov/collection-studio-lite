@@ -1,0 +1,53 @@
+### ТОЛЬКО ДЛЯ 1.12
+### перевод: bukkit_id
+
+### Чары брони
+защита: protection_environmental
+огнеупорность: protection_fire
+невесомость: protection_fall
+взрывоустойчивость: protection_explosions
+защита от снарядов: protection_projectile
+подводное дыхание: oxygen
+подводник: water_worker
+шипы: thorns
+подводная ходьба: depth_strider
+ледоход: frost_walker
+
+### Чары оружия
+острота: damage_all
+небесная кара: damage_undead
+бич членистоногих: damage_arthropods
+гибель насекомых: damage_arthropods
+отдача: knockback
+заговор огня: fire_aspect
+добыча: loot_bonus_mobs
+разящий клинок: sweeping_edge
+
+### Чары инструмента
+эффективность: dig_speed
+эффект: dig_speed
+шёлковое касание: silk_touch
+шелковое касание: silk_touch
+удача: loot_bonus_blocks
+
+### Чары лука
+сила: arrow_damage
+откидывание: arrow_knockback
+горящая стрела: arrow_fire
+воспламенение: arrow_fire
+бесконечность: arrow_infinite
+
+### Чары удочки
+везучий рыбак: luck
+морская удача: luck
+приманка: lure
+
+### Общие чары
+прочность: durability
+починка: mending
+проклятие утраты: vanishing_curse
+проклятие несъёмности: binding_curse
+проклятие несъемности: binding_curse
+проклятье утраты: vanishing_curse
+проклятье несъёмности: binding_curse
+проклятье несъемности: binding_curse

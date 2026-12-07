@@ -1,0 +1,91 @@
+### ТОЛЬКО ДЛЯ 1.21
+### перевод: bukkit_id
+
+### Чары брони
+защита: protection
+огнеупорность: fire_protection
+невесомость: feather_falling
+взрывоустойчивость: blast_protection
+защита от снарядов: projectile_protection
+подводное дыхание: respiration
+подводник: aqua_affinity
+шипы: thorns
+подводная ходьба: depth_strider
+ледоход: frost_walker
+скорость души: soul_speed
+проворство: swift_sneak
+
+### Чары оружия
+острота: sharpness
+небесная кара: smite
+бич членистоногих: bane_of_arthropods
+гибель насекомых: bane_of_arthropods
+отдача: knockback
+заговор огня: fire_aspect
+добыча: looting
+разящий клинок: sweeping_edge
+
+### Чары инструмента
+эффективность: efficiency
+эффект: efficiency
+шёлковое касание: silk_touch
+шелковое касание: silk_touch
+удача: fortune
+
+### Чары лука
+сила: power
+откидывание: punch
+горящая стрела: flame
+воспламенение: flame
+бесконечность: infinity
+
+### Чары трезубца
+пронзатель: impaling
+верность: loyalty
+громовержец: channeling
+тягун: riptide
+
+### Чары арбалета
+пронзающая стрела: piercing
+быстрая зарядка: quick_charge
+быстрая перезарядка: quick_charge
+тройной выстрел: multishot
+
+### Чары удочки
+везучий рыбак: luck_of_the_sea
+морская удача: luck_of_the_sea
+приманка: lure
+
+### Чары булавы
+плотность: density
+прорыв: breach
+разрыв: breach
+пробитие: breach
+порыв ветра: wind_burst
+зарят ветра: wind_burst
+
+### Чары копья
+выпад: lunge
+рывок: lunge
+
+### Общие чары
+прочность: unbreaking
+починка: mending
+проклятие утраты: vanishing_curse
+проклятие несъёмности: binding_curse
+проклятие несъемности: binding_curse
+проклятье утраты: vanishing_curse
+проклятье несъёмности: binding_curse
+проклятье несъемности: binding_curse
+
+### Кастомные чары
+автоплавка: auto_melting
+магнетизм: telepathy
+паутина: web
+ступор: stupor
+вампиризм: vampirism
+подрывник: bomber
+дровосек: lumber
+прыгун: jumper
+расщепление: splitting
+опытный: experienced

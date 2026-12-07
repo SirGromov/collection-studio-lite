@@ -1,0 +1,40 @@
+boss_item_rarity:
+- boss_item
+
+data_values_versions:
+- "12"
+always_hide_attributes:
+- 16sb
+- 21sbr
+hide_dye_blacklist:
+- "12"
+
+gradient_versions:
+- 16sb
+- 16sv
+- 21sv
+- 21sbc
+- 21sbr
+rerun_versions:
+- "12"
+- 21sbc
+custom_attribute_whitelist:
+- "12"
+- 21sbc
+requirement_whitelist:
+- 16sb
+- 21sbr
+attribute_icons_whitelist:
+- 16sb
+- 21sbr
+survival_custom_ench_blacklist:
+- "12"
+- 16sb
+- 21sbc
+- 21sbr
+custom_tags_whitelist:
+- 16sv
+- 21sv
+remove_boss_equip_health:
+- 16sb
+- 21sbr

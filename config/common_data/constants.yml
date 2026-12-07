@@ -1,0 +1,448 @@
+shardite_buy_multiplier: 10
+shardite_rerun_multiplier: 0.5
+forbidden_equivalent: ['boss_item', 'bundle_item']
+breakable:
+- leather_helmet
+- leather_chestplate
+- leather_leggings
+- leather_boots
+- iron_helmet
+- iron_chestplate
+- iron_leggings
+- iron_boots
+- chainmail_helmet
+- chainmail_chestplate
+- chainmail_leggings
+- chainmail_boots
+- copper_helmet
+- copper_chestplate
+- copper_leggings
+- copper_boots
+- golden_helmet
+- golden_chestplate
+- golden_leggings
+- golden_boots
+- diamond_helmet
+- diamond_chestplate
+- diamond_leggings
+- diamond_boots
+- netherite_helmet
+- netherite_chestplate
+- netherite_leggings
+- netherite_boots
+- wooden_sword
+- wooden_pickaxe
+- wooden_axe
+- wooden_shovel
+- wooden_hoe
+- wooden_spear
+- stone_sword
+- stone_pickaxe
+- stone_axe
+- stone_shovel
+- stone_hoe
+- stone_spear
+- iron_sword
+- iron_pickaxe
+- iron_axe
+- iron_shovel
+- iron_hoe
+- iron_spear
+- copper_sword
+- copper_pickaxe
+- copper_axe
+- copper_shovel
+- copper_hoe
+- copper_spear
+- golden_sword
+- golden_pickaxe
+- golden_axe
+- golden_shovel
+- golden_hoe
+- golden_spear
+- diamond_sword
+- diamond_pickaxe
+- diamond_axe
+- diamond_shovel
+- diamond_hoe
+- diamond_spear
+- netherite_sword
+- netherite_pickaxe
+- netherite_axe
+- netherite_shovel
+- netherite_hoe
+- netherite_spear
+- turtle_shell
+- turtle_helmet
+- bow
+- shield
+- crossbow
+- trident
+- mace
+- brush
+- carrot_on_a_stick
+- warped_fungus_on_a_stick
+chances:
+  basic: '100'
+  fakeUncommon: '100'
+  uncommon: '60'
+  fakeEpic: '60'
+  epic: '25'
+  fakeExotic: '25'
+  exotic: '15'
+  fakeLegendary: '10'
+  legendary: '6'
+  forbidden: '3'
+  forbidden_epic: '1'
+modern_chances:
+  basic:
+    base_weight: 390
+    luck_influence: -7
+  uncommon:
+    base_weight: 250
+    luck_influence: -5
+  epic:
+    base_weight: 170
+    luck_influence: -3
+  exotic:
+    base_weight: 110
+    luck_influence: 2
+  legendary:
+    base_weight: 60
+    luck_influence: 3
+  forbidden:
+    base_weight: 20
+    luck_influence: 3
+colorable:
+- potion
+- splash_potion
+- lingering_potion
+- tipped_arrow
+- leather_helmet
+- leather_chestplate
+- leather_leggings
+- leather_boots
+- wolf_armor
+color_code_signs: ['&', '{', '§']
+custom_enchs:
+- 'автоплавка'
+- 'магнетизм'
+- 'паутина'
+- 'ступор'
+- 'вампиризм'
+- 'подрывник'
+- 'дровосек'
+- 'прыгун'
+- 'расщепление'
+- 'опытный'
+potions:
+- potion
+- splash_potion
+- lingering_potion
+- tipped_arrow
+ranged_mobs: ['skeleton', 'stray', 'llama', 'pillager', 'guardian', 'elder_guardian', 'evoker', 'witch', 'piglin', 'ghast', 'blaze']
+ranged_weapons: ['bow', 'crossbow']
+rarity_names:
+  common: Обычная
+  uncommon: Редкая
+  epic: Эпическая
+  exotic: Мифическая
+  legendary: Легендарная
+  forbidden: Запрещённая
+  boss_item: Предмет из босса
+  bundle_item: Предмет из набора
+requirement_attributes:
+  'generic.attack_damage': 'Алхимик'
+  'generic.armor': 'Чародей'
+  'generic.movement_speed': 'Дровосек'
+  'generic.max_health': 'Фермер'
+  'generic.luck': 'Рыбак'
+requirement_rankings:
+  'common': [0, 0, 0, 0, 0, 0, 0]
+  'uncommon': [3, 0, 0, 0, 0, 0, 0]
+  'epic': [5, 4, 0, 0, 0, 0, 0]
+  'exotic': [10, 8, 8, 0, 0, 0, 0]
+  'legendary': [18, 14, 14, 0, 0, 0, 0]
+  'forbidden': [25, 19, 19, 13, 0, 0, 0]
+  'boss_item': [30, 23, 23, 15, 15, 15, 15]
+  'bundle_item': [20, 10, 10, 10, 0, 0, 0]
+skill_names:
+  'дровосек': 'woodcutter'
+  'воин': 'combat'
+  'фермер': 'farming'
+  'шахтёр': 'mining'
+  'шахтер': 'mining'
+  'чародей': 'enchanting'
+  'алхимик': 'alchemist'
+  'рыбак': 'fishing'
+slot_names:
+  mainhand: 'Когда в ведущей руке: '
+  offhand: 'Когда во второй руке: '
+  head: 'Когда надето на голову: '
+  chest: 'Когда надето: '
+  legs: 'Когда надето на ноги: '
+  feet: 'Когда обуто: '
+symbol_whitelist: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', 'а', 'б', 'в', 'г', 'д', 'е', 'ж', 'з', 'и', 'й', 'к', 'л', 'м', 'н', 'о', 'п', 'р', 'с', 'т', 'у', 'ф', 'х', 'ц', 'ч', 'ш', 'щ', 'ъ', 'ы', 'ь', 'э', 'ю', 'я', 'ё', '_', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+unstackable:
+- leather_helmet
+- leather_chestplate
+- leather_leggings
+- leather_boots
+- iron_helmet
+- iron_chestplate
+- iron_leggings
+- iron_boots
+- chainmail_helmet
+- chainmail_chestplate
+- chainmail_leggings
+- chainmail_boots
+- copper_helmet
+- copper_chestplate
+- copper_leggings
+- copper_boots
+- golden_helmet
+- golden_chestplate
+- golden_leggings
+- golden_boots
+- diamond_helmet
+- diamond_chestplate
+- diamond_leggings
+- diamond_boots
+- netherite_helmet
+- netherite_chestplate
+- netherite_leggings
+- netherite_boots
+- wooden_sword
+- wooden_pickaxe
+- wooden_axe
+- wooden_shovel
+- wooden_hoe
+- wooden_spear
+- stone_sword
+- stone_pickaxe
+- stone_axe
+- stone_shovel
+- stone_hoe
+- stone_spear
+- iron_sword
+- iron_pickaxe
+- iron_axe
+- iron_shovel
+- iron_hoe
+- iron_spear
+- copper_sword
+- copper_pickaxe
+- copper_axe
+- copper_shovel
+- copper_hoe
+- copper_spear
+- golden_sword
+- golden_pickaxe
+- golden_axe
+- golden_shovel
+- golden_hoe
+- golden_spear
+- diamond_sword
+- diamond_pickaxe
+- diamond_axe
+- diamond_shovel
+- diamond_hoe
+- diamond_spear
+- netherite_sword
+- netherite_pickaxe
+- netherite_axe
+- netherite_shovel
+- netherite_hoe
+- netherite_spear
+- turtle_shell
+- turtle_helmet
+- bow
+- shield
+- crossbow
+- trident
+- mace
+- brush
+- carrot_on_a_stick
+- warped_fungus_on_a_stick
+- leather_horse_armor
+- iron_horse_armor
+- iron_nautilus_armor
+- golden_horse_armor
+- golden_nautilus_armor
+- diamond_horse_armor
+- diamond_nautilus_armor
+- netherite_horse_armor
+- netherite_nautilus_armor
+- copper_nautilus_armor
+- bundle
+- shulker_box
+- spyglass
+- goat_horn
+- potion
+- splash_potion
+- lingering_potion
+- boat
+- oak_boat
+- spruce_boat
+- birch_boat
+- jungle_boat
+- acacia_boat
+- dark_oak_boat
+- cherry_boat
+- pale_oak_boat
+- mangrove_boat
+- bamboo_raft
+- oak_chest_boat
+- spruce_chest_boat
+- birch_chest_boat
+- jungle_chest_boat
+- acacia_chest_boat
+- dark_oak_chest_boat
+- cherry_chest_boat
+- pale_oak_chest_boat
+- mangrove_chest_boat
+- bamboo_chest_raft
+- minecart
+- chest_minecart
+- furnace_minecart
+- tnt_minecart
+- hopper_minecart
+- fishing_rod
+- water_bucket
+- lava_bucket
+- milk_bucket
+- powder_snow_bucket
+- totem_of_undying
+- elytra
+- shears
+- flint_and_steel
+- cake
+- mushroom_stew
+- rabbit_stew
+- beetroot_soup
+- saddle
+- enchanted_book
+- writeable_book
+- filled_map
+- bed
+- record_13
+- record_cat
+- record_blocks
+- record_chrip
+- record_far
+- record_mall
+- record_mellohi
+- record_stal
+- record_strad
+- record_ward
+- record_wait
+- record_11
+- music_disc_13
+- music_disc_cat
+- music_disc_blocks
+- music_disc_chrip
+- music_disc_far
+- music_disc_mall
+- music_disc_mellohi
+- music_disc_stal
+- music_disc_strad
+- music_disc_ward
+- music_disc_wait
+- music_disc_11
+- music_disc_pigstep
+- music_disc_otherside
+- music_disc_5
+- music_disc_relic
+- music_disc_creator
+- music_disc_creator_music_box
+- music_disc_precipice
+- music_disc_lava_chicken
+- music_disc_tears
+- white_bed
+- white_shulker_box
+- white_harness
+- white_bundle
+- orange_bed
+- orange_shulker_box
+- orange_harness
+- orange_bundle
+- magenta_bed
+- magenta_shulker_box
+- magenta_harness
+- magenta_bundle
+- light_blue_bed
+- light_blue_shulker_box
+- light_blue_harness
+- light_blue_bundle
+- yellow_bed
+- yellow_shulker_box
+- yellow_harness
+- yellow_bundle
+- lime_bed
+- lime_shulker_box
+- lime_harness
+- lime_bundle
+- pink_bed
+- pink_shulker_box
+- pink_harness
+- pink_bundle
+- gray_bed
+- gray_shulker_box
+- gray_harness
+- gray_bundle
+- light_gray_bed
+- light_gray_shulker_box
+- light_gray_harness
+- light_gray_bundle
+- cyan_bed
+- cyan_shulker_box
+- cyan_harness
+- cyan_bundle
+- purple_bed
+- purple_shulker_box
+- purple_harness
+- purple_bundle
+- blue_bed
+- blue_shulker_box
+- blue_harness
+- blue_bundle
+- brown_bed
+- brown_shulker_box
+- brown_harness
+- brown_bundle
+- green_bed
+- green_shulker_box
+- green_harness
+- green_bundle
+- red_bed
+- red_shulker_box
+- red_harness
+- red_bundle
+- black_bed
+- black_shulker_box
+- black_harness
+- black_bundle
+- suspicious_stew
+- pufferfish_bucket
+- salmon_bucket
+- cod_bucket
+- tropical_fish_bucket
+- axolotl_bucket
+- tadpole_bucket
+- flower_banner_pattern
+- creeper_banner_pattern
+- skull_banner_pattern
+- mojang_banner_pattern
+- globe_banner_pattern
+- piglin_banner_pattern
+- flow_banner_pattern
+- guster_banner_pattern
+- field_masoned_banner_pattern
+- bordure_indented_banner_pattern
+quality_multipliers:
+  5: 1
+  4: 0.85
+  3: 0.775
+  2: 0.7375
+  1: 0.71875
+  0: 1

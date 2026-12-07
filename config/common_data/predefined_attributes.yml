@@ -1,0 +1,656 @@
+"12":
+  meta_type: dynamic
+  rarity_mapping: [ meta, forbidden, legendary, exotic, epic, uncommon, common ]
+  rarity_multipliers: [ 1, 0.95, 0.85, 0.7, 0.5, 0.4, 0.2 ]
+  permutation:
+    generic.attackdamage: 20
+    generic.armor: 30
+    generic.armortoughness: 20
+    generic.maxhealth: 20
+    generic.luck: 10
+    generic.movementspeed: 0.1
+    generic.attackspeed: 0.1
+  predefined:
+    mainhand-generic.attackspeed-add_value: [1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6]
+    any-generic.attackspeed-add_value: [0.1, 0.07, 0.05, 0, 0, 0, 0]
+    offhand-generic.attackspeed-add_multiplied_base: [0.1, 0.05, 0.025, 0, 0, 0, 0]
+    any-generic.attackspeed-add_multiplied_base: [0.07, 0.05, 0.025, 0, 0, 0, 0]
+    any-armor-add_multiplied_base: [0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05]
+    any-generic.armortoughness-add_multiplied_base: [0.2, 0.15, 0.1, 0.075, 0.05, 0, 0]
+    any-generic.maxhealth-add_multiplied_base: [0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05]
+    any-generic.movementspeed-add_value: [0.03, 0.03, 0.01, 0, 0, 0, 0]
+    any-generic.movementspeed-add_multiplied_base: [0.5, 0.5, 0.3, 0.15, 0.075, 0.05, 0.05]
+    any-generic.luck-add_value: [5, 4, 2, 1, 1, 0, 0]
+    any-generic.luck-add_multiplied_base: [0.7, 0.5, 0.25, 0.15, 0.1, 0.05, 0.05]
+  mainhand:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 31.5+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attackdamage-add_multiplied_base:
+      type: formula
+      formula: (35+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+  offhand:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 10+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (75+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+  head:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 13+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attackdamage-add_multiplied_base:
+      type: formula
+      formula: (0+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 6.45+0.15*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (6.45+0.15*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 0.9+0.15*(math.floor((%meta%-2)/2)+1)
+  chest:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 13+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attackdamage-add_multiplied_base:
+      type: formula
+      formula: (25+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 12.9+0.3*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (12.9+0.3*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 1.8+0.3*(math.floor((%meta%-2)/2)+1)
+  legs:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 7+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attackdamage-add_multiplied_base:
+      type: formula
+      formula: (45+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 10.75+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (10.75+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 1.5+0.25*(math.floor((%meta%-2)/2)+1)
+  feet:
+    generic.attackdamage-add_value:
+      type: formula
+      formula: 8+0.65*(math.floor((%meta%-1)/2)+1)
+    generic.attackdamage-add_multiplied_base:
+      type: formula
+      formula: (50+2.5*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    generic.armortoughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    generic.maxhealth-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+21sbc:
+  meta_type: dynamic
+  rarity_mapping: [ meta, forbidden, legendary, exotic, epic, uncommon, common ]
+  rarity_multipliers: [ 1, 0.95, 0.85, 0.7, 0.5, 0.4, 0.2 ]
+  permutation:
+    attack_damage: 20
+    armor: 30
+    armor_toughness: 20
+    max_health: 20
+    luck: 10
+    movement_speed: 0.1
+    attack_speed: 0.1
+  predefined:
+    mainhand-attack_speed-add_value: [ 1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6 ]
+    any-attack_speed-add_value: [ 0.1, 0.07, 0.05, 0, 0, 0, 0 ]
+    offhand-attack_speed-add_multiplied_base: [ 0.1, 0.05, 0.025, 0, 0, 0, 0 ]
+    any-attack_speed-add_multiplied_base: [ 0.07, 0.05, 0.025, 0, 0, 0, 0 ]
+    any-armor-add_multiplied_base: [ 0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05 ]
+    any-armor_toughness-add_multiplied_base: [ 0.2, 0.15, 0.1, 0.075, 0.05, 0, 0 ]
+    any-max_health-add_multiplied_base: [ 0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05 ]
+    any-movement_speed-add_value: [ 0.03, 0.03, 0.01, 0, 0, 0, 0 ]
+    any-movement_speed-add_multiplied_base: [ 0.5, 0.5, 0.3, 0.15, 0.075, 0.05, 0.05 ]
+    any-luck-add_value: [ 5, 4, 2, 1, 1, 0, 0 ]
+    any-luck-add_multiplied_base: [ 0.7, 0.5, 0.25, 0.15, 0.1, 0.05, 0.05 ]
+  mainhand:
+    attack_damage-add_value:
+      type: formula
+      formula: 31.5+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (35+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+  offhand:
+    attack_damage-add_value:
+      type: formula
+      formula: 10+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (75+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+  head:
+    attack_damage-add_value:
+      type: formula
+      formula: 13+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 6.45+0.15*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (6.45+0.15*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 0.9+0.15*(math.floor((%meta%-2)/2)+1)
+  chest:
+    attack_damage-add_value:
+      type: formula
+      formula: 13+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (25+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 12.9+0.3*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (12.9+0.3*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 1.8+0.3*(math.floor((%meta%-2)/2)+1)
+  legs:
+    attack_damage-add_value:
+      type: formula
+      formula: 7+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (45+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 10.75+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (10.75+0.25*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 1.5+0.25*(math.floor((%meta%-2)/2)+1)
+  feet:
+    attack_damage-add_value:
+      type: formula
+      formula: 8+0.65*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (50+2.5*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 4.3+0.1*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: (4.3+0.1*(math.floor((%meta%-1)/2)+1))/4
+    max_health-add_value:
+      type: formula
+      formula: 0.6+0.1*(math.floor((%meta%-2)/2)+1)
+16sb:
+  meta_type: dynamic
+  rarity_mapping: [ meta, forbidden, legendary, exotic, epic, uncommon, common ]
+  rarity_multipliers: [ 1, 0.95, 0.85, 0.7, 0.5, 0.4, 0.2 ]
+  permutation:
+    generic.attack_damage: 20
+    generic.armor: 30
+    generic.armor_toughness: 20
+    generic.max_health: 20
+    generic.luck: 10
+    generic.movement_speed: 0.1
+    generic.attack_speed: 0.1
+  predefined:
+    mainhand-generic.attack_speed-add_value: [ 1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6 ]
+    any-generic.attack_speed-add_value: [ 0.05, 0.03, 0.02, 0, 0, 0, 0 ]
+    offhand-generic.attack_speed-add_multiplied_base: [ 0.1, 0.05, 0.025, 0, 0, 0, 0 ]
+    any-generic.attack_speed-add_multiplied_base: [ 0.05, 0.025, 0, 0, 0, 0, 0 ]
+    any-generic.armor_toughness-add_multiplied_base: [ 0.1, 0.075, 0.05, 0.025, 0, 0, 0 ]
+    any-generic.max_health-add_multiplied_base: [ 0.15, 0.10, 0.075, 0.05, 0.05, 0.025, 0 ]
+    any-generic.movement_speed-add_value: [ 0.03, 0.02, 0.01, 0, 0, 0, 0 ]
+    any-generic.movement_speed-add_multiplied_base: [ 0.2, 0.15, 0.1, 0.075, 0.05, 0.025, 0 ]
+    any-generic.luck-add_value: [ 3, 2, 2, 1, 1, 0, 0 ]
+    any-generic.luck-add_multiplied_base: [ 0.1, 0.075, 0.05, 0.03, 0.02, 0.01, 0 ]
+  mainhand:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 13+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (3+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  offhand:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (3+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  head:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (3+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  chest:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 8+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (8+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  legs:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 6+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (6+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  feet:
+    generic.attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    generic.attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    generic.armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    generic.armor_toughness-add_value:
+      type: formula
+      formula: (3+0.25*(math.floor((%meta%-1)/2)+1))/4
+    generic.max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+21sbr:
+  meta_type: dynamic
+  rarity_mapping: [ meta, forbidden, legendary, exotic, epic, uncommon, common ]
+  rarity_multipliers: [ 1, 0.95, 0.85, 0.7, 0.5, 0.4, 0.2 ]
+  permutation:
+    attack_damage: 20
+    armor: 30
+    armor_toughness: 20
+    max_health: 20
+    luck: 10
+    movement_speed: 0.1
+    attack_speed: 0.1
+  predefined:
+    mainhand-attack_speed-add_value: [ 1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6 ]
+    any-attack_speed-add_value: [ 0.05, 0.03, 0.02, 0, 0, 0, 0 ]
+    offhand-attack_speed-add_multiplied_base: [ 0.1, 0.05, 0.025, 0, 0, 0, 0 ]
+    any-attack_speed-add_multiplied_base: [ 0.05, 0.025, 0, 0, 0, 0, 0 ]
+    any-armor_toughness-add_multiplied_base: [ 0.1, 0.075, 0.05, 0.025, 0, 0, 0 ]
+    any-max_health-add_multiplied_base: [ 0.15, 0.10, 0.075, 0.05, 0.05, 0.025, 0 ]
+    any-movement_speed-add_value: [ 0.03, 0.02, 0.01, 0, 0, 0, 0 ]
+    any-movement_speed-add_multiplied_base: [ 0.2, 0.15, 0.1, 0.075, 0.05, 0.025, 0 ]
+    any-luck-add_value: [ 3, 2, 2, 1, 1, 0, 0 ]
+    any-luck-add_multiplied_base: [ 0.1, 0.075, 0.05, 0.03, 0.02, 0.01, 0 ]
+  mainhand:
+    attack_damage-add_value:
+      type: formula
+      formula: 13+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 0.75+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  offhand:
+    attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 0.75+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  head:
+    attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 0.75+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  chest:
+    attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 8+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 2+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  legs:
+    attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 6+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 1.5+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+  feet:
+    attack_damage-add_value:
+      type: formula
+      formula: 0+0.5*(math.floor((%meta%-1)/2)+1)
+    attack_damage-add_multiplied_base:
+      type: formula
+      formula: (0+2*(math.floor((%meta%-2)/2)+1))/100
+    armor-add_value:
+      type: formula
+      formula: 3+0.25*(math.floor((%meta%-1)/2)+1)
+    armor_toughness-add_value:
+      type: formula
+      formula: 0.75+0.0625*(math.floor((%meta%-1)/2)+1)
+    max_health-add_value:
+      type: formula
+      formula: 0+0.25*(math.floor((%meta%-2)/2)+1)
+16sv:
+  meta_type: fixed
+  rarity_mapping: [meta, forbidden, legendary, exotic, epic, uncommon, common]
+  rarity_multipliers: [1, 0.7, 0.5, 0.4, 0.3, 0.2, 0.1]
+  permutation:
+    generic.attack_damage: 20
+    generic.armor: 30
+    generic.armor_toughness: 20
+    generic.max_health: 20
+    generic.luck: 10
+    generic.movement_speed: 0.1
+    generic.attack_speed: 0.1
+  predefined:
+    mainhand-generic.attack_speed-add_value: [1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6]
+    any-generic.attack_speed-add_value: [0.1, 0.07, 0.05, 0, 0, 0, 0]
+    offhand-generic.attack_speed-add_multiplied_base: [0.1, 0.07, 0.05, 0.04, 0.03, 0.02, 0.01]
+    any-generic.attack_speed-add_multiplied_base: [0.05, 0.05, 0.025, 0, 0, 0, 0]
+    any-generic.armor_toughness-add_multiplied_base: [0.2, 0.15, 0.1, 0.075, 0.05, 0, 0]
+    any-generic.max_health-add_multiplied_base: [0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05]
+    any-generic.movement_speed-add_value: [0.03, 0.03, 0.02, 0.01, 0, 0, 0]
+    any-generic.movement_speed-add_multiplied_base: [0.5, 0.4, 0.3, 0.25, 0.1, 0.05, 0]
+    any-generic.luck-add_value: [6, 5, 4, 3, 2, 1.5, 1]
+    any-generic.luck-add_multiplied_base: [0.7, 0.6, 0.4, 0.3, 0.25, 0.1, 0.05]
+  mainhand:
+    generic.attack_damage-add_value: [11, 17, 19.4, 21.8, 24.2]
+    generic.attack_damage-add_multiplied_base: [0, 0.035, 0.0575, 0.08, 0.1025]
+    generic.armor-add_value: [1, 2, 2.5, 3, 3.5]
+    generic.armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    generic.max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  offhand:
+    generic.attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    generic.attack_damage-add_multiplied_base: [0, 0.245, 0.4025, 0.56, 0.7175]
+    generic.armor-add_value: [1, 2, 2.5, 3, 3.5]
+    generic.armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    generic.max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  head:
+    generic.attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    generic.attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    generic.armor-add_value: [2.4, 4.8, 6, 7.2, 8.4]
+    generic.armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    generic.max_health-add_value: [0, 1.2, 2.4, 3.6, 4.8]
+  chest:
+    generic.attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    generic.attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    generic.armor-add_value: [8, 16, 20, 24, 28]
+    generic.armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    generic.max_health-add_value: [0, 4, 8, 12, 16]
+  legs:
+    generic.attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    generic.attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    generic.armor-add_value: [5.6, 11.2, 14, 16.8, 19.6]
+    generic.armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    generic.max_health-add_value: [0, 2.8, 5.6, 8.4, 11.2]
+  feet:
+    generic.attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    generic.attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    generic.armor-add_value: [2, 4, 5, 6, 7]
+    generic.armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    generic.max_health-add_value: [0, 1, 2, 3, 4]
+21sv:
+  meta_type: fixed
+  rarity_mapping: [meta, forbidden, legendary, exotic, epic, uncommon, common]
+  rarity_multipliers: [1, 0.7, 0.5, 0.4, 0.3, 0.2, 0.1]
+  permutation:
+    attack_damage: 20
+    armor: 30
+    armor_toughness: 20
+    max_health: 20
+    luck: 10
+    movement_speed: 0.1
+    attack_speed: 0.1
+  predefined:
+    mainhand-attack_speed-add_value: [1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6]
+    any-attack_speed-add_value: [0.1, 0.07, 0.05, 0, 0, 0, 0]
+    offhand-attack_speed-add_multiplied_base: [0.1, 0.07, 0.05, 0.04, 0.03, 0.02, 0.01]
+    any-attack_speed-add_multiplied_base: [0.05, 0.05, 0.025, 0, 0, 0, 0]
+    any-armor_toughness-add_multiplied_base: [0.2, 0.15, 0.1, 0.075, 0.05, 0, 0]
+    any-max_health-add_multiplied_base: [0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05]
+    any-movement_speed-add_value: [0.03, 0.03, 0.02, 0.01, 0, 0, 0]
+    any-movement_speed-add_multiplied_base: [0.5, 0.4, 0.3, 0.25, 0.1, 0.05, 0]
+    any-luck-add_value: [6, 5, 4, 3, 2, 1.5, 1]
+    any-luck-add_multiplied_base: [0.7, 0.6, 0.4, 0.3, 0.25, 0.1, 0.05]
+  mainhand:
+    attack_damage-add_value: [11, 17, 19.4, 21.8, 24.2]
+    attack_damage-add_multiplied_base: [0, 0.035, 0.0575, 0.08, 0.1025]
+    armor-add_value: [1, 2, 2.5, 3, 3.5]
+    armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  offhand:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.245, 0.4025, 0.56, 0.7175]
+    armor-add_value: [1, 2, 2.5, 3, 3.5]
+    armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  head:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [2.4, 4.8, 6, 7.2, 8.4]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 1.2, 2.4, 3.6, 4.8]
+  chest:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [8, 16, 20, 24, 28]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 4, 8, 12, 16]
+  legs:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [5.6, 11.2, 14, 16.8, 19.6]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 2.8, 5.6, 8.4, 11.2]
+  feet:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [2, 4, 5, 6, 7]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 1, 2, 3, 4]
+
+21anc:
+  meta_type: fixed
+  rarity_mapping: [meta, forbidden, legendary, exotic, epic, uncommon, common]
+  rarity_multipliers: [1, 0.7, 0.5, 0.4, 0.3, 0.2, 0.1]
+  permutation:
+    attack_damage: 20
+    armor: 30
+    armor_toughness: 20
+    max_health: 20
+    luck: 10
+    movement_speed: 0.1
+    attack_speed: 0.1
+  predefined:
+    mainhand-attack_speed-add_value: [1.8, 1.7, 1.7, 1.6, 1.6, 1.6, 1.6]
+    any-attack_speed-add_value: [0.1, 0.07, 0.05, 0, 0, 0, 0]
+    offhand-attack_speed-add_multiplied_base: [0.1, 0.07, 0.05, 0.04, 0.03, 0.02, 0.01]
+    any-attack_speed-add_multiplied_base: [0.05, 0.05, 0.025, 0, 0, 0, 0]
+    any-armor_toughness-add_multiplied_base: [0.2, 0.15, 0.1, 0.075, 0.05, 0, 0]
+    any-max_health-add_multiplied_base: [0.25, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05]
+    any-movement_speed-add_value: [0.03, 0.03, 0.02, 0.01, 0, 0, 0]
+    any-movement_speed-add_multiplied_base: [0.5, 0.4, 0.3, 0.25, 0.1, 0.05, 0]
+    any-luck-add_value: [6, 5, 4, 3, 2, 1.5, 1]
+    any-luck-add_multiplied_base: [0.7, 0.6, 0.4, 0.3, 0.25, 0.1, 0.05]
+  mainhand:
+    attack_damage-add_value: [11, 17, 19.4, 21.8, 24.2]
+    attack_damage-add_multiplied_base: [0, 0.035, 0.0575, 0.08, 0.1025]
+    armor-add_value: [1, 2, 2.5, 3, 3.5]
+    armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  offhand:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.245, 0.4025, 0.56, 0.7175]
+    armor-add_value: [1, 2, 2.5, 3, 3.5]
+    armor_toughness-add_value: [1.2, 1.4, 1.6, 1.8, 2]
+    max_health-add_value: [0, 0.5, 1, 1.5, 2]
+  head:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [2.4, 4.8, 6, 7.2, 8.4]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 1.2, 2.4, 3.6, 4.8]
+  chest:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [8, 16, 20, 24, 28]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 4, 8, 12, 16]
+  legs:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [5.6, 11.2, 14, 16.8, 19.6]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 2.8, 5.6, 8.4, 11.2]
+  feet:
+    attack_damage-add_value: [0, 0.8, 1.12, 1.44, 1.76]
+    attack_damage-add_multiplied_base: [0, 0.105, 0.1725, 0.24, 0.3075]
+    armor-add_value: [2, 4, 5, 6, 7]
+    armor_toughness-add_value: [2.4, 2.8, 3.2, 3.6, 4]
+    max_health-add_value: [0, 1, 2, 3, 4]

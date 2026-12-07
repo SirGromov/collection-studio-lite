@@ -1,0 +1,86 @@
+### Синонимы к редкостям
+### Обычная
+обычная: common
+обычный: common
+обычное: common
+обычка: common
+обыч: common
+обыч.: common
+об: common
+об.: common
+
+### Редкая
+редкая: uncommon
+редкий: uncommon
+редкое: uncommon
+ред.: uncommon
+ред: uncommon
+рд: uncommon
+рд.: uncommon
+
+### Эпическая
+эпическая: epic
+эпическое: epic
+эпический: epic
+эпик: epic
+эпич: epic
+эпич.: epic
+эп: epic
+эп.: epic
+
+### Мифическая
+мифическая: exotic
+мифическое: exotic
+мифический: exotic
+мифик: exotic
+мифич: exotic
+мифич.: exotic
+миф: exotic
+миф.: exotic
+мф: exotic
+мф.: exotic
+
+### Легендарная
+легендарная: legendary
+легендарный: legendary
+легендарное: legendary
+легендарн.: legendary
+легендарн: legendary
+легендари: legendary
+легенда: legendary
+легенд.: legendary
+легенд: legendary
+лега: legendary
+лег: legendary
+лег.: legendary
+олег: legendary
+лг: legendary
+лг.: legendary
+
+### Запрещённая
+запрещенная: forbidden
+запрещенный: forbidden
+запрещенное: forbidden
+запрещённая: forbidden
+запрещённый: forbidden
+запрещённое: forbidden
+запретная: forbidden
+запретный: forbidden
+запретное: forbidden
+запретка: forbidden
+запр.: forbidden
+запр: forbidden
+зп: forbidden
+зп.: forbidden
+
+### Предмет из босса
+дроп: boss_item
+предмет из босса: boss_item
+дроп из босса: boss_item
+дроп с босса: boss_item
+предмет с босса: boss_item
+
+### Предмет из набора
+набор: bundle_item
+предмет из набора: bundle_item
+предмет с набора: bundle_item

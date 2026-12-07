@@ -1,0 +1,183 @@
+### ФАЙЛ СО ВСЕМИ SNBT (тэгами), КОТОРЫЕ
+### ГЕНЕРИРУЮТСЯ ПРОГРАММОЙ. ПЛЕЙСХОЛДЕРЫ
+### РАБОТАЮТ ТОЛЬКО В РАМКАХ ОДНОЙ ОПЦИИ.
+### ИНЫЕ ПЛЕЙСХОЛДЕРЫ ПРОЧИТАНЫ НЕ БУДУТ
+### И ОСТАНУТСЯ ПРИ КОМПИЛЯЦИИ!!!!!!!!
+
+### ГЛАВНЫЕ ТЭГИ
+### Плейсхолдеры: %TAGS%                - Массив тэгов предмета
+###               %MASTER_TAG%          - Master-тэг предмета
+###               %VANILLA_ID%          - Vanilla ID предмета
+###               %VANILLA_VAR%         - Vanilla Var предмета
+###               %BUKKIT_ID%           - Bukkit ID предмета
+###               %BUKKIT_VAR%          - Bukkit Var предмета
+###               %ITEM_AMOUNT%         - Количество предмета
+###               %CONTENT_NAME%        - Имя предмета (ключ сообщения с заменой :)
+###               %CONTENT_ENCHANTS%    - Массив Bukkit-зачарований предмета
+###               %ITEM_SNBT%           - SNBT-тэг предмета
+###               %ENCRYPTED_TAGS%      - Base64 зашифрованный NBT-тэг
+###               %ENCRYPTED_ICON_TAGS% - Base64 зашифрованные NBT-тэг иконки
+nbt_decorator: '{"":%MASTER_TAG%}'
+master_tag: '{id:"minecraft:%VANILLA_ID%",count:%ITEM_AMOUNT%,components:{%TAGS%}}'
+tags_separator: ','
+item_content_string: '%BUKKIT_ID%:%BUKKIT_VAR%:%ITEM_AMOUNT%:%CONTENT_NAME%:none:%CONTENT_ENCHANTS%:tags=%ENCRYPTED_TAGS%'
+item_icon_plain_string: '%BUKKIT_ID%:%BUKKIT_VAR%:1'
+item_icon_advanced_string: '%BUKKIT_ID%:%BUKKIT_VAR%:1:none:none:none:tags=%ENCRYPTED_ICON_TAGS%'
+author_tag: '"mineland:author":"%AUTHOR%"'
+boss_item_nbt: '%ITEM_SNBT%'
+
+### ТЭГ ОТОБРАЖЕНИЯ
+### Плейсхолдеры: %NAME%  - Имя предмета (ключ сообщения)
+###               %COLOR% - Цвет кожаной брони (при наличии)
+display_name: '"minecraft:custom_name":"%NAME%"'
+display_color: '"minecraft:dyed_color":%COLOR%'
+display_name_color: '"minecraft:custom_name":"%NAME%","minecraft:dyed_color":%COLOR%'
+
+### ТЭГ АУКЦИОНА
+### Плейсхолдеры: %COLLECTION_NAME%  - Имя коллекции
+###               %COLLECTION_YEAR%  - Год коллекции
+###               %ITEM_CONTENT_KEY% - Ключ контента предмета
+###               %ITEM_RARITY%      - Редкость предмета
+###               %ITEM_IS_RERUN%    - Есть ли Rerun-обозначение
+content_tag: '"mineland:collection":{"name":"%COLLECTION_NAME%","year":%COLLECTION_YEAR%,"content":"%ITEM_CONTENT_KEY%","rarity":"%ITEM_RARITY%"}'
+content_tag_rerun: '"mineland:collection":{"name":"%COLLECTION_NAME%","year":%COLLECTION_YEAR%,"content":"%ITEM_CONTENT_KEY%","rarity":"%ITEM_RARITY%","rerun_mark":"%ITEM_IS_RERUN%"}'
+
+### ЗАЧАРОВАНИЯ
+### Плейсхолдеры: %ENCHANTS%          - Массив зачарований
+###               %ENCHANT_ID%        - ID зачарования
+###               %ENCHANT_LVL%       - Уровень зачарования
+###               %ENCHANT_BUKKIT_ID% - Bukkit ID зачарования
+enchants: '"minecraft:enchantments":{%ENCHANTS%}'
+enchants_separator: ','
+enchant: '"minecraft:%ENCHANT_ID%":%ENCHANT_LVL%'
+content_enchant: '%ENCHANT_BUKKIT_ID%*%ENCHANT_LVL%'
+enchants_content_separator: ','
+
+### АТРИБУТЫ
+### Плейсхолдеры: %ATTRIBUTES%          - Массив атрибутов
+###               %ATTRIBUTE_NAME%      - Имя атрибута (ID)
+###               %ATTRIBUTE_SLOT%      - Слот атрибута
+###               %ATTRIBUTE_AMOUNT%    - Число атрибута
+###               %ATTRIBUTE_OPERATION% - Операция с числом
+###               %RANDOM_UUID%         - Случайно генерируемый UUID
+attributes: '"minecraft:attribute_modifiers":[%ATTRIBUTES%]'
+attributes_separator: ','
+attribute: '{"type":"minecraft:%ATTRIBUTE_NAME%","amount":%ATTRIBUTE_AMOUNT%,"slot":"%ATTRIBUTE_SLOT%","operation":%ATTRIBUTE_TEXT_OPERATION%,"id":"%RANDOM_UUID_MOST%"}'
+
+### СПРЯТАТЬ ПОМЕТКИ
+### Плейсхолдеры: %HIDE% - Скрытые пометки
+hide_flags: '"minecraft:tooltip_display":{"hidden_components":[%HIDE%]}'
+hide_enchants: '"minecraft:enchantments"'
+hide_attributes: '"minecraft:attribute_modifiers"'
+hide_information: '"minecraft:banner_patterns","minecraft:fireworks"'
+hide_dye: '"minecraft:dyed_color","minecraft:trim"'
+
+### ЭФФЕКТЫ
+### Плейсхолдеры: %EFFECTS%         - Массив эффектов
+###               %COLOR%           - Цвет зелья (при наличии)
+###               %EFFECT_ID%       - ID эффекта
+###               %EFFECT_LVL%      - Уровень эффекта
+###               %EFFECT_DURATION% - Длительность эффекта
+effects: '"minecraft:potion_contents":{"custom_effects":[%EFFECTS%]}'
+effects_color: '"minecraft:potion_contents":{"custom_effects":[%EFFECTS%],"custom_color":%COLOR%}'
+effects_separator: ','
+effects_plain: '"minecraft:potion_contents":{}'
+effect: '{"id":%EFFECT_ID%,"amplifier":%EFFECT_LVL%,"duration":%EFFECT_DURATION%}'
+
+### ТЭГИ СУЩНОСТИ
+### Плейсхолдеры: %ENTITY_TAGS%       - Массив тэгов сущности
+###               %ENTITY_ID%         - ID сущности
+###               %ENTITY_NAME%       - Имя сущности
+###               %ENTITY_ATTRIBUTES% - Массив атрибутов сущности
+###               %ATTRIBUTE_NAME%    - Имя атрибута
+###               %ATTRIBUTE_AMOUNT%  - Число атрибута
+###               %ENTITY_HEALTH%     - Здоровье сущности
+###               %EFFECTS%           - Массив эффектов сущности
+entity_tags: '"minecraft:entity_data":{%ENTITY_TAGS%}'
+entity_tags_separator: ','
+entity_type: '"id":"minecraft:%ENTITY_ID%"'
+entity_name: '"CustomName":"%ENTITY_NAME%","CustomNameVisible":1'
+entity_attributes: '"attributes":[%ENTITY_ATTRIBUTES%]'
+entity_attributes_separator: ','
+entity_attribute: '{"id":%ATTRIBUTE_NAME%,"base":%ATTRIBUTE_AMOUNT%}'
+entity_health: '"Health":%ENTITY_HEALTH%'
+boss_tag: '"PersistenceRequired":1'
+entity_effects: '"active_effects":[%EFFECTS%]'
+
+equipment_prefiller: ',"equipment":{"mainhand":{},"offhand":{},"head":{},"chest":{},"legs":{},"feet":{}}'
+chances_prefiller: ',"drop_chances":{"mainhand":0.1f,"offhand":0.1f,"head":0.1f,"chest":0.1f,"legs":0.1f,"feet":0.1f}'
+
+default_drop_chance: '0.1f'
+default_item_nbt: '{}'
+
+equipment: ',"equipment":{"mainhand":%MAINHAND_ITEM_NBT%,"offhand":%OFFHAND_ITEM_NBT%,"head":%HEAD_ITEM_NBT%,"chest":%CHEST_ITEM_NBT%,"legs":%LEGS_ITEM_NBT%,"feet":%FEET_ITEM_NBT%}'
+chances: ',"drop_chances":{"mainhand":%MAINHAND_ITEM_CHANCE%,"offhand":%OFFHAND_ITEM_CHANCE%,"head":%HEAD_ITEM_CHANCE%,"chest":%CHEST_ITEM_CHANCE%,"legs":%LEGS_ITEM_CHANCE%,"feet":%FEET_ITEM_CHANCE%}'
+
+additional_unbreaking: ',"unbreakable":{}}}'
+
+### ТЭГИ КНИГИ
+### Плейсхолдеры: %BOOK_AUTHOR%     - Автор книги
+###               %BOOK_GENERATION% - Поколение книги
+###               %BOOK_PAGES%      - Массив страниц книги
+###               %PAGE_TEXT%       - Текст страницы книги
+book_tags: '"minecraft:written_book_content":{"pages":[%BOOK_PAGES%],"title":"what are you doing here","author":"%BOOK_AUTHOR%","generation":%BOOK_GENERATION%}'
+book_page: '[["%PAGE_TEXT%"]]'
+book_pages_separator: ','
+
+### НЕГЕНЕРИРУЕМЫЕ ТЭГИ
+skull_nbt_start: '"profile"'
+banner_nbt_start: '"banner_patterns"'
+firework_nbt_start: '"fireworks"'
+
+### РАНДОМНЫЕ ШТУКИ
+stack_size: '"minecraft:max_stack_size":%stack_size%'
+max_damage: '"minecraft:max_damage":%max_damage%,"minecraft:max_stack_size":1,"minecraft:damage":0'
+repair_items: '"minecraft:repairable":{"items":[%items%]}'
+
+### ТЕГ ЕДЫ
+food_tag: '"minecraft:food":{%tags%},"minecraft:consumable":{}'
+food_tag_separator: ','
+food_nutrition: '"nutrition":%amount%'
+food_saturation: '"saturation":%amount%'
+
+### ЭКВИП-ТЕГ
+equippable_tag: '"minecraft:equippable":{%tags%}'
+equippable_separator: ','
+equippable_slot: '"slot":"%slot%"'
+equippable_damage: '"damage_on_hurt":1b'
+custom_model: '"asset_id":"%model_id%"'
+trim: '"minecraft:trim":{"pattern":"%pattern%","material":"%material%"}'
+
+### СПАСЕНИЕ ОТ СМЕРТИ
+death_protection_tag: '"minecraft:death_protection":{%tags%}'
+death_effects_tag: '"death_effects":[%death_effects%]'
+death_effects_separator: ','
+death_effect_apply_effects: '{"type":"apply_effects","effects":[%effects%]}'
+death_effect_clear_all_effects: '{"type":"clear_all_effects"}'
+death_effect_random_teleport: '{"type":"teleport_randomly","diameter":%distance%}'
+death_effect_play_sound: '{"type":"play_sound","sound":%sound%}'
+
+### СОПРОТИВЛЕНИЯ УРОНУ
+damage_resist: '"minecraft:damage_resistant":{"types":%resist%}'
+resist_fire: '"#minecraft:on_fire"'
+resist_explosion: '"#minecraft:explosion"'
+resist_cactus: '"#minecraft:cactus"'
+
+### КАСТОМНЫЕ ТЭГИ
+### Плейсхолдеры: %CUSTOM_TAGS%         - Массив кастомных тэгов
+###               %ITEM_QUALITY%        - Качество предмета
+###               %ITEM_DIGGING_RADIUS% - Радиус копания предмета
+custom_tags: '"mineland:CustomTag":{%CUSTOM_TAGS%}'
+custom_tags_separator: ','
+quality_tag: '"survival-item-quality":%ITEM_QUALITY%'
+radius_tag: '"DiggingRadius":%ITEM_DIGGING_RADIUS%'
+battlepass_tag: '"survival-battlepass-item":"true"'
+
+### ТРЕБОВАНИЯ
+### Плейсхолдеры: %REQUIREMENTS%     - Массив требований предмета
+###               %ITEM_CONTENT_KEY% - Ключ контента предмета
+###               %REQUIREMENT_LVL%  - Уровень требования
+###               %REQUIREMENT_NAME% - Скилл требования
+requirements: '"mineland:skills":{"list":[%REQUIREMENTS%],"content_key":"%ITEM_CONTENT_KEY%"}'
+requirements_separator: ','
+requirement: '{"level":%REQUIREMENT_LVL%,"key":"%REQUIREMENT_NAME%"}'

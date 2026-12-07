@@ -1,0 +1,271 @@
+### Дефолтные дропы для режимов
+### Название дропа:
+### - редкость
+### - иконка
+### - контент
+
+'12':
+  expert:
+  - forbidden
+  - '399:0:1'
+  - expert
+  gamer:
+  - legendary
+  - '399:0:1'
+  - gamer
+  money_10000:
+  - basic
+  - '395:0:1'
+  - money_10000
+  money_100000:
+  - exotic
+  - '395:0:1'
+  - money_100000
+  money_200000:
+  - legendary
+  - '395:0:1'
+  - money_200000
+  money_50000:
+  - exotic
+  - '395:0:1'
+  - money_50000
+  money_500000:
+  - legendary
+  - '395:0:1'
+  - money_500000
+  skilled:
+  - legendary
+  - '399:0:1'
+  - skilled
+  "кит_1_берсерк":
+  - epic
+  - '279:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.berserk
+  "кит_1_лук":
+  - epic
+  - '440:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.archer
+  "кит_1_маг":
+  - epic
+  - '373:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.mage
+  "кит_1_танк":
+  - epic
+  - '307:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.tank
+  "кит_2_берсерк":
+  - exotic
+  - '442:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.berserk
+  "кит_2_лук":
+  - exotic
+  - '261:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.archer
+  "кит_2_маг":
+  - exotic
+  - '441:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.mage
+  "кит_2_танк":
+  - exotic
+  - '303:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.tank
+  "кит_3_берсерк":
+  - legendary
+  - '442:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.berserk
+  "кит_3_лук":
+  - legendary
+  - '261:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.archer
+  "кит_3_маг":
+  - legendary
+  - '441:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.mage
+  "кит_3_танк":
+  - legendary
+  - '311:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.tank
+  "кит_4_берсерк":
+  - legendary
+  - '442:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.berserk
+  "кит_4_лук":
+  - legendary
+  - '261:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.archer
+  "кит_4_маг":
+  - legendary
+  - '441:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.mage
+  "кит_4_танк":
+  - legendary
+  - '377:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.tank
+16sb:
+  expert:
+  - forbidden
+  - NETHER_STAR:0:1
+  - expert
+  gamer:
+  - legendary
+  - NETHER_STAR:0:1
+  - gamer
+  money_10000:
+  - epic
+  - paper:0:1
+  - money_skyblock_sharded_10000
+  money_100000:
+  - legendary
+  - paper:0:1
+  - money_skyblock_sharded_100000
+  money_200000:
+  - forbidden
+  - paper:0:1
+  - money_skyblock_sharded_200000
+  money_50000:
+  - exotic
+  - paper:0:1
+  - money_skyblock_sharded_50000
+  skilled:
+  - legendary
+  - NETHER_STAR:0:1
+  - skilled
+16sv:
+  expert:
+  - forbidden
+  - NETHER_STAR:0:1
+  - expert
+  gamer:
+  - legendary
+  - NETHER_STAR:0:1
+  - gamer
+  money_10000:
+  - basic
+  - MAP:0:1
+  - money_10000
+  money_100000:
+  - exotic
+  - MAP:0:1
+  - money_100000
+  money_200000:
+  - legendary
+  - MAP:0:1
+  - money_200000
+  money_50000:
+  - exotic
+  - MAP:0:1
+  - money_50000
+  skilled:
+  - legendary
+  - NETHER_STAR:0:1
+  - skilled
+'21sv':
+  expert:
+  - forbidden
+  - NETHER_STAR:0:1
+  - expert
+  gamer:
+  - legendary
+  - NETHER_STAR:0:1
+  - gamer
+  skilled:
+  - legendary
+  - NETHER_STAR:0:1
+  - skilled
+'21sbc':
+  expert:
+  - forbidden
+  - 'nether_star:0:1'
+  - expert
+  gamer:
+  - fakeLegendary
+  - 'nether_star:0:1'
+  - gamer
+  money_10000:
+  - basic
+  - 'paper:0:1'
+  - money_10000
+  money_100000:
+  - exotic
+  - 'paper:0:1'
+  - money_100000
+  money_200000:
+  - legendary
+  - 'paper:0:1'
+  - money_200000
+  money_50000:
+  - exotic
+  - 'paper:0:1'
+  - money_50000
+  money_500000:
+  - legendary
+  - 'paper:0:1'
+  - money_500000
+  skilled:
+  - legendary
+  - 'nether_star:0:1'
+  - skilled
+  "кит_1_берсерк":
+  - epic
+  - 'iron_sword:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.berserk
+  "кит_1_лук":
+  - epic
+  - 'bow:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.archer
+  "кит_1_маг":
+  - epic
+  - 'potion:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.mage
+  "кит_1_танк":
+  - epic
+  - 'iron_chestplate:0:1'
+  - mineland.spawnskyblock.mobarena.kit.gamer.tank
+  "кит_2_берсерк":
+  - exotic
+  - 'iron_sword:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.berserk
+  "кит_2_лук":
+  - exotic
+  - 'bow:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.archer
+  "кит_2_маг":
+  - exotic
+  - 'potion:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.mage
+  "кит_2_танк":
+  - exotic
+  - 'iron_chestplate:0:1'
+  - mineland.spawnskyblock.mobarena.kit.skilled.tank
+  "кит_3_берсерк":
+  - legendary
+  - 'iron_sword:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.berserk
+  "кит_3_лук":
+  - legendary
+  - 'bow:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.archer
+  "кит_3_маг":
+  - legendary
+  - 'potion:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.mage
+  "кит_3_танк":
+  - legendary
+  - 'iron_chestplate:0:1'
+  - mineland.spawnskyblock.mobarena.kit.expert.tank
+  "кит_4_берсерк":
+  - legendary
+  - 'iron_sword:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.berserk
+  "кит_4_лук":
+  - legendary
+  - 'bow:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.archer
+  "кит_4_маг":
+  - legendary
+  - 'potion:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.mage
+  "кит_4_танк":
+  - legendary
+  - 'iron_chestplate:0:1'
+  - mineland.spawnskyblock.mobarena.kit.hero.tank

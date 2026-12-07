@@ -1,0 +1,52 @@
+### ФАЙЛ, В КОТОРОМ ОПИСАНЫ НАЗВАНИЯ
+### БАЗ ДАННЫХ, ИСПОЛЬЗУЕМЫХ ПРИ СОЗДАНИИ
+### SQL-ЗАПРОСОВ
+
+database_name: dev_server
+### Имя базы данных для контента и описаний.
+
+message_database_name: messages
+### Имя таблицы для описаний.
+content_database_name: content_items
+### Имя таблицы контента.
+cases_database_name: cases
+### Имя таблицы для кейсов
+collections_database_name: collections
+### Имя таблицы для коллекций
+
+loot_table_chance_persistence: False
+### Принудительное указание шансов в кейсе
+modern_cases: True
+
+yaml:
+  case_start: "prizes"
+  case_indent: 2
+  case_tier: "tier"
+  case_icon: "icon"
+  case_content: "content-key"
+  case_chance: "chance"
+  item_start: "items"
+  item_indent: 2
+  case_weight: "item_weight"
+  case_rarities: "rarity_settings"
+
+insert_message: "INSERT INTO `%DB_NAME%`.`%MESSAGE_TABLE%` (`key`, `message`, `last_change`, `is_translate`) VALUES ('%MESSAGE_KEY%', '%MESSAGE%', '%CURRENT_TIME%', '-1');"
+update_message: "UPDATE `%DB_NAME%`.`%MESSAGE_TABLE%` SET `message`='%MESSAGE%' WHERE `key`='%MESSAGE_KEY%';"
+
+insert_stackable_content: "INSERT INTO `%DB_NAME%`.`%CONTENT_TABLE%` (`key`, `items`, `versions`) VALUES ('%CONTENT_KEY%', '%CONTENT%', '%VERSION%');"
+insert_unstackable_content: "INSERT INTO `%DB_NAME%`.`%CONTENT_TABLE%` (`key`, `items`, `has_id`, `versions`) VALUES ('%CONTENT_KEY%', '%CONTENT%', '1', '%VERSION%');"
+update_content: "UPDATE `%DB_NAME%`.`%CONTENT_TABLE%` SET `items`='%CONTENT%' WHERE `key`='%CONTENT_KEY%';"
+
+insert_case: "INSERT INTO `%DB_NAME%`.`%CASES_TABLE%` (`name`, `name_key`, `desc_key`, `icon`, `prizes_data`, `versions`, `servers`) VALUES ('%CASE_NAME%', 'case_%CASE_NAME%', 'desc_%CASE_NAME%', '%ICON%', '%PRIZES%', '%VERSION%', '%SERVER%');"
+insert_name: "INSERT INTO `%DB_NAME%`.`%MESSAGE_TABLE%` (`key`, `message`, `last_change`, `is_translate`) VALUES ('case_%CASE_NAME%', '%CASE_NAME%', '%CURRENT_TIME%', '-1');"
+insert_desc: "INSERT INTO `%DB_NAME%`.`%MESSAGE_TABLE%` (`key`, `message`, `last_change`, `is_translate`) VALUES ('desc_%CASE_NAME%', '&cГовно, залупа, анус, хер\n&cПенис, шлюха, жопа, член\n&cГоловка, еблан, очко, блядун\n&cМанда, мошонка, елда\n\n&7Купи кейсы пж:\n&6&lmineland.net/store', '%CURRENT_TIME%', '-1');"
+update_case: "UPDATE `%DB_NAME%`.`%CASES_TABLE%` SET `prizes_data`='%PRIZES%' WHERE `name`='%CASE_NAME%';"
+
+insert_collection: "INSERT INTO `%DB_NAME%`.`%COLLECTION_TABLE%` (`id`, `collection_id`, `case_id`, `type`, `year`, `name_key`, `desc_key`) VALUES (NULL, '%COLLECTION_ID%', '%CASE_ID%', '%TYPE%', '%YEAR%', 'collection.%COLLECTION_ID%.name', 'collection.%COLLECTION_ID%.desc')"
+update_collection: "UPDATE `%DB_NAME%`.`%COLLECTION_TABLE%` SET `case_id`='%CASE_ID%' WHERE `collection_id`='%COLLECTION_ID%';"
+insert_collection_name: "INSERT INTO `%DB_NAME%`.`%MESSAGE_TABLE%` (`key`, `message`, `last_change`, `is_translate`) VALUES ('collection.%COLLECTION_ID%.name', '%COLLECTION_ID%', '%CURRENT_TIME%', '-1');"
+insert_collection_desc: "INSERT INTO `%DB_NAME%`.`%MESSAGE_TABLE%` (`key`, `message`, `last_change`, `is_translate`) VALUES ('collection.%COLLECTION_ID%.desc', '&cТы никогда её не соберёшь, нищеброд\n\n&7Купи кейсы пж:\n&6&lmineland.net/store', '%CURRENT_TIME%', '-1');"
+
+nbt_format: "%CONTENT_KEY%: %ITEM_NBT%"
+shardite_buy_format: "%CONTENT_KEY%: %SHARDITE_BUY_COST%"
+shardite_sell_format: "%CONTENT_KEY%: %SHARDITE_SELL_COST%"

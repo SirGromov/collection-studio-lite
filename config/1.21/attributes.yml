@@ -1,0 +1,122 @@
+mob_health: max_health
+mob_attack: attack_damage
+
+operation_0: add_value
+operation_1: add_multiplied_base
+
+к макс. хп: max_health
+макс. хп: max_health
+к хп: max_health
+хп: max_health
+здоровье: max_health
+здоровья: max_health
+к здоровью: max_health
+к максимальному здоровью: max_health
+максимальное здоровье: max_health
+к макс. здоровью: max_health
+макс. здоровье: max_health
+к макс.здоровью: max_health
+макс.здоровье: max_health
+к макс.хп: max_health
+макс.хп: max_health
+
+к урону: attack_damage
+урона: attack_damage
+урон: attack_damage
+
+к скорости: movement_speed
+скорости: movement_speed
+скорость: movement_speed
+
+к скорости атаки: attack_speed
+скорости атаки: attack_speed
+скорость атаки: attack_speed
+са: attack_speed
+
+к броне: armor
+брони: armor
+броня: armor
+
+к твердости брони: armor_toughness
+твердости брони: armor_toughness
+твердость брони: armor_toughness
+твердость: armor_toughness
+к твёрдости брони: armor_toughness
+твёрдости брони: armor_toughness
+твёрдость брони: armor_toughness
+твёрдость: armor_toughness
+
+к удаче: luck
+удачи: luck
+удача: luck
+к везению: luck
+везения: luck
+везение: luck
+
+высота безопасного падения: safe_fall_distance
+
+множитель урона падения: fall_damage_multiplier
+
+скорость копания: mining_efficiency
+
+главная рука: mainhand
+в главной руке: mainhand
+когда в главной руке: mainhand
+ведущая рука: mainhand
+в ведущей руке: mainhand
+когда в ведущей руке: mainhand
+основная рука: mainhand
+в основной руке: mainhand
+когда в основной руке: mainhand
+правая рука: mainhand
+в правой руке: mainhand
+когда в правой руке: mainhand
+первая рука: mainhand
+в первой руке: mainhand
+когда в первой руке: mainhand
+
+вторая рука: offhand
+во второй руке: offhand
+когда во второй руке: offhand
+дополнительная рука: offhand
+в дополнительной руке: offhand
+когда в дополнительной руке: offhand
+второстепенная рука: offhand
+во второстепенной руке: offhand
+когда во второстепенной руке: offhand
+другая рука: offhand
+в другой руке: offhand
+когда в другой руке: offhand
+левая рука: offhand
+в левой руке: offhand
+когда в левой руке: offhand
+
+на голове: head
+когда на голове: head
+когда надето на голову: head
+когда одето на голову: head
+надето на голову: head
+одето на голову: head
+шлем: head
+
+надето: chest
+когда на теле: chest
+когда надето: chest
+когда одето: chest
+когда надето на тело: chest
+когда одето на тело: chest
+надето на тело: chest
+одето на тело: chest
+на теле: chest
+нагрудник: chest
+
+на ногах: legs
+когда на ногах: legs
+когда надето на ноги: legs
+когда одето на ноги: legs
+поножи: legs
+штаны: legs
+
+обуто: feet
+когда обуто: feet
+ботинки: feet

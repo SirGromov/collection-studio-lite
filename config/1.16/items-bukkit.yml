@@ -1,0 +1,1425 @@
+камень: STONE
+гранит: GRANITE
+полированный гранит: POLISHED_GRANITE
+краснит: GRANITE
+полированный краснит: POLISHED_GRANITE
+диорит: DIORITE
+полированный диорит: POLISHED_DIORITE
+белит: DIORITE
+полированный белит: POLISHED_DIORITE
+андезит: ANDESITE
+полированный андезит: POLISHED_ANDESITE
+серит: ANDESITE
+полированный серит: POLISHED_ANDESITE
+дёрн: GRASS_BLOCK
+дерн: GRASS_BLOCK
+блок травы: GRASS_BLOCK
+земля: DIRT
+грязь: DIRT
+каменистая земля: COARSE_DIRT
+подзол: PODZOL
+багровый нилий: CRIMSON_NYLIUM
+искажённый нилий: WARPED_NYLIUM
+искаженный нилий: WARPED_NYLIUM
+булыжник: COBBLESTONE
+дубовые доски: OAK_PLANKS
+еловые доски: SPRUCE_PLANKS
+берёзовые доски: BIRCH_PLANKS
+березовые доски: BIRCH_PLANKS
+доски из тропического дерева: JUNGLE_PLANKS
+акациевые доски: ACACIA_PLANKS
+доски из тёмного дуба: DARK_OAK_PLANKS
+доски из темного дуба: DARK_OAK_PLANKS
+багровые доски: CRIMSON_PLANKS
+искажённые доски: WARPED_PLANKS
+искаженные доски: WARPED_PLANKS
+саженец дуба: OAK_SAPLING
+дубовый саженец: OAK_SAPLING
+еловый саженец: SPRUCE_SAPLING
+саженец ели: SPRUCE_SAPLING
+саженец берёзы: BIRCH_SAPLING
+саженец березы: BIRCH_SAPLING
+берёзовый саженец: BIRCH_SAPLING
+березовый саженец: BIRCH_SAPLING
+саженец тропического дерева: JUNGLE_SAPLING
+тропический саженец: JUNGLE_SAPLING
+саженец акации: ACACIA_SAPLING
+акациевый саженец: ACACIA_SAPLING
+саженец тёмного дуба: DARK_OAK_SAPLING
+саженец темного дуба: DARK_OAK_SAPLING
+песок: SAND
+красный песок: RED_SAND
+гравий: GRAVEL
+золотая руда: GOLD_ORE
+железная руда: IRON_ORE
+каменный уголь: COAL_ORE
+угольная руда: COAL_ORE
+адское золото: NETHER_GOLD_ORE
+незерская золотая руда: NETHER_GOLD_ORE
+дубовое бревно: OAK_LOG
+еловое бревно: SPRUCE_LOG
+берёзовое бревно: BIRCH_LOG
+березовое бревно: BIRCH_LOG
+бревно тропического дерева: JUNGLE_LOG
+тропическое бревно: JUNGLE_LOG
+акациевое бревно: ACACIA_LOG
+бревно тёмного дуба: DARK_OAK_LOG
+бревно темного дуба: DARK_OAK_LOG
+багровый стебель: CRIMSON_STEM
+искажённый стебель: WARPED_STEM
+искаженный стебель: WARPED_STEM
+обтёсанное дубовое бревно: STRIPPED_OAK_LOG
+обтёсанное еловое бревно: STRIPPED_SPRUCE_LOG
+обтёсанное берёзовое бревно: STRIPPED_BIRCH_LOG
+обтёсанное березовое бревно: STRIPPED_BIRCH_LOG
+обтёсанное бревно тропического дерева: STRIPPED_JUNGLE_LOG
+обтёсанное акациевое бревно: STRIPPED_ACACIA_LOG
+обтёсанное бревно тёмного дуба: STRIPPED_DARK_OAK_LOG
+обтёсанное бревно темного дуба: STRIPPED_DARK_OAK_LOG
+обтесанное дубовое бревно: STRIPPED_OAK_LOG
+обтесанное еловое бревно: STRIPPED_SPRUCE_LOG
+обтесанное берёзовое бревно: STRIPPED_BIRCH_LOG
+обтесанное березовое бревно: STRIPPED_BIRCH_LOG
+обтесанное бревно тропического дерева: STRIPPED_JUNGLE_LOG
+обтесанное акациевое бревно: STRIPPED_ACACIA_LOG
+обтесанное бревно тёмного дуба: STRIPPED_DARK_OAK_LOG
+обтесанное бревно темного дуба: STRIPPED_DARK_OAK_LOG
+очищенный багровый стебель: STRIPPED_CRIMSON_STEM
+очищенный искажённый стебель: STRIPPED_WARPED_STEM
+очищенный искаженный стебель: STRIPPED_WARPED_STEM
+обтёсанная дубовая древесина: STRIPPED_OAK_WOOD
+обтёсанная еловая древесина: STRIPPED_SPRUCE_WOOD
+обтёсанная берёзовая древесина: STRIPPED_BIRCH_WOOD
+обтёсанная березовая древесина: STRIPPED_BIRCH_WOOD
+обтёсанная тропическая древесина: STRIPPED_JUNGLE_WOOD
+обтёсанная акациевая древесина: STRIPPED_ACACIA_WOOD
+обтёсанная древесина тёмного дуба: STRIPPED_DARK_OAK_WOOD
+обтёсанная древесина темного дуба: STRIPPED_DARK_OAK_WOOD
+обтесанная дубовая древесина: STRIPPED_OAK_WOOD
+обтесанная еловая древесина: STRIPPED_SPRUCE_WOOD
+обтесанная берёзовая древесина: STRIPPED_BIRCH_WOOD
+обтесанная березовая древесина: STRIPPED_BIRCH_WOOD
+обтесанная тропическая древесина: STRIPPED_JUNGLE_WOOD
+обтесанная акациевая древесина: STRIPPED_ACACIA_WOOD
+обтесанная древесина тёмного дуба: STRIPPED_DARK_OAK_WOOD
+обтесанная древесина темного дуба: STRIPPED_DARK_OAK_WOOD
+очищенные багровые гифы: STRIPPED_CRIMSON_HYPHAE
+очищенные искажённые гифы: STRIPPED_WARPED_HYPHAE
+очищенные искаженные гифы: STRIPPED_WARPED_HYPHAE
+дуб: OAK_WOOD
+ель: SPRUCE_WOOD
+берёза: BIRCH_WOOD
+береза: BIRCH_WOOD
+тропическое дерево: JUNGLE_WOOD
+акация: ACACIA_WOOD
+тёмный дуб: DARK_OAK_WOOD
+темный дуб: DARK_OAK_WOOD
+багровые гифы: CRIMSON_HYPHAE
+искажённые гифы: WARPED_HYPHAE
+искаженные гифы: WARPED_HYPHAE
+дубовые листья: OAK_LEAVES
+дубовая листва: OAK_LEAVES
+листья дуба: OAK_LEAVES
+листва дуба: OAK_LEAVES
+хвоя: SPRUCE_LEAVES
+сосновые листья: SPRUCE_LEAVES
+берёзовые листья: BIRCH_LEAVES
+березовые листья: BIRCH_LEAVES
+берёзовая листва: BIRCH_LEAVES
+березовая листва: BIRCH_LEAVES
+листья берёзы: BIRCH_LEAVES
+листья березы: BIRCH_LEAVES
+листва берёзы: BIRCH_LEAVES
+листва березы: BIRCH_LEAVES
+листья тропического дерева: JUNGLE_LEAVES
+листва тропического дерева: JUNGLE_LEAVES
+тропическая листва: JUNGLE_LEAVES
+тропические листья: JUNGLE_LEAVES
+листья акации: ACACIA_LEAVES
+листва акации: ACACIA_LEAVES
+акациевая листва: ACACIA_LEAVES
+акациевые листья: ACACIA_LEAVES
+листья тёмного дуба: DARK_OAK_LEAVES
+листья темного дуба: DARK_OAK_LEAVES
+листва тёмного дуба: DARK_OAK_LEAVES
+листва темного дуба: DARK_OAK_LEAVES
+губка: SPONGE
+сухая губка: SPONGE
+мокрая губка: WET_SPONGE
+влажная губка: WET_SPONGE
+стекло: GLASS
+лазуритовая руда: LAPIS_ORE
+лазуритовый блок: LAPIS_BLOCK
+раздатчик: DISPENSER
+песчаник: SANDSTONE
+резной песчаник: CHISELED_SANDSTONE
+пиленый песчаник: CUT_SANDSTONE
+нотный блок: NOTE_BLOCK
+энергорельсы: POWERED_RAIL
+рельсы с датчиком: DETECTOR_RAIL
+липкий поршень: STICKY_PISTON
+паутина: COBWEB
+трава: GRASS
+папоротник: FERN
+мёртвый куст: DEAD_BUSH
+мертвый куст: DEAD_BUSH
+морская трава: SEAGRASS
+морской огурец: SEA_PICKLE
+поршень: PISTON
+белая шерсть: WHITE_WOOL
+оранжевая шерсть: ORANGE_WOOL
+пурпурная шерсть: MAGENTA_WOOL
+голубая шерсть: LIGHT_BLUE_WOOL
+жёлтая шерсть: YELLOW_WOOL
+желтая шерсть: YELLOW_WOOL
+лаймовая шерсть: LIME_WOOL
+розовая шерсть: PINK_WOOL
+серая шерсть: GRAY_WOOL
+светло-серая шерсть: LIGHT_GRAY_WOOL
+бирюзовая шерсть: CYAN_WOOL
+фиолетовая шерсть: PURPLE_WOOL
+синяя шерсть: BLUE_WOOL
+коричневая шерсть: BROWN_WOOL
+зелёная шерсть: GREEN_WOOL
+зеленая шерсть: GREEN_WOOL
+красная шерсть: RED_WOOL
+чёрная шерсть: BLACK_WOOL
+черная шерсть: BLACK_WOOL
+одуванчик: DANDELION
+мак: POPPY
+синяя орхидея: BLUE_ORCHID
+лук-батун: ALLIUM
+хаустония серая: AZURE_BLUET
+голубой василёк: AZURE_BLUET
+голубой василек: AZURE_BLUET
+красный тюльпан: RED_TULIP
+оранжевый тюльпан: ORANGE_TULIP
+белый тюльпан: WHITE_TULIP
+розовый тюльпан: PINK_TULIP
+ромашка: OXEYE_DAISY
+синий василёк: CORNFLOWER
+синий василек: CORNFLOWER
+ландыш: LILY_OF_THE_VALLEY
+роза визера: WITHER_ROSE
+коричневый гриб: BROWN_MUSHROOM
+красный гриб: RED_MUSHROOM
+багровый гриб: CRIMSON_FUNGUS
+искажённый гриб: WARPED_FUNGUS
+искаженный гриб: WARPED_FUNGUS
+багровые корни: CRIMSON_ROOTS
+искажённые корни: WARPED_ROOTS
+искаженные корни: WARPED_ROOTS
+незерские ростки: NETHER_SPROUTS
+плакучая лоза: WEEPING_VINES
+вьющаяся лоза: TWISTING_VINES
+сахарный тростник: SUGAR_CANE
+ламинария: KELP
+бамбук: BAMBOO
+золотой блок: GOLD_BLOCK
+железный блок: IRON_BLOCK
+дубовая плита: OAK_SLAB
+еловая плита: SPRUCE_SLAB
+берёзовая плита: BIRCH_SLAB
+березовая плита: BIRCH_SLAB
+плита из тропического дерева: JUNGLE_SLAB
+акациевая плита: ACACIA_SLAB
+плита из тёмного дуба: DARK_OAK_SLAB
+плита из темного дуба: DARK_OAK_SLAB
+багровая плита: CRIMSON_SLAB
+искажённая плита: WARPED_SLAB
+искаженная плита: WARPED_SLAB
+каменная плита: STONE_SLAB
+плита из гладкого камня: SMOOTH_STONE_SLAB
+песчаниковая плита: SANDSTONE_SLAB
+плита из пиленого песчаника: CUT_SANDSTONE_SLAB
+окаменевшая дубовая плита: PETRIFIED_OAK_SLAB
+булыжная плита: COBBLESTONE_SLAB
+кирпичная плита: BRICK_SLAB
+плита из каменного кирпича: STONE_BRICK_SLAB
+незерская плита: NETHER_BRICK_SLAB
+незеритовая плита: NETHER_BRICK_SLAB
+кварцевая плита: QUARTZ_SLAB
+плита из красного песчаника: RED_SANDSTONE_SLAB
+плита из пиленого красного песчаника: CUT_RED_SANDSTONE_SLAB
+пурпуровая плита: PURPUR_SLAB
+плита из пурпура: PURPUR_SLAB
+призмариновая плита: PRISMARINE_SLAB
+плита из призмаринового кирпича: PRISMARINE_BRICK_SLAB
+плита из тёмного призмарина: DARK_PRISMARINE_SLAB
+плита из темного призмарина: DARK_PRISMARINE_SLAB
+гладкий кварц: SMOOTH_QUARTZ
+гладкий красный песчаник: SMOOTH_RED_SANDSTONE
+гладкий песчаник: SMOOTH_SANDSTONE
+гладкий камень: SMOOTH_STONE
+кирпичи: BRICKS
+кирпичный блок: BRICKS
+блок кирпичей: BRICKS
+динамит: TNT
+книжная полка: BOOKSHELF
+замшелый булыжник: MOSSY_COBBLESTONE
+обсидиан: OBSIDIAN
+факел: TORCH
+стержень энда: END_ROD
+стержень края: END_ROD
+хорус: CHORUS_PLANT
+цветок хоруса: CHORUS_FLOWER
+пурпур: PURPUR_BLOCK
+пурпурный блок: PURPUR_BLOCK
+блок пурпура: PURPUR_BLOCK
+пурпуровый пилон: PURPUR_PILLAR
+колонна из пурпура: PURPUR_PILLAR
+пурпуровая колонна: PURPUR_PILLAR
+пурпуровые ступеньки: PURPUR_STAIRS
+ступеньки из пурпура: PURPUR_STAIRS
+рассадник: SPAWNER
+дубовые ступеньки: OAK_STAIRS
+сундук: CHEST
+алмазная руда: DIAMOND_ORE
+алмазный блок: DIAMOND_BLOCK
+верстак: CRAFTING_TABLE
+пашня: FARMLAND
+грядка: FARMLAND
+печь: FURNACE
+печка: FURNACE
+лестница: LADDER
+рельсы: RAIL
+булыжные ступеньки: COBBLESTONE_STAIRS
+рычаг: LEVER
+каменная нажимная плита: STONE_PRESSURE_PLATE
+деревянная нажимная плита: OAK_PRESSURE_PLATE
+дубовая нажимная плита: OAK_PRESSURE_PLATE
+еловая нажимная плита: SPRUCE_PRESSURE_PLATE
+берёзовая нажимная плита: BIRCH_PRESSURE_PLATE
+березовая нажимная плита: BIRCH_PRESSURE_PLATE
+нажимная плита из тропического дерева: JUNGLE_PRESSURE_PLATE
+акациевая нажимная плита: ACACIA_PRESSURE_PLATE
+нажимная плита из тёмного дуба: DARK_OAK_PRESSURE_PLATE
+нажимная плита из темного дуба: DARK_OAK_PRESSURE_PLATE
+багровая нажимная плита: CRIMSON_PRESSURE_PLATE
+искажённая нажимная плита: WARPED_PRESSURE_PLATE
+искаженная нажимная плита: WARPED_PRESSURE_PLATE
+нажимная плита из полированного чернита: POLISHED_BLACKSTONE_PRESSURE_PLATE
+редстоуновая руда: REDSTONE_ORE
+редстоуновый факел: REDSTONE_TORCH
+красный факел: REDSTONE_TORCH
+снег: SNOW
+снежный ковёр: SNOW
+снежный ковер: SNOW
+лёд: ICE
+лед: ICE
+блок снега: SNOW_BLOCK
+кактус: CACTUS
+глина: CLAY
+блок глины: CLAY
+проигрыватель: JUKEBOX
+дубовый забор: OAK_FENCE
+еловый забор: SPRUCE_FENCE
+берёзовый забор: BIRCH_FENCE
+березовый забор: BIRCH_FENCE
+забор из тропического дерева: JUNGLE_FENCE
+акациевый забор: ACACIA_FENCE
+забор из тёмного дуба: DARK_OAK_FENCE
+забор из темного дуба: DARK_OAK_FENCE
+багровый забор: CRIMSON_FENCE
+искажённый забор: WARPED_FENCE
+искаженный забор: WARPED_FENCE
+тыква: PUMPKIN
+вырезанная тыква: CARVED_PUMPKIN
+незерак: NETHERRACK
+адский камень: NETHERRACK
+песок душ: SOUL_SAND
+почва душ: SOUL_SOIL
+базальт: BASALT
+полированный базальт: POLISHED_BASALT
+факел душ: SOUL_TORCH
+светокамень: GLOWSTONE
+глоустоун: GLOWSTONE
+светильник джека: JACK_O_LANTERN
+светящаяся тыква: JACK_O_LANTERN
+дубовый люк: OAK_TRAPDOOR
+еловый люк: SPRUCE_TRAPDOOR
+берёзовый люк: BIRCH_TRAPDOOR
+березовый люк: BIRCH_TRAPDOOR
+люк из тропического дерева: JUNGLE_TRAPDOOR
+акациевый люк: ACACIA_TRAPDOOR
+люк из тёмного дуба: DARK_OAK_TRAPDOOR
+люк из темного дуба: DARK_OAK_TRAPDOOR
+багровый люк: CRIMSON_TRAPDOOR
+искажённый люк: WARPED_TRAPDOOR
+искаженный люк: WARPED_TRAPDOOR
+заражённый камень: INFESTED_STONE
+заражённый булыжник: INFESTED_COBBLESTONE
+заражённые каменные кирпичи: INFESTED_STONE_BRICKS
+заражённые замшелые каменные кирпичи: INFESTED_MOSSY_STONE_BRICKS
+заражённый потрескавшийся каменный кирпич: INFESTED_CRACKED_STONE_BRICKS
+заражённый резной каменный кирпич: INFESTED_CHISELED_STONE_BRICKS
+заражённые резные каменные кирпичи: INFESTED_CHISELED_STONE_BRICKS
+зараженный камень: INFESTED_STONE
+зараженный булыжник: INFESTED_COBBLESTONE
+зараженные каменные кирпичи: INFESTED_STONE_BRICKS
+зараженные замшелые каменные кирпичи: INFESTED_MOSSY_STONE_BRICKS
+зараженный потрескавшийся каменный кирпич: INFESTED_CRACKED_STONE_BRICKS
+зараженный резной каменный кирпич: INFESTED_CHISELED_STONE_BRICKS
+зараженные резные каменные кирпичи: INFESTED_CHISELED_STONE_BRICKS
+каменные кирпичи: STONE_BRICKS
+замшелые каменные кирпичи: MOSSY_STONE_BRICKS
+потрескавшиеся каменные кирпичи: CRACKED_STONE_BRICKS
+резные каменные кирпичи: CHISELED_STONE_BRICKS
+блок коричневого гриба: BROWN_MUSHROOM_BLOCK
+блок красного гриба: RED_MUSHROOM_BLOCK
+ножка гриба: MUSHROOM_STEM
+железные прутья: IRON_BARS
+цепь: CHAIN
+стеклянная панель: GLASS_PANE
+арбуз: MELON
+лианы: VINE
+лиана: VINE
+лозы: VINE
+лоза: VINE
+дубовая калитка: OAK_FENCE_GATE
+еловая калитка: SPRUCE_FENCE_GATE
+берёзовая калитка: BIRCH_FENCE_GATE
+березовая калитка: BIRCH_FENCE_GATE
+калитка из тропического дерева: JUNGLE_FENCE_GATE
+акациевая калитка: ACACIA_FENCE_GATE
+калитка из тёмного дуба: DARK_OAK_FENCE_GATE
+калитка из темного дуба: DARK_OAK_FENCE_GATE
+багровая калитка: CRIMSON_FENCE_GATE
+искажённая калитка: WARPED_FENCE_GATE
+искаженная калитка: WARPED_FENCE_GATE
+кирпичные ступеньки: BRICK_STAIRS
+ступеньки из каменного кирпича: STONE_BRICK_STAIRS
+мицелий: MYCELIUM
+кувшинка: LILY_PAD
+незерские кирпичи: NETHER_BRICKS
+незеритовые кирпичи: NETHER_BRICKS
+блок незерских кирпичей: NETHER_BRICKS
+блок незеритовых кирпичей: NETHER_BRICKS
+блок адских кирпичей: NETHER_BRICKS
+адские кирпичи: NETHER_BRICKS
+потрескавшиеся незерские кирпичи: CRACKED_NETHER_BRICKS
+потрескавшиеся незеритовые кирпичи: CRACKED_NETHER_BRICKS
+потрескавшиеся адские кирпичи: CRACKED_NETHER_BRICKS
+резные незерские кирпичи: CHISELED_NETHER_BRICKS
+резные незеритовые кирпичи: CHISELED_NETHER_BRICKS
+резные адские кирпичи: CHISELED_NETHER_BRICKS
+незерский забор: NETHER_BRICK_FENCE
+незеритовый забор: NETHER_BRICK_FENCE
+адский забор: NETHER_BRICK_FENCE
+незерские ступеньки: NETHER_BRICK_STAIRS
+незеритовые ступеньки: NETHER_BRICK_STAIRS
+адские ступеньки: NETHER_BRICK_STAIRS
+ступеньки из незерского кирпича: NETHER_BRICK_STAIRS
+ступеньки из незеритового кирпича: NETHER_BRICK_STAIRS
+ступеньки из адского кирпича: NETHER_BRICK_STAIRS
+ступеньки из адских кирпичей: NETHER_BRICK_STAIRS
+ступеньки из незерских кирпичей: NETHER_BRICK_STAIRS
+ступеньки из незеритовых кирпичей: NETHER_BRICK_STAIRS
+чародейский стол: ENCHANTING_TABLE
+стол зачарования: ENCHANTING_TABLE
+стол для зачарования: ENCHANTING_TABLE
+рамка портала в энд: END_PORTAL_FRAME
+эндерняк: END_STONE
+камень края: END_STONE
+эндерняковые кирпичи: END_STONE_BRICKS
+кирпичи края: END_STONE_BRICKS
+кирпичи из эндерняка: END_STONE_BRICKS
+яйцо дракона: DRAGON_EGG
+редстоуновый фонарь: REDSTONE_LAMP
+красный фонарь: REDSTONE_LAMP
+песчаниковые ступеньки: SANDSTONE_STAIRS
+изумрудная руда: EMERALD_ORE
+эндер-сундук: ENDER_CHEST
+эндер сундук: ENDER_CHEST
+сундук края: ENDER_CHEST
+крюк: TRIPWIRE_HOOK
+изумрудный блок: EMERALD_BLOCK
+еловые ступеньки: SPRUCE_STAIRS
+берёзовые ступеньки: BIRCH_STAIRS
+березовые ступеньки: BIRCH_STAIRS
+ступеньки из тропического дерева: JUNGLE_STAIRS
+багровые ступеньки: CRIMSON_STAIRS
+искажённые ступеньки: WARPED_STAIRS
+искаженные ступеньки: WARPED_STAIRS
+командный блок: COMMAND_BLOCK
+маяк: BEACON
+булыжная ограда: COBBLESTONE_WALL
+замшелая булыжная ограда: MOSSY_COBBLESTONE_WALL
+кирпичная ограда: BRICK_WALL
+призмариновая ограда: PRISMARINE_WALL
+ограда из красного песчаника: RED_SANDSTONE_WALL
+ограда из замшелого каменного кирпича: MOSSY_STONE_BRICK_WALL
+гранитная ограда: GRANITE_WALL
+ограда из каменного кирпича: STONE_BRICK_WALL
+ограда из незерского кирпича: NETHER_BRICK_WALL
+андезитовая ограда: ANDESITE_WALL
+ограда из красного незерского кирпича: RED_NETHER_BRICK_WALL
+песчаниковая ограда: SANDSTONE_WALL
+ограда из эндернякового кирпича: END_STONE_BRICK_WALL
+диоритовая ограда: DIORITE_WALL
+чернитная ограда: BLACKSTONE_WALL
+ограда из полированного чернита: POLISHED_BLACKSTONE_WALL
+ограда из полированно-чернитного кирпича: POLISHED_BLACKSTONE_BRICK_WALL
+каменная кнопка: STONE_BUTTON
+дубовая кнопка: OAK_BUTTON
+еловая кнопка: SPRUCE_BUTTON
+берёзовая кнопка: BIRCH_BUTTON
+березовая кнопка: BIRCH_BUTTON
+кнопка из тропического дерева: JUNGLE_BUTTON
+акациевая кнопка: ACACIA_BUTTON
+кнопка из тёмного дуба: DARK_OAK_BUTTON
+кнопка из темного дуба: DARK_OAK_BUTTON
+багровая кнопка: CRIMSON_BUTTON
+искажённая кнопка: WARPED_BUTTON
+искаженная кнопка: WARPED_BUTTON
+кнопка из полированного чернита: POLISHED_BLACKSTONE_BUTTON
+наковальня: ANVIL
+повреждённая наковальня: CHIPPED_ANVIL
+поврежденная наковальня: CHIPPED_ANVIL
+разбитая наковальня: DAMAGED_ANVIL
+сундук-ловушка: TRAPPED_CHEST
+весовая пластина: LIGHT_WEIGHTED_PRESSURE_PLATE
+большегрузная весовая пластина: HEAVY_WEIGHTED_PRESSURE_PLATE
+датчик дневного света: DAYLIGHT_DETECTOR
+сенсор дневного света: DAYLIGHT_DETECTOR
+редстоуновый блок: REDSTONE_BLOCK
+незер-кварцевая руда: NETHER_QUARTZ_ORE
+кварцевая руда: NETHER_QUARTZ_ORE
+руда адского кварца: NETHER_QUARTZ_ORE
+руда кварца: NETHER_QUARTZ_ORE
+руда незер-кварца: NETHER_QUARTZ_ORE
+воронка: HOPPER
+резной кварцевый блок: CHISELED_QUARTZ_BLOCK
+кварцевый блок: QUARTZ_BLOCK
+блок адского кварца: QUARTZ_BLOCK
+блок незер-кварца: QUARTZ_BLOCK
+блок кварца: QUARTZ_BLOCK
+кварцевые кирпичи: QUARTZ_BRICKS
+кварцевая колонна: QUARTZ_PILLAR
+кварцевые ступеньки: QUARTZ_STAIRS
+ступеньки из кварца: QUARTZ_STAIRS
+ступеньки из незер-кварца: QUARTZ_STAIRS
+ступеньки из адского кварца: QUARTZ_STAIRS
+активирующие рельсы: ACTIVATOR_RAIL
+выбрасыватель: DROPPER
+белая керамика: WHITE_TERRACOTTA
+оранжевая керамика: ORANGE_TERRACOTTA
+пурпурная керамика: MAGENTA_TERRACOTTA
+голубая керамика: LIGHT_BLUE_TERRACOTTA
+жёлтая керамика: YELLOW_TERRACOTTA
+желтая керамика: YELLOW_TERRACOTTA
+лаймовая керамика: LIME_TERRACOTTA
+розовая керамика: PINK_TERRACOTTA
+серая керамика: GRAY_TERRACOTTA
+светло-серая керамика: LIGHT_GRAY_TERRACOTTA
+бирюзовая керамика: CYAN_TERRACOTTA
+фиолетовая керамика: PURPLE_TERRACOTTA
+синяя керамика: BLUE_TERRACOTTA
+коричневая керамика: BROWN_TERRACOTTA
+зелёная керамика: GREEN_TERRACOTTA
+зеленая керамика: GREEN_TERRACOTTA
+красная керамика: RED_TERRACOTTA
+чёрная керамика: BLACK_TERRACOTTA
+черная керамика: BLACK_TERRACOTTA
+барьер: BARRIER
+железный люк: IRON_TRAPDOOR
+сноп сена: HAY_BLOCK
+блок сена: HAY_BLOCK
+блок пшеницы: HAY_BLOCK
+стог сена: HAY_BLOCK
+белый ковёр: WHITE_CARPET
+оранжевый ковёр: ORANGE_CARPET
+пурпурный ковёр: MAGENTA_CARPET
+голубой ковёр: LIGHT_BLUE_CARPET
+жёлтый ковёр: YELLOW_CARPET
+желтый ковёр: YELLOW_CARPET
+лаймовый ковёр: LIME_CARPET
+розовый ковёр: PINK_CARPET
+серый ковёр: GRAY_CARPET
+светло-серый ковёр: LIGHT_GRAY_CARPET
+бирюзовый ковёр: CYAN_CARPET
+фиолетовый ковёр: PURPLE_CARPET
+синий ковёр: BLUE_CARPET
+коричневый ковёр: BROWN_CARPET
+зелёный ковёр: GREEN_CARPET
+зеленый ковёр: GREEN_CARPET
+красный ковёр: RED_CARPET
+чёрный ковёр: BLACK_CARPET
+черный ковёр: BLACK_CARPET
+белый ковер: WHITE_CARPET
+оранжевый ковер: ORANGE_CARPET
+пурпурный ковер: MAGENTA_CARPET
+голубой ковер: LIGHT_BLUE_CARPET
+жёлтый ковер: YELLOW_CARPET
+желтый ковер: YELLOW_CARPET
+лаймовый ковер: LIME_CARPET
+розовый ковер: PINK_CARPET
+серый ковер: GRAY_CARPET
+светло-серый ковер: LIGHT_GRAY_CARPET
+бирюзовый ковер: CYAN_CARPET
+фиолетовый ковер: PURPLE_CARPET
+синий ковер: BLUE_CARPET
+коричневый ковер: BROWN_CARPET
+зелёный ковер: GREEN_CARPET
+зеленый ковер: GREEN_CARPET
+красный ковер: RED_CARPET
+чёрный ковер: BLACK_CARPET
+черный ковер: BLACK_CARPET
+терракота: TERRACOTTA
+терракотта: TERRACOTTA
+угольный блок: COAL_BLOCK
+плотный лёд: PACKED_ICE
+плотный лед: PACKED_ICE
+акациевые ступеньки: ACACIA_STAIRS
+ступеньки из тёмного дуба: DARK_OAK_STAIRS
+ступеньки из темного дуба: DARK_OAK_STAIRS
+блок слизи: SLIME_BLOCK
+слизь: SLIME_BLOCK
+тропа: GRASS_PATH
+тропинка: GRASS_PATH
+подсолнух: SUNFLOWER
+сирень: LILAC
+розовый куст: ROSE_BUSH
+пион: PEONY
+высокая трава: TALL_GRASS
+раскидистый папоротник: LARGE_FERN
+белое стекло: WHITE_STAINED_GLASS
+оранжевое стекло: ORANGE_STAINED_GLASS
+пурпурное стекло: MAGENTA_STAINED_GLASS
+голубое стекло: LIGHT_BLUE_STAINED_GLASS
+жёлтое стекло: YELLOW_STAINED_GLASS
+желтое стекло: YELLOW_STAINED_GLASS
+лаймовое стекло: LIME_STAINED_GLASS
+розовое стекло: PINK_STAINED_GLASS
+серое стекло: GRAY_STAINED_GLASS
+светло-серое стекло: LIGHT_GRAY_STAINED_GLASS
+бирюзовое стекло: CYAN_STAINED_GLASS
+фиолетовое стекло: PURPLE_STAINED_GLASS
+синее стекло: BLUE_STAINED_GLASS
+коричневое стекло: BROWN_STAINED_GLASS
+зелёное стекло: GREEN_STAINED_GLASS
+зеленое стекло: GREEN_STAINED_GLASS
+красное стекло: RED_STAINED_GLASS
+чёрное стекло: BLACK_STAINED_GLASS
+черное стекло: BLACK_STAINED_GLASS
+белая стеклянная панель: WHITE_STAINED_GLASS_PANE
+оранжевая стеклянная панель: ORANGE_STAINED_GLASS_PANE
+пурпурная стеклянная панель: MAGENTA_STAINED_GLASS_PANE
+голубая стеклянная панель: LIGHT_BLUE_STAINED_GLASS_PANE
+жёлтая стеклянная панель: YELLOW_STAINED_GLASS_PANE
+желтая стеклянная панель: YELLOW_STAINED_GLASS_PANE
+лаймовая стеклянная панель: LIME_STAINED_GLASS_PANE
+розовая стеклянная панель: PINK_STAINED_GLASS_PANE
+серая стеклянная панель: GRAY_STAINED_GLASS_PANE
+светло-серая стеклянная панель: LIGHT_GRAY_STAINED_GLASS_PANE
+бирюзовая стеклянная панель: CYAN_STAINED_GLASS_PANE
+фиолетовая стеклянная панель: PURPLE_STAINED_GLASS_PANE
+синяя стеклянная панель: BLUE_STAINED_GLASS_PANE
+коричневая стеклянная панель: BROWN_STAINED_GLASS_PANE
+зелёная стеклянная панель: GREEN_STAINED_GLASS_PANE
+зеленая стеклянная панель: GREEN_STAINED_GLASS_PANE
+красная стеклянная панель: RED_STAINED_GLASS_PANE
+чёрная стеклянная панель: BLACK_STAINED_GLASS_PANE
+черная стеклянная панель: BLACK_STAINED_GLASS_PANE
+призмарин: PRISMARINE
+призмариновые кирпичи: PRISMARINE_BRICKS
+тёмный призмарин: DARK_PRISMARINE
+темный призмарин: DARK_PRISMARINE
+призмариновые ступеньки: PRISMARINE_STAIRS
+ступеньки из призмариновых кирпичей: PRISMARINE_BRICK_STAIRS
+ступеньки из тёмного призмарина: DARK_PRISMARINE_STAIRS
+ступеньки из темного призмарина: DARK_PRISMARINE_STAIRS
+морской фонарь: SEA_LANTERN
+красный песчаник: RED_SANDSTONE
+резной красный песчаник: CHISELED_RED_SANDSTONE
+пиленый красный песчаник: CUT_RED_SANDSTONE
+ступеньки из красного песчаника: RED_SANDSTONE_STAIRS
+повторяющий командный блок: REPEATING_COMMAND_BLOCK
+последовательный командный блок: CHAIN_COMMAND_BLOCK
+магма: MAGMA_BLOCK
+магмовый блок: MAGMA_BLOCK
+блок магмы: MAGMA_BLOCK
+блок незерского нароста: NETHER_WART_BLOCK
+блок адского нароста: NETHER_WART_BLOCK
+блок искажённого нароста: WARPED_WART_BLOCK
+блок искаженного нароста: WARPED_WART_BLOCK
+красные незерские кирпичи: RED_NETHER_BRICKS
+красный незерский кирпич: RED_NETHER_BRICKS
+красный кирпич незера: RED_NETHER_BRICKS
+красные незеритовые кирпичи: RED_NETHER_BRICKS
+красный незеритовый кирпич: RED_NETHER_BRICKS
+красные адские кирпичи: RED_NETHER_BRICKS
+красный адский кирпич: RED_NETHER_BRICKS
+костный блок: BONE_BLOCK
+блок из костной муки: BONE_BLOCK
+блок костной муки: BONE_BLOCK
+наблюдатель: OBSERVER
+шалкеровый ящик: SHULKER_BOX
+шалкер: SHULKER_BOX
+белый шалкеровый ящик: WHITE_SHULKER_BOX
+оранжевый шалкеровый ящик: ORANGE_SHULKER_BOX
+пурпурный шалкеровый ящик: MAGENTA_SHULKER_BOX
+голубой шалкеровый ящик: LIGHT_BLUE_SHULKER_BOX
+жёлтый шалкеровый ящик: YELLOW_SHULKER_BOX
+желтый шалкеровый ящик: YELLOW_SHULKER_BOX
+лаймовый шалкеровый ящик: LIME_SHULKER_BOX
+розовый шалкеровый ящик: PINK_SHULKER_BOX
+серый шалкеровый ящик: GRAY_SHULKER_BOX
+светло-серый шалкеровый ящик: LIGHT_GRAY_SHULKER_BOX
+бирюзовый шалкеровый ящик: CYAN_SHULKER_BOX
+фиолетовый шалкеровый ящик: PURPLE_SHULKER_BOX
+синий шалкеровый ящик: BLUE_SHULKER_BOX
+коричневый шалкеровый ящик: BROWN_SHULKER_BOX
+зелёный шалкеровый ящик: GREEN_SHULKER_BOX
+зеленый шалкеровый ящик: GREEN_SHULKER_BOX
+красный шалкеровый ящик: RED_SHULKER_BOX
+чёрный шалкеровый ящик: BLACK_SHULKER_BOX
+черный шалкеровый ящик: BLACK_SHULKER_BOX
+белый шалкер: WHITE_SHULKER_BOX
+оранжевый шалкер: ORANGE_SHULKER_BOX
+пурпурный шалкер: MAGENTA_SHULKER_BOX
+голубой шалкер: LIGHT_BLUE_SHULKER_BOX
+жёлтый шалкер: YELLOW_SHULKER_BOX
+желтый шалкер: YELLOW_SHULKER_BOX
+лаймовый шалкер: LIME_SHULKER_BOX
+розовый шалкер: PINK_SHULKER_BOX
+серый шалкер: GRAY_SHULKER_BOX
+светло-серый шалкер: LIGHT_GRAY_SHULKER_BOX
+бирюзовый шалкер: CYAN_SHULKER_BOX
+фиолетовый шалкер: PURPLE_SHULKER_BOX
+синий шалкер: BLUE_SHULKER_BOX
+коричневый шалкер: BROWN_SHULKER_BOX
+зелёный шалкер: GREEN_SHULKER_BOX
+зеленый шалкер: GREEN_SHULKER_BOX
+красный шалкер: RED_SHULKER_BOX
+чёрный шалкер: BLACK_SHULKER_BOX
+черный шалкер: BLACK_SHULKER_BOX
+белая глазурованная керамика: WHITE_GLAZED_TERRACOTTA
+оранжевая глазурованная керамика: ORANGE_GLAZED_TERRACOTTA
+пурпурная глазурованная керамика: MAGENTA_GLAZED_TERRACOTTA
+голубая глазурованная керамика: LIGHT_BLUE_GLAZED_TERRACOTTA
+жёлтая глазурованная керамика: YELLOW_GLAZED_TERRACOTTA
+желтая глазурованная керамика: YELLOW_GLAZED_TERRACOTTA
+лаймовая глазурованная керамика: LIME_GLAZED_TERRACOTTA
+розовая глазурованная керамика: PINK_GLAZED_TERRACOTTA
+серая глазурованная керамика: GRAY_GLAZED_TERRACOTTA
+светло-серая глазурованная керамика: LIGHT_GRAY_GLAZED_TERRACOTTA
+бирюзовая глазурованная керамика: CYAN_GLAZED_TERRACOTTA
+фиолетовая глазурованная керамика: PURPLE_GLAZED_TERRACOTTA
+синяя глазурованная керамика: BLUE_GLAZED_TERRACOTTA
+коричневая глазурованная керамика: BROWN_GLAZED_TERRACOTTA
+зелёная глазурованная керамика: GREEN_GLAZED_TERRACOTTA
+зеленая глазурованная керамика: GREEN_GLAZED_TERRACOTTA
+красная глазурованная керамика: RED_GLAZED_TERRACOTTA
+чёрная глазурованная керамика: BLACK_GLAZED_TERRACOTTA
+черная глазурованная керамика: BLACK_GLAZED_TERRACOTTA
+белый бетон: WHITE_CONCRETE
+оранжевый бетон: ORANGE_CONCRETE
+пурпурный бетон: MAGENTA_CONCRETE
+голубой бетон: LIGHT_BLUE_CONCRETE
+жёлтый бетон: YELLOW_CONCRETE
+желтый бетон: YELLOW_CONCRETE
+лаймовый бетон: LIME_CONCRETE
+розовый бетон: PINK_CONCRETE
+серый бетон: GRAY_CONCRETE
+светло-серый бетон: LIGHT_GRAY_CONCRETE
+бирюзовый бетон: CYAN_CONCRETE
+фиолетовый бетон: PURPLE_CONCRETE
+синий бетон: BLUE_CONCRETE
+коричневый бетон: BROWN_CONCRETE
+зелёный бетон: GREEN_CONCRETE
+зеленый бетон: GREEN_CONCRETE
+красный бетон: RED_CONCRETE
+чёрный бетон: BLACK_CONCRETE
+черный бетон: BLACK_CONCRETE
+белый сухой бетон: WHITE_CONCRETE_POWDER
+оранжевый сухой бетон: ORANGE_CONCRETE_POWDER
+пурпурный сухой бетон: MAGENTA_CONCRETE_POWDER
+голубой сухой бетон: LIGHT_BLUE_CONCRETE_POWDER
+жёлтый сухой бетон: YELLOW_CONCRETE_POWDER
+желтый сухой бетон: YELLOW_CONCRETE_POWDER
+лаймовый сухой бетон: LIME_CONCRETE_POWDER
+розовый сухой бетон: PINK_CONCRETE_POWDER
+серый сухой бетон: GRAY_CONCRETE_POWDER
+светло-серый сухой бетон: LIGHT_GRAY_CONCRETE_POWDER
+бирюзовый сухой бетон: CYAN_CONCRETE_POWDER
+фиолетовый сухой бетон: PURPLE_CONCRETE_POWDER
+синий сухой бетон: BLUE_CONCRETE_POWDER
+коричневый сухой бетон: BROWN_CONCRETE_POWDER
+зелёный сухой бетон: GREEN_CONCRETE_POWDER
+зеленый сухой бетон: GREEN_CONCRETE_POWDER
+красный сухой бетон: RED_CONCRETE_POWDER
+чёрный сухой бетон: BLACK_CONCRETE_POWDER
+черный сухой бетон: BLACK_CONCRETE_POWDER
+белый цемент: WHITE_CONCRETE_POWDER
+оранжевый цемент: ORANGE_CONCRETE_POWDER
+пурпурный цемент: MAGENTA_CONCRETE_POWDER
+голубой цемент: LIGHT_BLUE_CONCRETE_POWDER
+жёлтый цемент: YELLOW_CONCRETE_POWDER
+желтый цемент: YELLOW_CONCRETE_POWDER
+лаймовый цемент: LIME_CONCRETE_POWDER
+розовый цемент: PINK_CONCRETE_POWDER
+серый цемент: GRAY_CONCRETE_POWDER
+светло-серый цемент: LIGHT_GRAY_CONCRETE_POWDER
+бирюзовый цемент: CYAN_CONCRETE_POWDER
+фиолетовый цемент: PURPLE_CONCRETE_POWDER
+синий цемент: BLUE_CONCRETE_POWDER
+коричневый цемент: BROWN_CONCRETE_POWDER
+зелёный цемент: GREEN_CONCRETE_POWDER
+зеленый цемент: GREEN_CONCRETE_POWDER
+красный цемент: RED_CONCRETE_POWDER
+чёрный цемент: BLACK_CONCRETE_POWDER
+черный цемент: BLACK_CONCRETE_POWDER
+черепашье яйцо: TURTLE_EGG
+блок мёртвого трубчатого коралла: DEAD_TUBE_CORAL_BLOCK
+блок мёртвого коралла-мозговика: DEAD_BRAIN_CORAL_BLOCK
+блок мёртвого пузырчатого коралла: DEAD_BUBBLE_CORAL_BLOCK
+блок мёртвого огненного коралла: DEAD_FIRE_CORAL_BLOCK
+блок мёртвого рогового коралла: DEAD_HORN_CORAL_BLOCK
+блок мертвого трубчатого коралла: DEAD_TUBE_CORAL_BLOCK
+блок мертвого коралла-мозговика: DEAD_BRAIN_CORAL_BLOCK
+блок мертвого пузырчатого коралла: DEAD_BUBBLE_CORAL_BLOCK
+блок мертвого огненного коралла: DEAD_FIRE_CORAL_BLOCK
+блок мертвого рогового коралла: DEAD_HORN_CORAL_BLOCK
+блок трубчатого коралла: TUBE_CORAL_BLOCK
+блок коралла-мозговика: BRAIN_CORAL_BLOCK
+блок пузырчатого коралла: BUBBLE_CORAL_BLOCK
+блок огненного коралла: FIRE_CORAL_BLOCK
+блок рогового коралла: HORN_CORAL_BLOCK
+трубчатый коралл: TUBE_CORAL
+коралл-мозговик: BRAIN_CORAL
+пузырчатый коралл: BUBBLE_CORAL
+огненный коралл: FIRE_CORAL
+роговый коралл: HORN_CORAL
+роговой коралл: HORN_CORAL
+мёртвый коралл-мозговик: DEAD_BRAIN_CORAL
+мёртвый пузырчатый коралл: DEAD_BUBBLE_CORAL
+мёртвый огненный коралл: DEAD_FIRE_CORAL
+мёртвый роговый коралл: DEAD_HORN_CORAL
+мёртвый роговой коралл: DEAD_HORN_CORAL
+мёртвый трубчатый коралл: DEAD_TUBE_CORAL
+мертвый коралл-мозговик: DEAD_BRAIN_CORAL
+мертвый пузырчатый коралл: DEAD_BUBBLE_CORAL
+мертвый огненный коралл: DEAD_FIRE_CORAL
+мертвый роговый коралл: DEAD_HORN_CORAL
+мертвый роговой коралл: DEAD_HORN_CORAL
+мертвый трубчатый коралл: DEAD_TUBE_CORAL
+веерный трубчатый коралл: TUBE_CORAL_FAN
+веерный коралл-мозговик: BRAIN_CORAL_FAN
+веерный пузырчатый коралл: BUBBLE_CORAL_FAN
+веерный огненный коралл: FIRE_CORAL_FAN
+веерный роговый коралл: HORN_CORAL_FAN
+веерный роговой коралл: HORN_CORAL_FAN
+мёртвый веерный трубчатый коралл: DEAD_TUBE_CORAL_FAN
+мёртвый веерный коралл-мозговик: DEAD_BRAIN_CORAL_FAN
+мёртвый веерный пузырчатый коралл: DEAD_BUBBLE_CORAL_FAN
+мёртвый веерный огненный коралл: DEAD_FIRE_CORAL_FAN
+мёртвый веерный роговый коралл: DEAD_HORN_CORAL_FAN
+мёртвый веерный роговой коралл: DEAD_HORN_CORAL_FAN
+мертвый веерный трубчатый коралл: DEAD_TUBE_CORAL_FAN
+мертвый веерный коралл-мозговик: DEAD_BRAIN_CORAL_FAN
+мертвый веерный пузырчатый коралл: DEAD_BUBBLE_CORAL_FAN
+мертвый веерный огненный коралл: DEAD_FIRE_CORAL_FAN
+мертвый веерный роговый коралл: DEAD_HORN_CORAL_FAN
+мертвый веерный роговой коралл: DEAD_HORN_CORAL_FAN
+синий лёд: BLUE_ICE
+синий лед: BLUE_ICE
+морской источник: CONDUIT
+ступеньки из полированного гранита: POLISHED_GRANITE_STAIRS
+ступеньки из гладкого красного песчаника: SMOOTH_RED_SANDSTONE_STAIRS
+ступеньки из замшелого каменного кирпича: MOSSY_STONE_BRICK_STAIRS
+ступеньки из полированного диорита: POLISHED_DIORITE_STAIRS
+замшелые булыжные ступеньки: MOSSY_COBBLESTONE_STAIRS
+ступеньки из эндернякового кирпича: END_STONE_BRICK_STAIRS
+каменные ступеньки: STONE_STAIRS
+ступеньки из гладкого песчаника: SMOOTH_SANDSTONE_STAIRS
+ступеньки из гладкого кварца: SMOOTH_QUARTZ_STAIRS
+гранитные ступеньки: GRANITE_STAIRS
+андезитовые ступеньки: ANDESITE_STAIRS
+ступеньки из красного незерского кирпича: RED_NETHER_BRICK_STAIRS
+ступеньки из полированного андезита: POLISHED_ANDESITE_STAIRS
+диоритовые ступеньки: DIORITE_STAIRS
+плита из полированного гранита: POLISHED_GRANITE_SLAB
+плита из гладкого красного песчаника: SMOOTH_RED_SANDSTONE_SLAB
+плита из замшелого каменного кирпича: MOSSY_STONE_BRICK_SLAB
+плита из полированного диорита: POLISHED_DIORITE_SLAB
+замшелая булыжная плита: MOSSY_COBBLESTONE_SLAB
+плита из эндернякового кирпича: END_STONE_BRICK_SLAB
+плита из гладкого песчаника: SMOOTH_SANDSTONE_SLAB
+плита из гладкого кварца: SMOOTH_QUARTZ_SLAB
+гранитная плита: GRANITE_SLAB
+андезитовая плита: ANDESITE_SLAB
+плита из красного незерского кирпича: RED_NETHER_BRICK_SLAB
+плита из полированного андезита: POLISHED_ANDESITE_SLAB
+диоритовая плита: DIORITE_SLAB
+подмостки: SCAFFOLDING
+железная дверь: IRON_DOOR
+дубовая дверь: OAK_DOOR
+еловая дверь: SPRUCE_DOOR
+берёзовая дверь: BIRCH_DOOR
+березовая дверь: BIRCH_DOOR
+дверь из тропического дерева: JUNGLE_DOOR
+дверь из тропической древесины: JUNGLE_DOOR
+акациевая дверь: ACACIA_DOOR
+дверь из тёмного дуба: DARK_OAK_DOOR
+дверь из темного дуба: DARK_OAK_DOOR
+багровая дверь: CRIMSON_DOOR
+искажённая дверь: WARPED_DOOR
+искаженная дверь: WARPED_DOOR
+редстоуновый повторитель: REPEATER
+повторитель: REPEATER
+редстоуновый компаратор: COMPARATOR
+компаратор: COMPARATOR
+черепаший панцирь: TURTLE_HELMET
+черепаший шлем: TURTLE_HELMET
+щиток: SCUTE
+щиток черепахи: SCUTE
+черепаший щиток: SCUTE
+огниво: FLINT_AND_STEEL
+зажигалка: FLINT_AND_STEEL
+кремень и кресало: FLINT_AND_STEEL
+яблоко: APPLE
+лук: BOW
+стрела: ARROW
+уголь: COAL
+древесный уголь: CHARCOAL
+алмаз: DIAMOND
+железный слиток: IRON_INGOT
+золотой слиток: GOLD_INGOT
+незеритовый слиток: NETHERITE_INGOT
+незеритовый лом: NETHERITE_SCRAP
+деревянный меч: WOODEN_SWORD
+деревянная лопата: WOODEN_SHOVEL
+деревянная кирка: WOODEN_PICKAXE
+деревянный топор: WOODEN_AXE
+деревянная мотыга: WOODEN_HOE
+каменный меч: STONE_SWORD
+каменная лопата: STONE_SHOVEL
+каменная кирка: STONE_PICKAXE
+каменный топор: STONE_AXE
+каменная мотыга: STONE_HOE
+золотой меч: GOLDEN_SWORD
+золотая лопата: GOLDEN_SHOVEL
+золотая кирка: GOLDEN_PICKAXE
+золотой топор: GOLDEN_AXE
+золотая мотыга: GOLDEN_HOE
+железный меч: IRON_SWORD
+железная лопата: IRON_SHOVEL
+железная кирка: IRON_PICKAXE
+железный топор: IRON_AXE
+железная мотыга: IRON_HOE
+алмазный меч: DIAMOND_SWORD
+алмазная лопата: DIAMOND_SHOVEL
+алмазная кирка: DIAMOND_PICKAXE
+алмазный топор: DIAMOND_AXE
+алмазная мотыга: DIAMOND_HOE
+незеритовый меч: NETHERITE_SWORD
+незеритовая лопата: NETHERITE_SHOVEL
+незеритовая кирка: NETHERITE_PICKAXE
+незеритовый топор: NETHERITE_AXE
+незеритовая мотыга: NETHERITE_HOE
+палка: STICK
+миска: BOWL
+тарелка: BOWL
+тушёные грибы: MUSHROOM_STEW
+тушеные грибы: MUSHROOM_STEW
+нить: STRING
+нитка: STRING
+перо: FEATHER
+порох: GUNPOWDER
+семена пшеницы: WHEAT_SEEDS
+пшеница: WHEAT
+хлеб: BREAD
+кожаный шлем: LEATHER_HELMET
+кожаная куртка: LEATHER_CHESTPLATE
+кожаный нагрудник: LEATHER_CHESTPLATE
+кожаные штаны: LEATHER_LEGGINGS
+кожаные поножи: LEATHER_LEGGINGS
+кожаные ботинки: LEATHER_BOOTS
+койф: CHAINMAIL_HELMET
+кольчужный шлем: CHAINMAIL_HELMET
+кольчуга: CHAINMAIL_CHESTPLATE
+кольчужный нагрудник: CHAINMAIL_CHESTPLATE
+кольчужные поножи: CHAINMAIL_LEGGINGS
+кольчужные ботинки: CHAINMAIL_BOOTS
+железный шлем: IRON_HELMET
+железный нагрудник: IRON_CHESTPLATE
+железные поножи: IRON_LEGGINGS
+железные ботинки: IRON_BOOTS
+алмазный шлем: DIAMOND_HELMET
+алмазный нагрудник: DIAMOND_CHESTPLATE
+алмазные поножи: DIAMOND_LEGGINGS
+алмазные ботинки: DIAMOND_BOOTS
+золотой шлем: GOLDEN_HELMET
+золотой нагрудник: GOLDEN_CHESTPLATE
+золотые поножи: GOLDEN_LEGGINGS
+золотые ботинки: GOLDEN_BOOTS
+незеритовый шлем: NETHERITE_HELMET
+незеритовый нагрудник: NETHERITE_CHESTPLATE
+незеритовые поножи: NETHERITE_LEGGINGS
+незеритовые ботинки: NETHERITE_BOOTS
+кремень: FLINT
+сырая свинина: PORKCHOP
+свинина: PORKCHOP
+харам: PORKCHOP
+жареная свинина: COOKED_PORKCHOP
+жареный харам: COOKED_PORKCHOP
+картина: PAINTING
+золотое яблоко: GOLDEN_APPLE
+зачарованное золотое яблоко: ENCHANTED_GOLDEN_APPLE
+яблоко нотча: enchanted_golden_apple
+дубовая табличка: OAK_SIGN
+табличка: OAK_SIGN
+еловая табличка: SPRUCE_SIGN
+берёзовая табличка: BIRCH_SIGN
+березовая табличка: BIRCH_SIGN
+табличка из тропического дерева: JUNGLE_SIGN
+акациевая табличка: ACACIA_SIGN
+табличка из тёмного дуба: DARK_OAK_SIGN
+табличка из темного дуба: DARK_OAK_SIGN
+багровая табличка: CRIMSON_SIGN
+искажённая табличка: WARPED_SIGN
+искаженная табличка: WARPED_SIGN
+ведро: BUCKET
+пустое ведро: BUCKET
+ведро воды: WATER_BUCKET
+ведро лавы: LAVA_BUCKET
+вагонетка: MINECART
+седло: SADDLE
+редстоун: REDSTONE
+редстоуновая пыль: REDSTONE
+красная пыль: REDSTONE
+редолит: REDSTONE
+снежок: SNOWBALL
+дубовая лодка: OAK_BOAT
+кожа: LEATHER
+ведро молока: MILK_BUCKET
+иглобрюх в ведре: PUFFERFISH_BUCKET
+лосось в ведре: SALMON_BUCKET
+треска в ведре: COD_BUCKET
+тропическая рыба в ведре: TROPICAL_FISH_BUCKET
+кирпич: BRICK
+комок глины: CLAY_BALL
+шарик глины: CLAY_BALL
+блок сушёной ламинарии: DRIED_KELP_BLOCK
+блок сушеной ламинарии: DRIED_KELP_BLOCK
+бумага: PAPER
+книга: BOOK
+сгусток слизи: SLIME_BALL
+грузовая вагонетка: CHEST_MINECART
+вагонетка с сундуком: CHEST_MINECART
+самоходная вагонетка: FURNACE_MINECART
+вагонетка с печкой: FURNACE_MINECART
+яйцо: EGG
+компас: COMPASS
+удочка: FISHING_ROD
+часы: CLOCK
+светокаменная пыль: GLOWSTONE_DUST
+светопыль: GLOWSTONE_DUST
+сырая треска: COD
+сырой лосось: SALMON
+рыба-клоун: TROPICAL_FISH
+тропическая рыба: TROPICAL_FISH
+иглобрюх: PUFFERFISH
+жареная треска: COOKED_COD
+жареный лосось: COOKED_SALMON
+чернильный мешок: INK_SAC
+какао-бобы: COCOA_BEANS
+лазурит: LAPIS_LAZULI
+белый краситель: WHITE_DYE
+оранжевый краситель: ORANGE_DYE
+пурпурный краситель: MAGENTA_DYE
+голубой краситель: LIGHT_BLUE_DYE
+жёлтый краситель: YELLOW_DYE
+желтый краситель: YELLOW_DYE
+лаймовый краситель: LIME_DYE
+розовый краситель: PINK_DYE
+серый краситель: GRAY_DYE
+светло-серый краситель: LIGHT_GRAY_DYE
+бирюзовый краситель: CYAN_DYE
+фиолетовый краситель: PURPLE_DYE
+синий краситель: BLUE_DYE
+коричневый краситель: BROWN_DYE
+зелёный краситель: GREEN_DYE
+зеленый краситель: GREEN_DYE
+красный краситель: RED_DYE
+чёрный краситель: BLACK_DYE
+черный краситель: BLACK_DYE
+костная мука: BONE_MEAL
+кость: BONE
+сахар: SUGAR
+торт: CAKE
+белая кровать: WHITE_BED
+оранжевая кровать: ORANGE_BED
+пурпурная кровать: MAGENTA_BED
+голубая кровать: LIGHT_BLUE_BED
+жёлтая кровать: YELLOW_BED
+желтая кровать: YELLOW_BED
+лаймовая кровать: LIME_BED
+розовая кровать: PINK_BED
+серая кровать: GRAY_BED
+светло-серая кровать: LIGHT_GRAY_BED
+бирюзовая кровать: CYAN_BED
+фиолетовая кровать: PURPLE_BED
+синяя кровать: BLUE_BED
+коричневая кровать: BROWN_BED
+зелёная кровать: GREEN_BED
+зеленая кровать: GREEN_BED
+красная кровать: RED_BED
+чёрная кровать: BLACK_BED
+черная кровать: BLACK_BED
+печенье: COOKIE
+карта: FILLED_MAP
+ножницы: SHEARS
+ломтик арбуза: MELON_SLICE
+сушёная ламинария: DRIED_KELP
+сушеная ламинария: DRIED_KELP
+семена тыквы: PUMPKIN_SEEDS
+тыквенные семена: PUMPKIN_SEEDS
+семена арбуза: MELON_SEEDS
+арбузные семена: MELON_SEEDS
+сырая говядина: BEEF
+говядина: BEEF
+стейк: COOKED_BEEF
+жареная говядина: COOKED_BEEF
+курятина: CHICKEN
+курица: CHICKEN
+сырая курятина: CHICKEN
+сырая курица: CHICKEN
+жареная курица: COOKED_CHICKEN
+жареная курятина: COOKED_CHICKEN
+гнилая плоть: ROTTEN_FLESH
+эндер-жемчуг: ENDER_PEARL
+эндер жемчуг: ENDER_PEARL
+жемчуг края: ENDER_PEARL
+огненный стержень: BLAZE_ROD
+огненный жезл: BLAZE_ROD
+стержень ифрита: BLAZE_ROD
+стержень блейза: BLAZE_ROD
+жезл ифрита: BLAZE_ROD
+жезл блейза: BLAZE_ROD
+слеза гаста: GHAST_TEAR
+кусочек золота: GOLD_NUGGET
+золотой самородок: GOLD_NUGGET
+золотой кусочек: GOLD_NUGGET
+незерский нарост: NETHER_WART
+нарост незера: NETHER_WART
+нарост из незера: NETHER_WART
+адский нарост: NETHER_WART
+бутылочка: GLASS_BOTTLE
+пузырёк: GLASS_BOTTLE
+пузырек: GLASS_BOTTLE
+пустая бутылочка: GLASS_BOTTLE
+пустой пузырёк: GLASS_BOTTLE
+пустой пузырек: GLASS_BOTTLE
+стеклянная бутылочка: GLASS_BOTTLE
+стеклянный пузырёк: GLASS_BOTTLE
+стеклянный пузырек: GLASS_BOTTLE
+паучий глаз: SPIDER_EYE
+глаз паука: SPIDER_EYE
+маринованный паучий глаз: FERMENTED_SPIDER_EYE
+маринованный глаз паука: FERMENTED_SPIDER_EYE
+огненный порошок: BLAZE_POWDER
+порошок блейза: BLAZE_POWDER
+порошок ифрита: BLAZE_POWDER
+сгусток магмы: MAGMA_CREAM
+зельеварка: BREWING_STAND
+варочная стойка: BREWING_STAND
+котёл: CAULDRON
+котел: CAULDRON
+котелок: CAULDRON
+око эндера: EYE_OF_ENDER
+око края: EYE_OF_ENDER
+сверкающий ломтик арбуза: GLISTERING_MELON_SLICE
+сверкающий арбуз: GLISTERING_MELON_SLICE
+яйцо призыва летучей мыши: BAT_SPAWN_EGG
+яйцо призыва пчелы: BEE_SPAWN_EGG
+яйцо призыва всполоха: BLAZE_SPAWN_EGG
+яйцо призыва кошки: CAT_SPAWN_EGG
+яйцо призыва пещерного паука: CAVE_SPIDER_SPAWN_EGG
+яйцо призыва курицы: CHICKEN_SPAWN_EGG
+яйцо призыва трески: COD_SPAWN_EGG
+яйцо призыва коровы: COW_SPAWN_EGG
+яйцо призыва крипера: CREEPER_SPAWN_EGG
+яйцо призыва дельфина: DOLPHIN_SPAWN_EGG
+яйцо призыва осла: DONKEY_SPAWN_EGG
+яйцо призыва утопленника: DROWNED_SPAWN_EGG
+яйцо призыва древнего стража: ELDER_GUARDIAN_SPAWN_EGG
+яйцо призыва эндермена: ENDERMAN_SPAWN_EGG
+яйцо призыва эндермита: ENDERMITE_SPAWN_EGG
+яйцо призыва заклинателя: EVOKER_SPAWN_EGG
+яйцо призыва лисицы: FOX_SPAWN_EGG
+яйцо призыва гаста: GHAST_SPAWN_EGG
+яйцо призыва стража: GUARDIAN_SPAWN_EGG
+яйцо призыва хоглина: HOGLIN_SPAWN_EGG
+яйцо призыва лошади: HORSE_SPAWN_EGG
+яйцо призыва кадавра: HUSK_SPAWN_EGG
+яйцо призыва ламы: LLAMA_SPAWN_EGG
+яйцо призыва магмового куба: MAGMA_CUBE_SPAWN_EGG
+яйцо призыва муухомора: MOOSHROOM_SPAWN_EGG
+яйцо призыва мула: MULE_SPAWN_EGG
+яйцо призыва оцелота: OCELOT_SPAWN_EGG
+яйцо призыва панды: PANDA_SPAWN_EGG
+яйцо призыва попугая: PARROT_SPAWN_EGG
+яйцо призыва фантома: PHANTOM_SPAWN_EGG
+яйцо призыва свиньи: PIG_SPAWN_EGG
+яйцо призыва пиглина: PIGLIN_SPAWN_EGG
+яйцо призыва брутального пиглина: PIGLIN_BRUTE_SPAWN_EGG
+яйцо призыва разбойника: PILLAGER_SPAWN_EGG
+яйцо призыва белого медведя: POLAR_BEAR_SPAWN_EGG
+яйцо призыва иглобрюха: PUFFERFISH_SPAWN_EGG
+яйцо призыва кролика: RABBIT_SPAWN_EGG
+яйцо призыва разорителя: RAVAGER_SPAWN_EGG
+яйцо призыва лосося: SALMON_SPAWN_EGG
+яйцо призыва овцы: SHEEP_SPAWN_EGG
+яйцо призыва шалкера: SHULKER_SPAWN_EGG
+яйцо призыва чешуйницы: SILVERFISH_SPAWN_EGG
+яйцо призыва скелета: SKELETON_SPAWN_EGG
+яйцо призыва лошади-скелета: SKELETON_HORSE_SPAWN_EGG
+яйцо призыва слизня: SLIME_SPAWN_EGG
+яйцо призыва паука: SPIDER_SPAWN_EGG
+яйцо призыва спрута: SQUID_SPAWN_EGG
+яйцо призыва зимогора: STRAY_SPAWN_EGG
+яйцо призыва лавомерки: STRIDER_SPAWN_EGG
+яйцо призыва ламы торговца: TRADER_LLAMA_SPAWN_EGG
+яйцо призыва тропической рыбы: TROPICAL_FISH_SPAWN_EGG
+яйцо призыва черепахи: TURTLE_SPAWN_EGG
+яйцо призыва вредины: VEX_SPAWN_EGG
+яйцо призыва крестьянина: VILLAGER_SPAWN_EGG
+яйцо призыва поборника: VINDICATOR_SPAWN_EGG
+яйцо призыва странствующего торговца: WANDERING_TRADER_SPAWN_EGG
+яйцо призыва ведьмы: WITCH_SPAWN_EGG
+яйцо призыва визер-скелета: WITHER_SKELETON_SPAWN_EGG
+яйцо призыва волка: WOLF_SPAWN_EGG
+яйцо призыва зоглина: ZOGLIN_SPAWN_EGG
+яйцо призыва зомби: ZOMBIE_SPAWN_EGG
+яйцо призыва: ZOMBIE_SPAWN_EGG
+яп: ZOMBIE_SPAWN_EGG
+яйцо призыва лошади-зомби: ZOMBIE_HORSE_SPAWN_EGG
+яйцо призыва зомби-крестьянина: ZOMBIE_VILLAGER_SPAWN_EGG
+яйцо призыва зомбифицированного пиглина: ZOMBIFIED_PIGLIN_SPAWN_EGG
+пузырёк опыта: EXPERIENCE_BOTTLE
+пузырек опыта: EXPERIENCE_BOTTLE
+огненный заряд: FIRE_CHARGE
+огненный шар: FIRE_CHARGE
+фаерболл: FIRE_CHARGE
+фаербол: FIRE_CHARGE
+книга и перо: WRITABLE_BOOK
+завершённая книга: WRITTEN_BOOK
+завершенная книга: WRITTEN_BOOK
+изумруд: EMERALD
+рамка: ITEM_FRAME
+цветочный горшок: FLOWER_POT
+горшок: FLOWER_POT
+морковь: CARROT
+морковка: CARROT
+картофель: POTATO
+картошка: POTATO
+печёный картофель: BAKED_POTATO
+печеный картофель: BAKED_POTATO
+печёная картошка: BAKED_POTATO
+печеная картошка: BAKED_POTATO
+жареный картофель: BAKED_POTATO
+жареная картошка: BAKED_POTATO
+ядовитый картофель: POISONOUS_POTATO
+ядовитая картошка: POISONOUS_POTATO
+гнилой картофель: POISONOUS_POTATO
+гнилая картошка: POISONOUS_POTATO
+чистая карта: MAP
+пустая карта: MAP
+золотая морковь: GOLDEN_CARROT
+золотая морковка: GOLDEN_CARROT
+череп: SKELETON_SKULL
+череп визер-скелета: WITHER_SKELETON_SKULL
+голова игрока: PLAYER_HEAD
+голова: PLAYER_HEAD
+голова зомби: ZOMBIE_HEAD
+голова крипера: CREEPER_HEAD
+голова дракона: DRAGON_HEAD
+удочка с морковкой: CARROT_ON_A_STICK
+удочка с морковью: CARROT_ON_A_STICK
+морковка на удочке: CARROT_ON_A_STICK
+морковь на удочке: CARROT_ON_A_STICK
+удочка с искажённым грибом: WARPED_FUNGUS_ON_A_STICK
+удочка с искаженным грибом: WARPED_FUNGUS_ON_A_STICK
+звезда незера: NETHER_STAR
+звезда ада: NETHER_STAR
+адская звезда: NETHER_STAR
+тыквенный пирог: PUMPKIN_PIE
+фейерверк: FIREWORK_ROCKET
+пиротехническая звезда: FIREWORK_STAR
+пиротехнический заряд: FIREWORK_STAR
+чародейская книга: ENCHANTED_BOOK
+незерский кирпич: NETHER_BRICK
+адский кирпич: NETHER_BRICK
+незеритовый кирпич: NETHER_BRICK
+незер-кварц: QUARTZ
+адский кварц: QUARTZ
+кварц: QUARTZ
+вагонетка с динамитом: TNT_MINECART
+загрузочная вагонетка: HOPPER_MINECART
+вагонетка с воронкой: HOPPER_MINECART
+осколок призмарина: PRISMARINE_SHARD
+призмариновый осколок: PRISMARINE_SHARD
+кристалл призмарина: PRISMARINE_CRYSTALS
+кристаллы призмарина: PRISMARINE_CRYSTALS
+призмариновый кристалл: PRISMARINE_CRYSTALS
+призмариновые кристаллы: PRISMARINE_CRYSTALS
+сырая крольчатина: RABBIT
+крольчатина: RABBIT
+жареная крольчатина: COOKED_RABBIT
+тушёный кролик: RABBIT_STEW
+тушеный кролик: RABBIT_STEW
+рагу из кролика: RABBIT_STEW
+кроличье рагу: RABBIT_STEW
+кроличья лапка: RABBIT_FOOT
+кроличья шкурка: RABBIT_HIDE
+кроличья шкура: RABBIT_HIDE
+стойка для брони: ARMOR_STAND
+железная конская броня: IRON_HORSE_ARMOR
+золотая конская броня: GOLDEN_HORSE_ARMOR
+алмазная конская броня: DIAMOND_HORSE_ARMOR
+кожаная конская броня: LEATHER_HORSE_ARMOR
+поводок: LEAD
+лассо: LEAD
+бирка: NAME_TAG
+сырая баранина: MUTTON
+баранина: MUTTON
+жареная баранина: COOKED_MUTTON
+белый флаг: WHITE_BANNER
+оранжевый флаг: ORANGE_BANNER
+пурпурный флаг: MAGENTA_BANNER
+голубой флаг: LIGHT_BLUE_BANNER
+жёлтый флаг: YELLOW_BANNER
+желтый флаг: YELLOW_BANNER
+лаймовый флаг: LIME_BANNER
+розовый флаг: PINK_BANNER
+серый флаг: GRAY_BANNER
+светло-серый флаг: LIGHT_GRAY_BANNER
+бирюзовый флаг: CYAN_BANNER
+фиолетовый флаг: PURPLE_BANNER
+синий флаг: BLUE_BANNER
+коричневый флаг: BROWN_BANNER
+зелёный флаг: GREEN_BANNER
+зеленый флаг: GREEN_BANNER
+красный флаг: RED_BANNER
+чёрный флаг: BLACK_BANNER
+черный флаг: BLACK_BANNER
+кристалл энда: END_CRYSTAL
+кристалл края: END_CRYSTAL
+плод хоруса: CHORUS_FRUIT
+прожаренный плод хоруса: POPPED_CHORUS_FRUIT
+жареный плод хоруса: POPPED_CHORUS_FRUIT
+свёкла: BEETROOT
+свекла: BEETROOT
+семена свёклы: BEETROOT_SEEDS
+семена свеклы: BEETROOT_SEEDS
+свекольные семена: BEETROOT_SEEDS
+свекольный суп: BEETROOT_SOUP
+суп из свеклы: BEETROOT_SOUP
+суп из свёклы: BEETROOT_SOUP
+борщ: BEETROOT_SOUP
+свекольник: BEETROOT_SOUP
+драконье дыхание: DRAGON_BREATH
+дыхание дракона: DRAGON_BREATH
+спектральная стрела: SPECTRAL_ARROW
+щит: SHIELD
+элитры: ELYTRA
+элитра: ELYTRA
+еловая лодка: SPRUCE_BOAT
+берёзовая лодка: BIRCH_BOAT
+березовая лодка: BIRCH_BOAT
+лодка из тропического дерева: JUNGLE_BOAT
+лодка из тропической древесины: JUNGLE_BOAT
+акациевая лодка: ACACIA_BOAT
+лодка из тёмного дуба: DARK_OAK_BOAT
+лодка из темного дуба: DARK_OAK_BOAT
+тотем бессмертия: TOTEM_OF_UNDYING
+панцирь шалкера: SHULKER_SHELL
+кусочек железа: IRON_NUGGET
+железный самородок: IRON_NUGGET
+железный кусочек: IRON_NUGGET
+пластинка 13: MUSIC_DISC_13
+пластинка cat: MUSIC_DISC_CAT
+пластинка blocks: MUSIC_DISC_BLOCKS
+пластинка chirp: MUSIC_DISC_CHIRP
+пластинка far: MUSIC_DISC_FAR
+пластинка mall: MUSIC_DISC_MALL
+пластинка mellohi: MUSIC_DISC_MELLOHI
+пластинка stal: MUSIC_DISC_STAL
+пластинка strad: MUSIC_DISC_STRAD
+пластинка ward: MUSIC_DISC_WARD
+пластинка 11: MUSIC_DISC_11
+пластинка wait: MUSIC_DISC_WAIT
+пластинка pigstep: MUSIC_DISC_PIGSTEP
+трезубец: TRIDENT
+мембрана фантома: PHANTOM_MEMBRANE
+раковина наутилуса: NAUTILUS_SHELL
+сердце моря: HEART_OF_THE_SEA
+арбалет: CROSSBOW
+загадочное рагу: SUSPICIOUS_STEW
+ткацкий станок: LOOM
+узор флага цветок: FLOWER_BANNER_PATTERN
+узор флага крипер: CREEPER_BANNER_PATTERN
+узор флага череп: SKULL_BANNER_PATTERN
+узор флага моджанг: MOJANG_BANNER_PATTERN
+узор флага штука: MOJANG_BANNER_PATTERN
+узор флага нечто: MOJANG_BANNER_PATTERN
+узор флага глобус: GLOBE_BANNER_PATTERN
+узор флага рыло: PIGLIN_BANNER_PATTERN
+компостница: COMPOSTER
+бочка: BARREL
+коптильня: SMOKER
+плавильная печь: BLAST_FURNACE
+стол картографа: CARTOGRAPHY_TABLE
+стол лучника: FLETCHING_TABLE
+точило: GRINDSTONE
+кафедра: LECTERN
+стол кузнеца: SMITHING_TABLE
+камнерез: STONECUTTER
+колокол: BELL
+фонарь: LANTERN
+фонарь душ: SOUL_LANTERN
+сладкие ягоды: SWEET_BERRIES
+костёр: CAMPFIRE
+костёр душ: SOUL_CAMPFIRE
+костер: CAMPFIRE
+костер душ: SOUL_CAMPFIRE
+грибосвет: SHROOMLIGHT
+пчелиные соты: HONEYCOMB
+пчелиное гнездо: BEE_NEST
+улей: BEEHIVE
+бутылочка мёда: HONEY_BOTTLE
+блок мёда: HONEY_BLOCK
+бутылочка меда: HONEY_BOTTLE
+блок меда: HONEY_BLOCK
+блок пчелиных сот: HONEYCOMB_BLOCK
+магнетит: LODESTONE
+незеритовый блок: NETHERITE_BLOCK
+древние обломки: ANCIENT_DEBRIS
+мишень: TARGET
+плачущий обсидиан: CRYING_OBSIDIAN
+чернит: BLACKSTONE
+чернитная плита: BLACKSTONE_SLAB
+чернитные ступеньки: BLACKSTONE_STAIRS
+золочёный чернит: GILDED_BLACKSTONE
+золоченый чернит: GILDED_BLACKSTONE
+полированный чернит: POLISHED_BLACKSTONE
+плита из полированного чернита: POLISHED_BLACKSTONE_SLAB
+ступеньки из полированного чернита: POLISHED_BLACKSTONE_STAIRS
+резной полированный чернит: CHISELED_POLISHED_BLACKSTONE
+полированно-чернитные кирпичи: POLISHED_BLACKSTONE_BRICKS
+плита из полированно-чернитного кирпича: POLISHED_BLACKSTONE_BRICK_SLAB
+ступеньки из полированно-чернитного кирпича: POLISHED_BLACKSTONE_BRICK_STAIRS
+потрескавшиеся полированно-чернитные кирпичи: CRACKED_POLISHED_BLACKSTONE_BRICKS
+якорь возрождения: RESPAWN_ANCHOR
+зелье: POTION
+взрывное зелье: SPLASH_POTION
+волшебная стрела: TIPPED_ARROW
+стрела с эффектом: TIPPED_ARROW
+стрела с зельем: TIPPED_ARROW
+обработанная стрела: TIPPED_ARROW
+туманное зелье: LINGERING_POTION
+осадочное зелье: LINGERING_POTION
+оседающее зелье: LINGERING_POTION
+взвешенное зелье: LINGERING_POTION

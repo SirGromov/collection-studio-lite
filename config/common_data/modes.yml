@@ -1,0 +1,289 @@
+default_mode: "12"
+### Стандартный режим, если config/version
+### не содержится в списке этого конфига
+### (Защита от дебилов)
+
+### Перечисление режимов, которые читает компилятор
+### имена режимов отсюда используются везде.
+
+### Ключ - техническое имя режима (Для config.yml/version и permissions.yml)
+### mode_name - название режима для консоли
+### content_start - начало ключа контента
+### message_start - начало ключа сообщения
+### case_start - начало ключа кейса
+### version - название папки с конфигами для версии
+### db_version - версия для базы данных контента и кейса
+### file_suffix - название режима для %m плейсхолдера в config/input_file
+### server - название сервера, где будет работать кейс
+### default_icon - контент стандартной иконки кейса
+### boss_difficulties - ранкинг сложностей боссов
+"12":
+    mode_name: SkyBlock Classic
+    content_start: skyblock_
+    message_start: коллекция.скайблок.
+    case_start: SkyBlock_
+    version: "1.12"
+    db_version: v1_12_R1
+    file_suffix: сб_олд
+    server: 'skyblock$'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: ['legendary', 'forbidden']
+    shardite_costs:
+        common: 20
+        uncommon: 50
+        epic: 100
+        exotic: 150
+        legendary: 300
+        forbidden: 500
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- skull_item:3:1:none:none:none:tags=CgAACgAKU2t1bGxPd25lcggAAklkACRhMjZmMjM3NS1jZmZiLTVlOTItYjhhMC0zYmU1N2VhNzlmOGYKAApQcm9wZXJ0aWVzCQAIdGV4dHVyZXMKAAAAAQgABVZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAAAA=='
+    boss_difficulties:
+        health:
+            0: 0
+            1: 250
+            2: 500
+            3: 1000
+            4: 3000
+            5: 6000
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 5
+            3: 20
+            4: 40
+            5: 60
+            6: 99999
+
+16sb:
+    mode_name: SkyBlock RPG
+    content_start: skyblock_rpg_
+    message_start: коллекция.скайблок.рпг.
+    case_start: SkyBlock_RPG_
+    version: "1.16"
+    db_version: v1_16_R3
+    file_suffix: сб_рпг
+    server: 'skyblock-shard.*'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: [ 'exotic', 'legendary', 'forbidden' ]
+    shardite_costs:
+        common: 2
+        uncommon: 5
+        epic: 10
+        exotic: 15
+        legendary: 30
+        forbidden: 50
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAKU2t1bGxPd25lcgsAAklkAAAABKJvI3XP+16SuKA75X6nn48KAApQcm9wZXJ0aWVzCQAIdGV4dHVyZXMKAAAAAQgABVZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAAAA=='
+    boss_difficulties:
+        health:
+            0: 0
+            1: 100
+            2: 250
+            3: 500
+            4: 750
+            5: 1500
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 7
+            3: 10
+            4: 15
+            5: 20
+            6: 99999
+
+16sv:
+    mode_name: Survival
+    content_start: survival_
+    message_start: коллекция.выживание.
+    case_start: Survival_
+    version: "1.16"
+    db_version: v1_16_R3
+    file_suffix: сурв
+    server: 'survival_new$'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: []
+    shardite_costs:
+        common: 2
+        uncommon: 5
+        epic: 10
+        exotic: 15
+        legendary: 30
+        forbidden: 50
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAKU2t1bGxPd25lcgsAAklkAAAABKJvI3XP+16SuKA75X6nn48KAApQcm9wZXJ0aWVzCQAIdGV4dHVyZXMKAAAAAQgABVZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAAAA=='
+    boss_difficulties:
+        health:
+            0: 0
+            1: 125
+            2: 250
+            3: 500
+            4: 1500
+            5: 3000
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 5
+            3: 10
+            4: 20
+            5: 30
+            6: 99999
+
+21sv:
+    mode_name: Survival 1.21
+    content_start: survival_
+    message_start: коллекция.выживание.
+    case_start: Survival_
+    version: "1.21"
+    db_version: v1_21_R1
+    file_suffix: сурв
+    server: 'survival_new$'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: []
+    shardite_costs:
+        common: 2
+        uncommon: 5
+        epic: 10
+        exotic: 15
+        legendary: 30
+        forbidden: 50
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAHcHJvZmlsZQsAAmlkAAAABKJvI3XP+16SuKA75X6nn48JAApwcm9wZXJ0aWVzCgAAAAEIAARuYW1lAAh0ZXh0dXJlcwgABXZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAA'
+    boss_difficulties:
+        health:
+            0: 0
+            1: 125
+            2: 250
+            3: 500
+            4: 1500
+            5: 3000
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 5
+            3: 10
+            4: 20
+            5: 30
+            6: 99999
+21anc:
+    mode_name: Anarchy 1.21
+    content_start: anarchy_
+    message_start: коллекция.анархия.
+    case_start: Anarchy_
+    version: "1.21"
+    db_version: v1_21_R1
+    file_suffix: анк
+    server: 'survival_new$'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: []
+    shardite_costs:
+        common: 2
+        uncommon: 5
+        epic: 10
+        exotic: 15
+        legendary: 30
+        forbidden: 50
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAHcHJvZmlsZQsAAmlkAAAABKJvI3XP+16SuKA75X6nn48JAApwcm9wZXJ0aWVzCgAAAAEIAARuYW1lAAh0ZXh0dXJlcwgABXZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAA'
+    boss_difficulties:
+        health:
+            0: 0
+            1: 125
+            2: 250
+            3: 500
+            4: 1500
+            5: 3000
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 5
+            3: 10
+            4: 20
+            5: 30
+            6: 99999
+21sbc:
+    mode_name: SkyBlock Classic 1.21
+    content_start: skyblock_cbt_
+    message_start: коллекция.збт_скайблок.
+    case_start: SkyBlock_CBT_
+    version: "1.21"
+    db_version: v1_21_R1
+    file_suffix: сб_олд_1
+    server: 'skyblock_1_21$'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: [ 'legendary', 'forbidden' ]
+    shardite_costs:
+        common: 20
+        uncommon: 50
+        epic: 100
+        exotic: 150
+        legendary: 300
+        forbidden: 500
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAHcHJvZmlsZQsAAmlkAAAABKJvI3XP+16SuKA75X6nn48JAApwcm9wZXJ0aWVzCgAAAAEIAARuYW1lAAh0ZXh0dXJlcwgABXZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAA'
+    boss_difficulties:
+        health:
+            0: 0
+            1: 250
+            2: 500
+            3: 1000
+            4: 3000
+            5: 6000
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 5
+            3: 20
+            4: 40
+            5: 60
+            6: 99999
+
+21sbr:
+    mode_name: Skyblock RPG 1.21
+    content_start: skyblock_rpg_
+    message_start: коллекция.скайблок.рпг.
+    case_start: SkyBlock_RPG_
+    version: "1.21"
+    db_version: v1_21_R1
+    file_suffix: сб_рпг
+    server: 'skyblock-shard.*'
+    shardite_allow_bosses: False
+    shardite_buy_whitelist: [ 'exotic', 'legendary', 'forbidden' ]
+    shardite_costs:
+        common: 2
+        uncommon: 5
+        epic: 10
+        exotic: 15
+        legendary: 30
+        forbidden: 50
+        boss_item: -1
+        bundle_item: -1
+    default_icon: 'items:\n- player_head:0:1:none:none:none:tags=CgAACgAHcHJvZmlsZQsAAmlkAAAABKJvI3XP+16SuKA75X6nn48JAApwcm9wZXJ0aWVzCgAAAAEIAARuYW1lAAh0ZXh0dXJlcwgABXZhbHVlAKxlM1JsZUhSMWNtVnpPbnRUUzBsT09udDFjbXc2SW1oMGRIQTZMeTkwWlhoMGRYSmxjeTV0YVc1bFkzSmhablF1Ym1WMEwzUmxlSFIxY21Vdk1XVTNOamczTmpKalpXSXdZelE1TURCak5HUmpaVGc1TTJGak9EQTRNall5TlRaa1pqUXlOVGd6TmpkbE5tWTVNMlE1TkRNMVlUQXdNVEZqTmpJM015SjlmWDA9AAAA'
+    boss_difficulties:
+        health:
+            0: 0
+            1: 100
+            2: 250
+            3: 500
+            4: 750
+            5: 1500
+            6: 99999
+        attack:
+            0: 0
+            1: 1
+            2: 7
+            3: 10
+            4: 15
+            5: 20
+            6: 99999

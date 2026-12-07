@@ -1,0 +1,14 @@
+common: §a
+uncommon: §e
+epic: §5
+exotic: §c
+legendary: §6
+forbidden: §4§l
+boss_item: §4§l
+bundle_item: §5§l
+
+enchant_color: §7
+negative_attribute: §c
+positive_attribute: §9
+
+lore_color_code: §e

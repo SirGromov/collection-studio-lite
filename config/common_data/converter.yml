@@ -1,0 +1,68 @@
+### ТОЛЬКО ДЛЯ СКРИПТА CONVERTER!
+
+common:
+  prevent_closing: False
+  ### Если True, при завершении конвертации,
+  ### окно консоли закрыто не будет.
+  force_attribute_pluses: True
+
+  ###### АВТОПОДСТАНОВКА ТРЕБОВАНИЙ ######
+  requirement_autoplace: True
+  ### Ставить ли автоматически требования
+  ### в мету при конвертации.
+  requirement_modes: [ '16sb', '21sbr' ]
+  ### Режимы, для которых будут совершаться
+  ### попытки проставить требования в мету
+
+  ###### АВТОПОДСТАНОВКА КАЧЕСТВА ######
+  quality_autoplace: True
+  ### Ставить ли автоматически обозначения
+  ### качества в мету при конвертации.
+  quality_modes: [ '16sv', '21sv' ]
+  ### Режимы, для которых будут совершаться попытки
+  ### проставить обозначения качества в мету
+  quality_rarities: [ 'forbidden', 'boss_item' ]
+  ### Редкости, для которых будет ставиться качество
+
+mlcp_to_release:
+  dual_mode: False
+  input_collection_name: '{#00B4FF>}❄ Зимняя коллекция{#A300E6<} &8(2026)'
+  output_collection_name: 'Зимняя Коллекция (2026)'
+  once:
+    input: 'projects/winter26_21sv.txt'
+    version: '21sv'
+    output: 'релиздок_зима26_сурв.xls'
+  dual:
+    input: ['projects/winter26_12.txt', 'projects/winter26_16sb.txt']
+    version: ['12', '16sb']
+    output: 'релиздок_зима26_сб.xls'
+
+form_to_mlcp:
+  input: 'tables/формы_сага26_сурв.xls'
+  version: '21sv'
+  collection_name: '&5♦ &dСага Тысячи Миров §8(2026)'
+  summary_items: 31
+  rarity_nums: [ 4,4,7,3,6,7,6 ]
+  output: 'сага26_сурв.txt'
+
+form_to_release:
+  input: 'tables/формы_сага26_сурв.xls'
+  version: '21sv'
+  collection_name: '&5♦ &dСага Тысячи Миров §8(2026)'
+  summary_items: 31
+  rarity_nums: [ 4,4,7,3,6,7,6 ]
+  output: 'релиздок_сага26_сурв.xls'
+
+release_to_mlcp:
+  input: 'tables/релиздок_сага26_сурв.xls'
+  input_collection_name: '&5♦ &dСага Тысячи Миров §8(2026)'
+  output_collection_name: 'Сага тысячи миров (2026)'
+  output: 'сага26_сурв.txt'
+  assets_next_column: False
+  summary_items: 31
+  rarity_nums: [ 4,4,7,3,6,7,6 ]
+
+sql_to_weblate:
+  input: 'зима26_сб_збт.sql'
+  output: 'зима26_сб_збт.json'
+  langs: ['eng', 'ua']

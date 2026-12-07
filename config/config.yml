@@ -1,0 +1,109 @@
+pathfinder_config: config/common_data/pathfinder.yml
+### Путь до конфига, в котором описаны пути
+### к дополнительным конфигам
+
+###### ГЛОБАЛЬНЫЕ НАСТРОЙКИ ######
+version: "21sv"
+### Версия игры. Принимает значения названий версий из modes.yml
+
+generate_case_prizes: True
+### Генерация запросов на создание кейсов
+generate_collection_data: True
+### Генерация запросов на добавление коллекции
+
+prevent_closing: True
+### Если True, при завершении компиляции,
+### окно консоли закрыто не будет.
+
+###### НАСТРОЙКИ КОЛЛЕКЦИИ ######
+#input_file: input/old_mass_input/2025/skyblock_blackmarket2025.txt
+input_file: input/projects/winter26_21sv.txt
+### Путь к файлу с коллекцией.
+### Плейсхолдер %m - имя режима из modes
+
+mass_compilations: False
+### Пытаться ли компилятору открыть несколько
+### файлов для последовательной работы
+
+### БАТТЛПАСС
+### mass_compilations_files: [input/2026/бп26_0_%m.txt, input/2026/бп26_1_%m.txt, input/2026/бп26_2_%m.txt, input/2026/бп26_3_%m.txt, input/2026/бп26_4_%m.txt]
+### СПИСОК КОЛЛЕКЦИЙ ОЛДА:
+mass_compilations_files: [input/old_mass_input/2017/newyear_old.txt,input/old_mass_input/2017/newyear.txt,input/old_mass_input/2017/blackmarket_old.txt,input/old_mass_input/2017/blackmarket.txt,input/old_mass_input/2017/spring_old.txt,input/old_mass_input/2017/spring.txt,input/old_mass_input/2017/summer_old.txt,input/old_mass_input/2017/summer.txt,input/old_mass_input/2017/autumn_old.txt,input/old_mass_input/2017/autumn.txt,input/old_mass_input/2017/halloween_old.txt,input/old_mass_input/2017/halloween.txt,input/old_mass_input/2017/winter_old.txt,input/old_mass_input/2017/winter.txt,input/old_mass_input/2018/Funday_old.txt,input/old_mass_input/2018/Funday.txt,input/old_mass_input/2018/Vesna2_old.txt,input/old_mass_input/2018/Vesna2.txt,input/old_mass_input/2018/summer2_old.txt,input/old_mass_input/2018/summer2.txt,input/old_mass_input/2018/blackmarket2018_old.txt,input/old_mass_input/2018/blackmarket2018.txt,input/old_mass_input/2018/autumn2018_old.txt,input/old_mass_input/2018/autumn2018.txt,input/old_mass_input/2018/school2018_old.txt,input/old_mass_input/2018/school2018.txt,input/old_mass_input/2018/Winter2018_old.txt,input/old_mass_input/2018/Winter2018.txt,input/old_mass_input/2019/newyear2019_old.txt,input/old_mass_input/2019/newyear2019.txt,input/old_mass_input/2019/BlackMarket2019.1_old.txt,input/old_mass_input/2019/BlackMarket2019.1.txt,input/old_mass_input/2019/Spring2019_old.txt,input/old_mass_input/2019/Spring2019.txt,input/old_mass_input/2019/summer_2019_1_old.txt,input/old_mass_input/2019/summer_2019_1.txt,input/old_mass_input/2019/BlackMarket2019.2_old.txt,input/old_mass_input/2019/BlackMarket2019.2.txt,input/old_mass_input/2019/autumn2019_old.txt,input/old_mass_input/2019/autumn2019.txt,input/old_mass_input/2019/school2019_old.txt,input/old_mass_input/2019/school2019.txt,input/old_mass_input/2019/anomaly_old.txt,input/old_mass_input/2019/anomaly.txt,input/old_mass_input/2019/halloween2019_old.txt,input/old_mass_input/2019/halloween2019.txt,input/old_mass_input/2020/may2020_old.txt,input/old_mass_input/2020/may2020.txt,input/old_mass_input/2020/summer2020_old.txt,input/old_mass_input/2020/summer2020.txt,input/old_mass_input/2020/autumn2020_old.txt,input/old_mass_input/2020/autumn2020.txt,input/old_mass_input/2020/halloween2020_old.txt,input/old_mass_input/2020/halloween2020.txt,input/old_mass_input/2020/winter2020_old.txt,input/old_mass_input/2020/winter2020.txt,input/old_mass_input/2021/Newyear2020_old.txt,input/old_mass_input/2021/Newyear2020.txt,input/old_mass_input/2021/spring2021_old.txt,input/old_mass_input/2021/spring2021.txt,input/old_mass_input/2021/april2021_old.txt,input/old_mass_input/2021/april2021.txt,input/old_mass_input/2021/summer2021_old.txt,input/old_mass_input/2021/summer2021.txt,input/old_mass_input/2021/Beach2021_old.txt,input/old_mass_input/2021/Beach2021.txt,input/old_mass_input/2021/autumn2021_old.txt,input/old_mass_input/2021/autumn2021.txt,input/old_mass_input/2021/school2021_old.txt,input/old_mass_input/2021/school2021.txt,input/old_mass_input/2021/winter2021_old.txt,input/old_mass_input/2021/winter2021.txt,input/old_mass_input/2022/newyear2022_old.txt,input/old_mass_input/2022/newyear2022.txt,input/old_mass_input/2022/spring2022_old.txt,input/old_mass_input/2022/spring2022.txt,input/old_mass_input/2022/revelation_old.txt,input/old_mass_input/2022/revelation.txt,input/old_mass_input/2022/Summer2022_old.txt,input/old_mass_input/2022/Summer2022.txt,input/old_mass_input/2022/ubiley2022.txt,input/old_mass_input/2022/ubiley2022_old.txt,input/old_mass_input/2022/anomaly2022.txt,input/old_mass_input/2022/anomaly2022_old.txt,input/old_mass_input/2022/BlackMarket2022_old.txt,input/old_mass_input/2022/BlackMarket2022.txt,input/old_mass_input/2022/autumn2022.txt,input/old_mass_input/2022/autumn2022_old.txt,input/old_mass_input/2022/halloween2022_old.txt,input/old_mass_input/2022/halloween2022.txt,input/old_mass_input/2022/winter2022_old.txt,input/old_mass_input/2022/winter2022.txt,input/old_mass_input/2023/newyear2023_old.txt,input/old_mass_input/2023/newyear2023.txt,input/old_mass_input/2023/spring2023_old.txt,input/old_mass_input/2023/spring2023.txt,input/old_mass_input/2023/space2023_old.txt,input/old_mass_input/2023/space2023.txt,input/old_mass_input/2023/Summer2023_old.txt,input/old_mass_input/2023/Summer2023.txt,input/old_mass_input/2023/anomaly2023_old.txt,input/old_mass_input/2023/anomaly2023.txt,input/old_mass_input/2023/autumn2023.txt,input/old_mass_input/2023/centuries_ancient.txt,input/old_mass_input/2023/blackmarket2023.txt,input/old_mass_input/2023/winter2023.txt,input/old_mass_input/2024/newyear2024.txt,input/old_mass_input/2024/spring2024.txt,input/old_mass_input/2024/april2024.txt,input/old_mass_input/2024/blackmarket2024.txt,input/old_mass_input/2024/summer2024.txt,input/old_mass_input/2024/centuries_medieval.txt,input/old_mass_input/2024/autumn2024.txt,input/old_mass_input/2024/skyblock_saga_thousand_worlds.txt,input/old_mass_input/2024/skyblock_winter2024.txt,input/old_mass_input/2025/skyblock_newyear2025.txt,input/old_mass_input/2025/skyblock_spring2025.txt,input/old_mass_input/2025/skyblock_centuries_modernity.txt,input/old_mass_input/2025/skyblock_blackmarket2025.txt,input/old_mass_input/2025/skyblock_summer2025.txt,input/old_mass_input/2025/skyblock_anomaly2025.txt,input/old_mass_input/2025/skyblock_eternity_battle.txt,input/old_mass_input/2025/skyblock_autumn2025.txt,input/old_mass_input/2025/skyblock_saga_thousand_worlds_2025.txt,input/old_mass_input/2025/skyblock_winter2025.txt,input/old_mass_input/2025/skyblock_centuries_future.txt,input/2026/весна26_сб_олд.txt,input/2026/поэма26_сб_олд.txt,input/2026/чр26_сб_олд.txt,input/2026/лето26_сб_олд.txt,input/2026/вареп+_сб_олд.txt,input/2026/битва26_сб_олд.txt,input/2026/осень26_сб_олд.txt,input/2026/сага26_сб_олд.txt]
+### СПИСОК КОЛЛЕКЦИЙ РПГ:
+### mass_compilations_files: [input/rpg_mass_input/unfamiliar_chapter.txt,input/rpg_mass_input/skyblock_rpg_saga_thousand_worlds.txt,input/rpg_mass_input/skyblock_rpg_winter2024.txt,input/rpg_mass_input/skyblock_rpg_newyear2025.txt,input/rpg_mass_input/skyblock_rpg_spring2025.txt,input/rpg_mass_input/skyblock_rpg_centuries_modernity.txt,input/rpg_mass_input/skyblock_rpg_blackmarket2025.txt,input/rpg_mass_input/skyblock_rpg_summer2025.txt,input/rpg_mass_input/skyblock_rpg_eternity_battle.txt,input/rpg_mass_input/skyblock_rpg_anomaly2025.txt,input/rpg_mass_input/skyblock_rpg_autumn2025.txt,input/rpg_mass_input/skyblock_rpg_saga_thousand_worlds_2025.txt,input/2025/зима25_сб_рпг.txt,input/2025/века25_сб_рпг.txt,input/2026/весна26_сб_рпг.txt,input/2026/поэма26_сб_рпг.txt,input/2026/чр26_сб_рпг.txt,input/2026/лето26_сб_рпг.txt,input/2026/вареп+_сб_рпг.txt,input/2026/битва26_сб_рпг.txt,input/2026/осень26_сб_рпг.txt,input/2026/сага26_сб_рпг.txt]
+### СПИСОК КОЛЛЕКЦИЙ СУРВА:
+### mass_compilations_files: [input/surv_mass_input/survival_winter2023.txt,input/surv_mass_input/survival_special.txt,input/surv_mass_input/survival_blackmarket2024.txt,input/surv_mass_input/survival_spring2024.txt,input/surv_mass_input/survival_april2024.txt,input/surv_mass_input/survival_summer2024.txt,input/surv_mass_input/survival_heroic2024.txt,input/surv_mass_input/survival_autumn2024.txt,input/surv_mass_input/survival_digital2024.txt,input/surv_mass_input/survival_winter2024.txt,input/surv_mass_input/survival_newyear2025.txt,input/surv_mass_input/survival_blackmarket2025.txt,input/surv_mass_input/survival_spring2025.txt,input/surv_mass_input/survival_space2025.txt,input/surv_mass_input/survival_summer2025.txt,input/surv_mass_input/survival_chronicles.txt,input/surv_mass_input/survival_archives.txt,input/surv_mass_input/survival_autumn2025.txt,input/surv_mass_input/survival_saga_thousand_worlds_2025.txt,input/surv_mass_input/survival_winter2025.txt,input/surv_mass_input/survival_newyear2026.txt,input/surv_mass_input/survival_blackmarket2026.txt,input/surv_mass_input/survival_spring2026.txt,input/2026/архивы26_сурв.txt,input/2026/лето26_сурв.txt,input/2026/герои26_сурв.txt,input/2026/осень26_сурв.txt,input/2026/сага26_сурв.txt]
+### Перечень файлов через запятую
+### для последовательной работы
+### Поддерживает плейсхолдер %m
+
+### Дефолтные обозначения, если у коллекции
+### не заполнены Collection Properties (что
+### рекомендуется заполнять, на всякий случай)
+content_key_prefix: centuries_future_
+content_prefix: centuries_future_
+### Начало ключа контента для БД.
+message_key_prefix: сквозь_века.будущее.
+lore_prefix: сквозь_века.будущее.
+### Начало ключа сообщения для БД.
+auction_collection_name: centuries_modernity
+auction_name: centuries_modernity
+### Имя коллекции для тэга аукциона.
+year: "2025"
+### Год коллекций. Используется в тэге аукциона.
+case_name: CenturiesFuture
+### Имя кейса для БД
+has_rerun_mark: False
+rerun_mark: False
+auction_rerun_mark: False
+meta_number: 999
+lore_color: §6
+### Ставить ли в ключ сообщения, контента и
+### в описание Р-отметку
+use_default_key_startings: True
+default_key_startings: True
+### Использовать ли начала ключей по умолчанию.
+### Если True, то в ключах пишется только коллекция,
+### без обозначения режима.
+shardite_collection_multiplier: 1.0
+
+###### ПОВЕДЕНИЕ КОМПИЛЯТОРА ######
+attack_speed_autocount: True
+### Если даны удары в секунду, они будут автоматически переведены
+### в скорость атаки для игры.
+### Примечание: работает только для главной руки
+### НЕ ЗАБЫВАТЬ ПРО ПЛЮСЫ!!!!!!
+
+rerun_mark_key: _new
+### Обозначение Р-отметки в ключах
+### контента и сообщения
+
+output_years_directories: True
+### После компиляции коллекция сохранится
+### в папку своего года в /output.
+### Полезно при массовых компиляциях
+
+output_versions_directories: True
+### После компиляции коллекция сохранится
+### в папку своего года в /output.
+### Полезно при массовых компиляциях
+
+zero_error_tolerance: True
+### Если True, то при возникновении ошибки, программа
+### вылетит, а не пропустит предмет. Для консольного
+### использования лучше ещё включить prevent_closing.
+
+###### ВЫРАВНИВАНИЕ ОПИСАНИЙ ######
+lore_line_justification: False
+### Выравнивание строк описания по символам
+
+lore_line_limit: 30
+### Длинна строки описания
+
+lore_line_dispersion: 6
+### Количество символов, которого при выравнивании
+### может не хватать до лимита для переноса строки
+
+lore_variate_dispersion: True
+### При выравнивании будет выбрана та дисперсия,
+### которая приводит к наиболее гладкому результату.

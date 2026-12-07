@@ -1,0 +1,977 @@
+циклический командный блок: COMMAND_REPEATING
+цепной командный блок: COMMAND_CHAIN
+пустой блок: STRUCTURE_VOID
+барьер: BARRIER
+
+камень: stone
+гранит: stone 1
+полированный гранит: stone 2
+диорит: stone 3
+полированный диорит: stone 4
+андезит: stone 5
+полированный андезит: stone 6
+краснит: stone 1
+полированный краснит: stone 2
+белит: stone 3
+полированный белит: stone 4
+серит: stone 5
+полированный серит: stone 6
+дёрн: grass
+дерн: grass
+блок травы: grass
+земля: dirt
+грязь: dirt
+каменистая земля: dirt 1
+подзол: dirt 2
+булыжник: cobblestone
+дубовые доски: planks
+еловые доски: planks 1
+берёзовые доски: planks 2
+березовые доски: planks 2
+доски из тропического дерева: planks 3
+акациевые доски: planks 4
+доски из тёмного дуба: planks 5
+доски из темного дуба: planks 5
+саженец дуба: sapling
+дубовый саженец: sapling
+еловый саженец: sapling 1
+саженец ели: sapling 1
+саженец берёзы: sapling 2
+саженец березы: sapling 2
+берёзовый саженец: sapling 2
+березовый саженец: sapling 2
+тропический саженец: sapling 3
+саженец тропического дерева: sapling 3
+саженец акации: sapling 4
+акациевый саженец: sapling 4
+саженец тёмного дуба: sapling 5
+саженец темного дуба: sapling 5
+песок: sand
+красный песок: sand 1
+гравий: gravel
+золотая руда: gold_ore
+железная руда: iron_ore
+каменный уголь: coal_ore
+угольная руда: coal_ore
+дуб: log
+дубовое бревно: log
+ель: log 1
+еловое бревно: log 1
+берёза: log 2
+береза: log 2
+берёзовое бревно: log 2
+березовое бревно: log 2
+тропическое дерево: log 3
+тропическое бревно: log 3
+бревно тропического дерева: log 3
+дубовые листья: leaves
+дубовая листва: leaves
+листва дуба: leaves
+листья дуба: leaves
+хвоя: leaves 1
+сосновые листья: leaves 1
+берёзовые листья: leaves 2
+березовые листья: leaves 2
+берёзовая листва: leaves 2
+березовая листва: leaves 2
+листья берёзы: leaves 2
+листья березы: leaves 2
+листва берёзы: leaves 2
+листва березы: leaves 2
+листья тропического дерева: leaves 3
+листва тропического дерева: leaves 3
+тропические листья: leaves 3
+тропическая листва: leaves 3
+губка: sponge
+сухая губка: sponge
+мокрая губка: sponge 1
+влажная губка: sponge 1
+стекло: glass
+лазуритовая руда: lapis_ore
+лазуритовый блок: lapis_block
+раздатчик: dispenser
+песчаник: sandstone
+резной песчаник: sandstone 1
+гладкий песчаник: sandstone 2
+нотный блок: note_block
+энергорельсы: powered_rail
+рельсы с датчиком: detector_rail
+липкий поршень: sticky_piston
+паутина: web
+трава: tallgrass
+папоротник: tallgrass 2
+мёртвый куст: deadbush
+мертвый куст: deadbush
+поршень: piston
+белая шерсть: wool
+оранжевая шерсть: wool 1
+пурпурная шерсть: wool 2
+голубая шерсть: wool 3
+жёлтая шерсть: wool 4
+желтая шерсть: wool 4
+лаймовая шерсть: wool 5
+розовая шерсть: wool 6
+серая шерсть: wool 7
+светло-серая шерсть: wool 8
+бирюзовая шерсть: wool 9
+фиолетовая шерсть: wool 10
+синяя шерсть: wool 11
+коричневая шерсть: wool 12
+зелёная шерсть: wool 13
+зеленая шерсть: wool 13
+красная шерсть: wool 14
+чёрная шерсть: wool 15
+черная шерсть: wool 15
+одуванчик: yellow_flower
+мак: red_flower
+синяя орхидея: red_flower 1
+лук-батун: red_flower 2
+хаустония серая: red_flower 3
+голубой василёк: red_flower 3
+голубой василек: red_flower 3
+красный тюльпан: red_flower 4
+оранжевый тюльпан: red_flower 5
+белый тюльпан: red_flower 6
+розовый тюльпан: red_flower 7
+ромашка: red_flower 8
+коричневый гриб: brown_mushroom
+красный гриб: red_mushroom
+золотой блок: gold_block
+железный блок: iron_block
+каменная плита: stone_slab
+песчаниковая плита: stone_slab 1
+булыжная плита: stone_slab 3
+кирпичная плита: stone_slab 4
+плита из каменного кирпича: stone_slab 5
+незеритовая плита: stone_slab 6
+кварцевая плита: stone_slab 7
+кирпичи: bricks
+кирпичный блок: bricks
+блок кирпичей: bricks
+динамит: tnt
+книжная полка: bookshelf
+замшелый булыжник: mossy_cobblestone
+обсидиан: obsidian
+факел: torch
+дубовые ступеньки: oak_stairs
+сундук: chest
+алмазная руда: diamond_ore
+алмазный блок: diamond_block
+верстак: crafting_table
+печь: furnace
+печка: furnace
+лестница: ladder
+рельсы: rail
+булыжные ступеньки: cobblestone_stairs
+рычаг: lever
+каменная нажимная плита: stone_pressure_plate
+деревянная нажимная плита: wooden_pressure_plate
+дубовая нажимная плита: wooden_pressure_plate
+редстоуновая руда: redstone_ore
+редстоуновый факел: redstone_torch
+красный факел: redstone_torch
+каменная кнопка: stone_button
+снег: snow_layer
+снежный ковёр: snow_layer
+снежный ковер: snow_layer
+лёд: ice
+лед: ice
+блок снега: snow
+кактус: cactus
+глина: clay
+блок глины: clay
+проигрыватель: jukebox
+дубовый забор: fence
+тыква: pumpkin
+незерак: netherrack
+адский камень: netherrack
+песок душ: soul_sand
+светокамень: glowstone
+глоустоун: glowstone
+светильник джека: lit_pumpkin
+светящаяся тыква: lit_pumpkin
+белое стекло: stained_glass
+оранжевое стекло: stained_glass 1
+пурпурное стекло: stained_glass 2
+голубое стекло: stained_glass 3
+жёлтое стекло: stained_glass 4
+желтое стекло: stained_glass 4
+лаймовое стекло: stained_glass 5
+розовое стекло: stained_glass 6
+серое стекло: stained_glass 7
+светло-серое стекло: stained_glass 8
+бирюзовое стекло: stained_glass 9
+фиолетовое стекло: stained_glass 10
+синее стекло: stained_glass 11
+коричневое стекло: stained_glass 12
+зелёное стекло: stained_glass 13
+зеленое стекло: stained_glass 13
+красное стекло: stained_glass 14
+чёрное стекло: stained_glass 15
+черное стекло: stained_glass 15
+дубовый люк: trapdoor
+заражённый камень: monster_egg
+заражённый булыжник: monster_egg 1
+заражённые каменные кирпичи: monster_egg 2
+заражённые замшелые каменные кирпичи: monster_egg 3
+заражённый потрескавшийся каменный кирпич: monster_egg 4
+заражённые резные каменные кирпичи: monster_egg 5
+зараженный камень: monster_egg
+зараженный булыжник: monster_egg 1
+зараженные каменные кирпичи: monster_egg 2
+зараженные замшелые каменные кирпичи: monster_egg 3
+зараженный потрескавшийся каменный кирпич: monster_egg 4
+зараженные резные каменные кирпичи: monster_egg 5
+каменные кирпичи: stonebrick
+замшелые каменные кирпичи: stonebrick 1
+потрескавшиеся каменные кирпичи: stonebrick 2
+резные каменные кирпичи: stonebrick 3
+блок красного гриба: red_mushroom_block
+блок коричневого гриба: brown_mushroom_block
+железные прутья: iron_bars
+стеклянная панель: glass_pane
+арбуз: melon_block
+лианы: vine
+лиана: vine
+лоза: vine
+лозы: vine
+дубовая калитка: fence_gate
+кирпичные ступеньки: brick_stairs
+ступеньки из каменного кирпича: stone_brick_stairs
+мицелий: mycelium
+кувшинка: waterlily
+незеритовые кирпичи: nether_brick
+незерские кирпичи: nether_brick
+адские кирпичи: nether_brick
+блок незеритовых кирпичей: nether_brick
+блок незерских кирпичей: nether_brick
+блок адских кирпичей: nether_brick
+незеритовый забор: nether_brick_fence
+незерский забор: nether_brick_fence
+адский забор: nether_brick_fence
+незеритовые ступеньки: nether_brick_stairs
+незерские ступеньки: nether_brick_stairs
+адские ступеньки: nether_brick_stairs
+ступеньки из адских кирпичей: nether_brick_stairs
+ступеньки из незеритовых кирпичей: nether_brick_stairs
+ступеньки из незерских кирпичей: nether_brick_stairs
+ступеньки из адского кирпича: nether_brick_stairs
+ступеньки из незеритового кирпича: nether_brick_stairs
+ступеньки из незерского кирпича: nether_brick_stairs
+чародейский стол: enchanting_table
+стол зачарования: enchanting_table
+стол для зачарования: enchanting_table
+эндерняк: end_stone
+камень края: end_stone
+редстоуновый фонарь: redstone_lamp
+красный фонарь: redstone_lamp
+дубовая плита: wooden_slab
+еловая плита: wooden_slab 1
+берёзовая плита: wooden_slab 2
+березовая плита: wooden_slab 2
+плита из тропического дерева: wooden_slab 3
+акациевая плита: wooden_slab 4
+плита из тёмного дуба: wooden_slab 5
+плита из темного дуба: wooden_slab 5
+песчаниковые ступеньки: sandstone_stairs
+изумрудная руда: emerald_ore
+эндер-сундук: ender_chest
+эндер сундук: ender_chest
+сундук края: ender_chest
+крюк: tripwire_hook
+изумрудный блок: emerald_block
+еловые ступеньки: spruce_stairs
+берёзовые ступеньки: birch_stairs
+березовые ступеньки: birch_stairs
+ступеньки из тропического дерева: jungle_stairs
+маяк: beacon
+булыжная ограда: cobblestone_wall
+замшелая булыжная ограда: mossy_cobblestone_wall 1
+дубовая кнопка: wooden_button
+наковальня: anvil
+повреждённая наковальня: anvil 1
+поврежденная наковальня: anvil 1
+разбитая наковальня: anvil 2
+сундук-ловушка: trapped_chest
+весовая пластина: light_weighted_pressure_plate
+большегрузная весовая пластина: heavy_weighted_pressure_plate
+датчик дневного света: daylight_detector
+сенсор дневного света: daylight_detector
+редстоуновый блок: redstone_block
+кварцевая руда: quartz_ore
+незер-кварцевая руда: quartz_ore
+руда кварца: quartz_ore
+руда адского кварца: quartz_ore
+руда незер-кварца: quartz_ore
+воронка: hopper
+кварцевый блок: quartz_block
+блок кварца: quartz_block
+блок адского кварца: quartz_block
+блок незер-кварца: quartz_block
+резной кварцевый блок: quartz_block 1
+кварцевая колонна: quartz_block 2
+кварцевые ступеньки: quartz_stairs
+ступеньки из кварца: quartz_stairs
+ступеньки из незер-кварца: quartz_stairs
+ступеньки из адского кварца: quartz_stairs
+активирующие рельсы: activator_rail
+выбрасыватель: dropper
+белая керамика: stained_hardened_clay
+оранжевая керамика: stained_hardened_clay 1
+пурпурная керамика: stained_hardened_clay 2
+голубая керамика: stained_hardened_clay 3
+жёлтая керамика: stained_hardened_clay 4
+желтая керамика: stained_hardened_clay 4
+лаймовая керамика: stained_hardened_clay 5
+розовая керамика: stained_hardened_clay 6
+серая керамика: stained_hardened_clay 7
+светло-серая керамика: stained_hardened_clay 8
+бирюзовая керамика: stained_hardened_clay 9
+фиолетовая керамика: stained_hardened_clay 10
+синяя керамика: stained_hardened_clay 11
+коричневая керамика: stained_hardened_clay 12
+зелёная керамика: stained_hardened_clay 13
+зеленая керамика: stained_hardened_clay 13
+красная керамика: stained_hardened_clay 14
+чёрная керамика: stained_hardened_clay 15
+черная керамика: stained_hardened_clay 15
+белая стеклянная панель: stained_glass_pane
+оранжевая стеклянная панель: stained_glass_pane 1
+пурпурная стеклянная панель: stained_glass_pane 2
+голубая стеклянная панель: stained_glass_pane 3
+жёлтая стеклянная панель: stained_glass_pane 4
+желтая стеклянная панель: stained_glass_pane 4
+лаймовая стеклянная панель: stained_glass_pane 5
+розовая стеклянная панель: stained_glass_pane 6
+серая стеклянная панель: stained_glass_pane 7
+светло-серая стеклянная панель: stained_glass_pane 8
+бирюзовая стеклянная панель: stained_glass_pane 9
+фиолетовая стеклянная панель: stained_glass_pane 10
+синяя стеклянная панель: stained_glass_pane 11
+коричневая стеклянная панель: stained_glass_pane 12
+зелёная стеклянная панель: stained_glass_pane 13
+зеленая стеклянная панель: stained_glass_pane 13
+красная стеклянная панель: stained_glass_pane 14
+чёрная стеклянная панель: stained_glass_pane 15
+черная стеклянная панель: stained_glass_pane 15
+листья акации: leaves2
+листья тёмного дуба: leaves2 1
+листья темного дуба: leaves2 1
+акациевое бревно: log2
+бревно тёмного дуба: log2 1
+бревно темного дуба: log2 1
+акациевые ступеньки: acacia_stairs
+ступеньки из тёмного дуба: dark_oak_stairs
+ступеньки из темного дуба: dark_oak_stairs
+блок слизи: slime
+слизь: slime
+железный люк: iron_trapdoor
+призмарин: prismarine
+призмариновые кирпичи: prismarine 1
+тёмный призмарин: prismarine 2
+темный призмарин: prismarine 2
+морской фонарь: sea_lantern
+сноп сена: hay_block
+блок сена: hay_block
+блок пшеницы: hay_block
+стог сена: hay_block
+белый ковёр: carpet
+оранжевый ковёр: carpet 1
+пурпурный ковёр: carpet 2
+голубой ковёр: carpet 3
+жёлтый ковёр: carpet 4
+желтый ковёр: carpet 4
+лаймовый ковёр: carpet 5
+розовый ковёр: carpet 6
+серый ковёр: carpet 7
+светло-серый ковёр: carpet 8
+бирюзовый ковёр: carpet 9
+фиолетовый ковёр: carpet 10
+синий ковёр: carpet 11
+коричневый ковёр: carpet 12
+зелёный ковёр: carpet 13
+зеленый ковёр: carpet 13
+красный ковёр: carpet 14
+чёрный ковёр: carpet 15
+черный ковёр: carpet 15
+белый ковер: carpet
+оранжевый ковер: carpet 1
+пурпурный ковер: carpet 2
+голубой ковер: carpet 3
+жёлтый ковер: carpet 4
+желтый ковер: carpet 4
+лаймовый ковер: carpet 5
+розовый ковер: carpet 6
+серый ковер: carpet 7
+светло-серый ковер: carpet 8
+бирюзовый ковер: carpet 9
+фиолетовый ковер: carpet 10
+синий ковер: carpet 11
+коричневый ковер: carpet 12
+зелёный ковер: carpet 13
+зеленый ковер: carpet 13
+красный ковер: carpet 14
+чёрный ковер: carpet 15
+черный ковер: carpet 15
+терракотта: terracotta
+терракота: terracotta
+угольный блок: coal_block
+плотный лёд: packed_ice
+плотный лед: packed_ice
+подсолнух: double_plant
+сирень: double_plant
+высокая трава: double_plant 2
+раскидистый папоротник: double_plant 3
+розовый куст: double_plant 4
+пион: double_plant 5
+красный песчаник: red_sandstone
+резной красный песчаник: red_sandstone 1
+гладкий красный песчаник: red_sandstone 2
+ступеньки из красного песчаника: red_sandstone_stairs
+плита из красного песчаника: stone_slab2
+еловая калитка: spruce_fence_gate
+берёзовая калитка: birch_fence_gate
+березовая калитка: birch_fence_gate
+калитка из тропического дерева: jungle_fence_gate
+калитка из тёмного дуба: dark_oak_fence_gate
+калитка из темного дуба: dark_oak_fence_gate
+акациевая калитка: acacia_fence_gate
+еловый забор: spruce_fence
+берёзовый забор: birch_fence
+березовый забор: birch_fence
+забор из тропического дерева: jungle_fence
+забор из тёмного дуба: dark_oak_fence
+забор из темного дуба: dark_oak_fence
+акациевый забор: acacia_fence
+стержень энда: end_rod
+стержень края: end_rod
+хорус: chorus_plant
+цветок хоруса: chorus_flower
+пурпур: purpur_block
+пурпурный блок: purpur_block
+блок пурпура: purpur_block
+пурпуровый пилон: purpur_pillar
+пурпуровая колонна: purpur_pillar
+колонна из пурпура: purpur_pillar
+пурпуровые ступеньки: purpur_stairs
+ступеньки из пурпура: purpur_stairs
+пурпуровая плита: purpur_slab
+плита из пурпура: purpur_slab
+эндерняковые кирпичи: end_bricks
+кирпичи края: end_bricks
+кирпичи из эндерняка: end_bricks
+магма: magma
+магмовый блок: magma
+блок магмы: magma
+блок незерского нароста: nether_wart_block
+блок адского нароста: nether_wart_block
+красные незерские кирпичи: red_nether_bricks
+красный незерский кирпич: red_nether_bricks
+красный незеритовый кирпич: red_nether_bricks
+красный кирпич незера: red_nether_bricks
+красные незеритовые кирпичи: red_nether_bricks
+красные адские кирпичи: red_nether_bricks
+красный адский кирпич: red_nether_bricks
+костный блок: bone_block
+блок из костной муки: bone_block
+блок костной муки: bone_block
+наблюдатель: observer
+белый шалкеровый ящик: white_shulker_box
+оранжевый шалкеровый ящик: orange_shulker_box
+пурпурный шалкеровый ящик: magenta_shulker_box
+голубой шалкеровый ящик: light_blue_shulker_box
+жёлтый шалкеровый ящик: yellow_shulker_box
+желтый шалкеровый ящик: yellow_shulker_box
+лаймовый шалкеровый ящик: lime_shulker_box
+розовый шалкеровый ящик: pink_shulker_box
+серый шалкеровый ящик: gray_shulker_box
+светло-серый шалкеровый ящик: light_gray_shulker_box
+бирюзовый шалкеровый ящик: cyan_shulker_box
+фиолетовый шалкеровый ящик: purple_shulker_box
+синий шалкеровый ящик: blue_shulker_box
+коричневый шалкеровый ящик: brown_shulker_box
+зелёный шалкеровый ящик: green_shulker_box
+зеленый шалкеровый ящик: green_shulker_box
+красный шалкеровый ящик: red_shulker_box
+чёрный шалкеровый ящик: black_shulker_box
+черный шалкеровый ящик: black_shulker_box
+белый шалкер: white_shulker_box
+оранжевый шалкер: orange_shulker_box
+пурпурный шалкер: magenta_shulker_box
+голубой шалкер: light_blue_shulker_box
+жёлтый шалкер: yellow_shulker_box
+желтый шалкер: yellow_shulker_box
+лаймовый шалкер: lime_shulker_box
+розовый шалкер: pink_shulker_box
+серый шалкер: gray_shulker_box
+светло-серый шалкер: light_gray_shulker_box
+бирюзовый шалкер: cyan_shulker_box
+фиолетовый шалкер: purple_shulker_box
+синий шалкер: blue_shulker_box
+коричневый шалкер: brown_shulker_box
+зелёный шалкер: green_shulker_box
+зеленый шалкер: green_shulker_box
+красный шалкер: red_shulker_box
+чёрный шалкер: black_shulker_box
+черный шалкер: black_shulker_box
+белая глазурованная керамика: white_glazed_terracotta
+оранжевая глазурованная керамика: orange_glazed_terracotta
+пурпурная глазурованная керамика: magenta_glazed_terracotta
+голубая глазурованная керамика: light_blue_glazed_terracotta
+жёлтая глазурованная керамика: yellow_glazed_terracotta
+желтая глазурованная керамика: yellow_glazed_terracotta
+лаймовая глазурованная керамика: lime_glazed_terracotta
+розовая глазурованная керамика: pink_glazed_terracotta
+серая глазурованная керамика: gray_glazed_terracotta
+светло-серая глазурованная керамика: light_gray_glazed_terracotta
+бирюзовая глазурованная керамика: cyan_glazed_terracotta
+фиолетовая глазурованная керамика: purple_glazed_terracotta
+синяя глазурованная керамика: blue_glazed_terracotta
+коричневая глазурованная керамика: brown_glazed_terracotta
+зелёная глазурованная керамика: green_glazed_terracotta
+зеленая глазурованная керамика: green_glazed_terracotta
+красная глазурованная керамика: red_glazed_terracotta
+чёрная глазурованная керамика: black_glazed_terracotta
+черная глазурованная керамика: black_glazed_terracotta
+белый бетон: concrete
+оранжевый бетон: concrete 1
+пурпурный бетон: concrete 2
+голубой бетон: concrete 3
+жёлтый бетон: concrete 4
+желтый бетон: concrete 4
+лаймовый бетон: concrete 5
+розовый бетон: concrete 6
+серый бетон: concrete 7
+светло-серый бетон: concrete 8
+бирюзовый бетон: concrete 9
+фиолетовый бетон: concrete 10
+синий бетон: concrete 11
+коричневый бетон: concrete 12
+зелёный бетон: concrete 13
+зеленый бетон: concrete 13
+красный бетон: concrete 14
+чёрный бетон: concrete 15
+черный бетон: concrete 15
+белый цемент: concrete_powder
+оранжевый цемент: orange_concrete_powder 1
+пурпурный цемент: magenta_concrete_powder 2
+голубой цемент: light_blue_concrete_powder 3
+жёлтый цемент: yellow_concrete_powder 4
+желтый цемент: yellow_concrete_powder 4
+лаймовый цемент: lime_concrete_powder 5
+розовый цемент: pink_concrete_powder 6
+серый цемент: gray_concrete_powder 7
+светло-серый цемент: light_gray_concrete_powder 8
+бирюзовый цемент: cyan_concrete_powder 9
+фиолетовый цемент: purple_concrete_powder 10
+синий цемент: blue_concrete_powder 11
+коричневый цемент: brown_concrete_powder 12
+зелёный цемент: green_concrete_powder 13
+зеленый цемент: green_concrete_powder 13
+красный цемент: red_concrete_powder 14
+чёрный цемент: black_concrete_powder 15
+черный цемент: black_concrete_powder 15
+железная лопата: iron_shovel
+железная кирка: iron_pickaxe
+железный топор: iron_axe
+огниво: flint_and_steel
+зажигалка: flint_and_steel
+кремень и кресало: flint_and_steel
+яблоко: apple
+лук: bow
+стрела: arrow
+уголь: coal
+древесный уголь: coal 1
+алмаз: diamond
+железный слиток: iron_ingot
+золотой слиток: gold_ingot
+железный меч: iron_sword
+деревянный меч: wooden_sword
+деревянная лопата: wooden_shovel
+деревянная кирка: wooden_pickaxe
+деревянный топор: wooden_axe
+каменный меч: stone_sword
+каменная лопата: stone_shovel
+каменная кирка: stone_pickaxe
+каменный топор: stone_axe
+алмазный меч: diamond_sword
+алмазная лопата: diamond_shovel
+алмазная кирка: diamond_pickaxe
+алмазный топор: diamond_axe
+палка: stick
+миска: bowl
+тарелка: bowl
+тушёные грибы: mushroom_stew
+тушеные грибы: mushroom_stew
+золотой меч: golden_sword
+золотая лопата: golden_shovel
+золотая кирка: golden_pickaxe
+золотой топор: golden_axe
+нить: string
+нитка: string
+перо: feather
+порох: gunpowder
+деревянная мотыга: wooden_hoe
+каменная мотыга: stone_hoe
+железная мотыга: iron_hoe
+алмазная мотыга: diamond_hoe
+золотая мотыга: golden_hoe
+семена пшеницы: wheat_seeds
+пшеница: wheat
+хлеб: bread
+кожаный шлем: leather_helmet
+кожаная куртка: leather_chestplate
+кожаный нагрудник: leather_chestplate
+кожаные штаны: leather_leggings
+кожаные поножи: leather_leggings
+кожаные ботинки: leather_boots
+койф: chainmail_helmet
+кольчужный шлем: chainmail_helmet
+кольчуга: chainmail_chestplate
+кольчужный нагрудник: chainmail_chestplate
+кольчужные поножи: chainmail_leggings
+кольчужные ботинки: chainmail_boots
+железный шлем: iron_helmet
+железный нагрудник: iron_chestplate
+железные поножи: iron_leggings
+железные ботинки: iron_boots
+алмазный шлем: diamond_helmet
+алмазный нагрудник: diamond_chestplate
+алмазные поножи: diamond_leggings
+алмазные ботинки: diamond_boots
+золотой шлем: golden_helmet
+золотой нагрудник: golden_chestplate
+золотые поножи: golden_leggings
+золотые ботинки: golden_boots
+кремень: flint
+сырая свинина: porkchop
+свинина: porkchop
+харам: porkchop
+жареная свинина: cooked_porkchop
+жареный харам: cooked_porkchop
+картина: painting
+золотое яблоко: golden_apple
+зачарованное золотое яблоко: golden_apple 1
+яблоко нотча: golden_apple 1
+табличка: sign
+дубовая табличка: sign
+дубовая дверь: wooden_door
+ведро: bucket
+пустое ведро: bucket
+ведро воды: water_bucket
+ведро лавы: lava_bucket
+вагонетка: minecart
+седло: saddle
+железная дверь: iron_door
+редстоуновая пыль: redstone
+редстоун: redstone
+красная пыль: redstone
+редолит: redstone
+снежок: snowball
+дубовая лодка: boat
+кожа: leather
+ведро молока: milk_bucket
+кирпич: brick
+комок глины: clay_ball
+шарик глины: clay_ball
+сахарный тростник: reeds
+бумага: paper
+книга: book
+сгусток слизи: slime_ball
+грузовая вагонетка: chest_minecart
+вагонетка с сундуком: chest_minecart
+самоходная вагонетка: furnace_minecart
+вагонетка с печкой: furnace_minecart
+яйцо: egg
+компас: compass
+удочка: fishing_rod
+часы: clock
+светокаменная пыль: glowstone_dust
+светопыль: glowstone_dust
+сырая треска: fish
+сырой лосось: fish 1
+рыба-клоун: fish 2
+тропическая рыба: fish 2
+иглобрюх: fish 3
+жареная треска: cooked_fish
+жареный лосось: cooked_fish 1
+чернильный мешок: dye
+красный краситель: dye 1
+зелёный краситель: dye 2
+зеленый краситель: dye 2
+какао-бобы: dye 3
+лазурит: dye 4
+фиолетовый краситель: dye 5
+бирюзовый краситель: dye 6
+светло-серый краситель: dye 7
+серый краситель: dye 8
+розовый краситель: dye 9
+лаймовый краситель: dye 10
+жёлтый краситель: dye 11
+желтый краситель: dye 11
+голубой краситель: dye 12
+пурпурный краситель: dye 13
+оранжевый краситель: dye 14
+костная мука: dye 15
+кость: bone
+сахар: sugar
+торт: cake
+белая кровать: bed
+оранжевая кровать: bed 1
+пурпурная кровать: bed 2
+голубая кровать: bed 3
+жёлтая кровать: bed 4
+желтая кровать: bed 4
+лаймовая кровать: bed 5
+розовая кровать: bed 6
+серая кровать: bed 7
+светло-серая кровать: bed 8
+бирюзовая кровать: bed 9
+фиолетовая кровать: bed 10
+синяя кровать: bed 11
+коричневая кровать: bed 12
+зелёная кровать: bed 13
+зеленая кровать: bed 13
+красная кровать: bed 14
+чёрная кровать: bed 15
+черная кровать: bed 15
+редстоуновый повторитель: repeater
+повторитель: repeater
+печенье: cookie
+ножницы: shears
+ломтик арбуза: melon
+семена тыквы: pumpkin_seeds
+тыквенные семена: pumpkin_seeds
+семена арбуза: melon_seeds
+арбузные семена: melon_seeds
+сырая говядина: beef
+говядина: beef
+стейк: cooked_beef
+жареная говядина: cooked_beef
+курятина: chicken
+курица: chicken
+сырая курятина: chicken
+сырая курица: chicken
+жареная курятина: cooked_chicken
+жареная курица: cooked_chicken
+гнилая плоть: rotten_flesh
+эндер-жемчуг: ender_pearl
+эндер жемчуг: ender_pearl
+жемчуг края: ender_pearl
+огненный стержень: blaze_rod
+огненный жезл: blaze_rod
+стержень ифрита: blaze_rod
+стержень блейза: blaze_rod
+жезл ифрита: blaze_rod
+жезл блейза: blaze_rod
+слеза гаста: ghast_tear
+кусочек золота: gold_nugget
+золотой самородок: gold_nugget
+золотой кусочек: gold_nugget
+незерский нарост: nether_wart
+нарост незера: nether_wart
+нарост из незера: nether_wart
+адский нарост: nether_wart
+бутылочка: glass_bottle
+пузырёк: glass_bottle
+пузырек: glass_bottle
+пустая бутылочка: glass_bottle
+пустой пузырёк: glass_bottle
+пустой пузырек: glass_bottle
+стеклянная бутылочка: glass_bottle
+стеклянный пузырёк: glass_bottle
+стеклянный пузырек: glass_bottle
+паучий глаз: spider_eye
+глаз паука: spider_eye
+маринованный паучий глаз: fermented_spider_eye
+маринованный глаз паука: fermented_spider_eye
+огненный порошок: blaze_powder
+порошок ифрита: blaze_powder
+порошок блейза: blaze_powder
+сгусток магмы: magma_cream
+зельеварка: brewing_stand
+варочная стойка: brewing_stand
+котёл: cauldron
+котел: cauldron
+котелок: cauldron
+око эндера: ender_eye
+око края: ender_eye
+сверкающий ломтик арбуза: speckled_melon
+сверкающий арбуз: speckled_melon
+яйцо призыва: spawn_egg
+яп: spawn_egg
+пузырёк опыта: experience_bottle
+пузырек опыта: experience_bottle
+огненный заряд: fire_charge
+огненный шар: fire_charge
+фаерболл: fire_charge
+фаербол: fire_charge
+книга и перо: writable_book
+завершённая книга: written_book
+завершенная книга: written_book
+изумруд: emerald
+рамка: item_frame
+цветочный горшок: flower_pot
+горшок: flower_pot
+морковь: carrot
+морковка: carrot
+картофель: potato
+картошка: potato
+печёный картофель: baked_potato
+печеный картофель: baked_potato
+печёная картошка: baked_potato
+печеная картошка: baked_potato
+жареный картофель: baked_potato
+жареная картошка: baked_potato
+ядовитый картофель: poisonous_potato
+ядовитая картошка: poisonous_potato
+гнилой картофель: poisonous_potato
+гнилая картошка: poisonous_potato
+чистая карта: map
+пустая карта: map
+карта: filled_map
+золотая морковь: golden_carrot
+золотая морковка: golden_carrot
+череп: skull
+череп визер-скелета: skull 1
+голова зомби: skull 2
+голова игрока: skull 3
+голова: skull 3
+голова крипера: skull 4
+голова дракона: skull 5
+удочка с морковкой: carrot_on_a_stick
+удочка с морковью: carrot_on_a_stick
+морковка на удочке: carrot_on_a_stick
+морковь на удочке: carrot_on_a_stick
+звезда незера: nether_star
+звезда ада: nether_star
+адская звезда: nether_star
+тыквенный пирог: pumpkin_pie
+пиротехническая звезда: firework_charge
+пиротехнический заряд: firework_charge
+чародейская книга: enchanted_book
+редстоуновый компаратор: comparator
+компаратор: comparator
+незерский кирпич: netherbrick
+адский кирпич: netherbrick
+незеритовый кирпич: netherbrick
+кварц: quartz
+незер-кварц: quartz
+адский кварц: quartz
+вагонетка с динамитом: tnt_minecart
+загрузочная вагонетка: hopper_minecart
+вагонетка с воронкой: hopper_minecart
+осколок призмарина: prismarine_shard
+призмариновый осколок: prismarine_shard
+кристалл призмарина: prismarine_crystals
+кристаллы призмарина: prismarine_crystals
+призмариновый кристалл: prismarine_crystals
+призмариновые кристаллы: prismarine_crystals
+сырая крольчатина: rabbit
+крольчатина: rabbit
+жареная крольчатина: cooked_rabbit
+тушёный кролик: rabbit_stew
+тушеный кролик: rabbit_stew
+кроличье рагу: rabbit_stew
+рагу из кролика: rabbit_stew
+кроличья лапка: rabbit_foot
+кроличья шкурка: rabbit_hide
+кроличья шкура: rabbit_hide
+стойка для брони: armor_stand
+железная конская броня: iron_horse_armor
+золотая конская броня: golden_horse_armor
+алмазная конская броня: diamond_horse_armor
+поводок: lead
+лассо: lead
+бирка: name_tag
+сырая баранина: mutton
+баранина: mutton
+жареная баранина: cooked_mutton
+белый флаг: banner 15
+оранжевый флаг: banner 14
+пурпурный флаг: banner 13
+голубой флаг: banner 12
+желтый флаг: banner 11
+жёлтый флаг: banner 11
+лаймовый флаг: banner 10
+розовый флаг: banner 9
+серый флаг: banner 8
+светло-серый флаг: banner 7
+бирюзовый флаг: banner 6
+фиолетовый флаг: banner 5
+синий флаг: banner 4
+коричневый флаг: banner 3
+зеленый флаг: banner 2
+зелёный флаг: banner 2
+красный флаг: banner 1
+черный флаг: banner
+чёрный флаг: banner
+кристалл энда: end_crystal
+кристалл края: end_crystal
+еловая дверь: spruce_door
+берёзовая дверь: birch_door
+березовая дверь: birch_door
+дверь из тропического дерева: jungle_door
+дверь из тропической древесины: jungle_door
+акациевая дверь: acacia_door
+дверь из тёмного дуба: dark_oak_door
+дверь из темного дуба: dark_oak_door
+плод хоруса: chorus_fruit
+прожаренный плод хоруса: chorus_fruit_popped
+жареный плод хоруса: chorus_fruit_popped
+свёкла: beetroot
+семена свёклы: beetroot_seeds
+свекольные семена: beetroot_seeds
+свекла: beetroot
+семена свеклы: beetroot_seeds
+свекольный суп: beetroot_soup
+суп из свеклы: beetroot_soup
+суп из свёклы: beetroot_soup
+борщ: beetroot_soup
+свекольник: beetroot_soup
+драконье дыхание: dragon_breath
+дыхание дракона: dragon_breath
+щит: shield
+элитры: elytra
+элитра: elytra
+еловая лодка: spruce_boat
+берёзовая лодка: birch_boat
+березовая лодка: birch_boat
+лодка из тропического дерева: jungle_boat
+лодка из тропической древесины: jungle_boat
+акациевая лодка: acacia_boat
+лодка из тёмного дуба: dark_oak_boat
+лодка из темного дуба: dark_oak_boat
+тотем бессмертия: totem_of_undying
+панцирь шалкера: shulker_shell
+кусочек железа: iron_nugget
+железный самородок: iron_nugget
+железный кусочек: iron_nugget
+пластинка 13: record_13
+пластинка cat: record_cat
+пластинка blocks: record_blocks
+пластинка chirp: record_chirp
+пластинка far: record_far
+пластинка mall: record_mall
+пластинка mellohi: record_mellohi
+пластинка stal: record_stal
+пластинка strad: record_strad
+пластинка ward: record_ward
+пластинка 11: record_11
+пластинка wait: record_wait
+фейерверк: fireworks
+пашня: farmland
+грядка: farmland
+тропа: grass_path
+тропинка: grass_path
+спектральная стрела: spectral_arrow
+стрела с эффектом: tipped_arrow
+обработанная стрела: tipped_arrow
+волшебная стрела: tipped_arrow
+стрела с зельем: tipped_arrow
+взрывное зелье: splash_potion
+туманное зелье: lingering_potion
+осадочное зелье: lingering_potion
+оседающее зелье: lingering_potion
+взвешенное зелье: lingering_potion
+зелье: potion

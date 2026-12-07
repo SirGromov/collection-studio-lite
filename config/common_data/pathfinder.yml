@@ -1,0 +1,27 @@
+###### ДОПОЛНИТЕЛЬНЫЕ КОНФИГИ ######\
+constants: config/common_data/constants.yml
+converter_config: config/common_data/converter.yml
+database_config: config/common_data/database.yml
+default_drops: config/common_data/default_drops.yml
+logging_config: config/common_data/logging.yml
+meta_config: config/common_data/meta.yml
+modes_config: config/common_data/modes.yml
+permissions_config: config/common_data/permissions.yml
+patterns_config: config/common_data/patterns.yml
+predefined_attributes_config: config/common_data/predefined_attributes.yml
+predefined_enchants_config: config/common_data/predefined_enchantments.yml
+rarity: config/common_data/rarity.yml
+
+###### КОНФИГИ СО ЗНАЧЕНИЯМИ ######
+attribute_icons: config/%VER%/attribute_icons.yml
+attributes: config/%VER%/attributes.yml
+color_scheme: config/%VER%/color_scheme.yml
+effects: config/%VER%/effects.yml
+enchants: config/%VER%/enchants.yml
+enchants_bukkit: config/%VER%/enchants-bukkit.yml
+items: config/%VER%/items.yml
+items_bukkit: config/%VER%/items-bukkit.yml
+lore_strings: config/%VER%/lore_strings.yml
+mobs: config/%VER%/mobs.yml
+tag_assignment: config/%VER%/tag_assignments.yml
+trims: config/%VER%/trims.yml

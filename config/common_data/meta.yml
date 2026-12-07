@@ -1,0 +1,145 @@
+### ФАЙЛ, В КОТОРОМ ОПИСАНЫ ОБОЗНАЧЕНИЯ
+### РАЗЛИЧНОЙ МЕТЫ. НЕ ТРОГАТЬ ВООБЩЕ,
+### ФАЙЛ ТОЛЬКО ДЛЯ СПРАВКИ!!!!!!
+
+replace_content_key: replace_content_key
+replace_message_key: replace_message_key
+weight: content_weight
+
+properties_start: COLLECTION PROPERTIES START
+### Обозначение начала блока свойств коллекции.
+### Полезно при последовательной работе
+properties_end: COLLECTION PROPERTIES END
+### Обозначение конца блока свойств коллекции.
+### Полезно при последовательной работе
+properties_returns: 2
+### Количество переносов строк после
+### конца блока свойств коллекции
+
+chained_item_assignment: "CHAINED ITEM"
+chained_item_key: "content_key"
+chained_item_items: "content_array"
+
+pregened_item_assignment: "PREGENED ITEM"
+pregened_item_content: "content_key"
+pregened_item_message: "message_key"
+pregened_item_snbt: "tags"
+pregened_item_text: "message"
+pregened_item_type: "item_type"
+pregened_item_rarity: "item_rarity"
+pregened_item_enchants: "item_enchants"
+
+requirements_assignment: требования
+requirements_assemble: "требования: %asm%"
+meta_rarity_assignment: мета
+
+quality_assignment: sqd
+### Указание на то, имеет ли предмет качество (ВЫЖИВАНИЕ)
+extended_mining_radius:
+- emr
+- радиус
+- диаметр
+### Указание увеличенного диаметра копания (ВЫЖИВАНИЕ)
+battle_pass_assignment:
+- бп
+- баттлпасс
+- боевой пропуск
+### Указание на то, можно ли положить предмет в сокровищницу (ВЫЖИВАНИЕ)
+
+hide_enchants:
+- спрятать зачарования
+- скрыть зачарования
+- спрятать чары
+- скрыть чары
+- -зачарования
+- -чары
+### Указание на то, спрятаны ли чары
+hide_attributes:
+- спрятать атрибуты
+- скрыть атрибуты
+- -атрибуты
+### Указание на то, спрятаны ли атрибуты
+hide_information:
+- спрятать информацию
+- скрыть информацию
+- -информация
+- -инфа
+### Указание на то, спрятана ли информация
+hide_dye:
+- спрятать краску
+- скрыть краску
+- спрятать краситель
+- скрыть краситель
+- спрятать цвет
+- скрыть цвет
+- -краска
+- -краситель
+- -цвет
+### Указание на то, спрятана ли краска
+
+banner: баннер
+head: голова
+firework: фейерверк
+
+effects: эффекты
+effect_duration: длительность
+effect_amplifier: сила
+
+mob_id: монстр
+mob_hp: хп
+mob_atk: атака
+mob_name: имя
+boss_assignment: босс
+boss_mainhand: главная рука
+boss_offhand: вторая рука
+boss_head: шлем
+boss_chest: нагрудник
+boss_legs: поножи
+boss_feet: ботинки
+boss_additional: дополнительно
+boss_equipment: экипировка
+drop_chance_splitter: -=-
+### Разделитель NBT и шансов дропа экипировки с боссов
+
+default_effect_duration: 9600
+default_effect_level: 0
+effect_section_splitter: '|'
+### Разделитель названия, уровня и времени эффектов
+
+book_author: автор
+book_generation: поколение
+book_pages: страницы
+book_page_splitter: (НОВАЯ СТРАНИЦА)
+### Разделитель страниц в NBT книг
+
+color_assignment: цвет
+
+stack_assignment: размер стака
+repair_assignment: чинится
+max_damage_assignment: максимальная прочность
+
+death_protection: защита от смерти
+death_protection_give_effects: дать эффекты
+death_protection_teleport: телепортация
+death_protection_clear_effects: снять эффекты
+death_protection_playsound: проиграть звук
+
+equippable: одевается
+equippable_slot: слот
+equippable_model: модель
+
+food: еда
+nutition: голод
+saturation: сытость
+food_asset_splitter: '|'
+
+trim: отделка
+trim_asset_separator: '|'
+
+resist_assignment: неуязвимость
+огонь: resist_fire
+взрыв: resist_explosion
+кактус: resist_cactus
+
+splitter: -=-=-=-
+### Разделитель предметов в файле input_file.

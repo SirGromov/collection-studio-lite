@@ -1,0 +1,126 @@
+mob_health: generic.max_health
+mob_attack: generic.attack_damage
+
+operation_0: add_value
+operation_1: add_multiplied_base
+
+к макс. хп: generic.max_health
+макс. хп: generic.max_health
+к хп: generic.max_health
+хп: generic.max_health
+здоровье: generic.max_health
+к здоровью: generic.max_health
+к максимальному здоровью: generic.max_health
+максимальное здоровье: generic.max_health
+к макс. здоровью: generic.max_health
+макс. здоровье: generic.max_health
+к макс.здоровью: generic.max_health
+макс.здоровье: generic.max_health
+к макс.хп: generic.max_health
+макс.хп: generic.max_health
+
+к урону: generic.attack_damage
+урона: generic.attack_damage
+урон: generic.attack_damage
+к атк: generic.attack_damage
+атк: generic.attack_damage
+
+к скорости: generic.movement_speed
+скорости: generic.movement_speed
+скорость: generic.movement_speed
+к спд: generic.movement_speed
+спд: generic.movement_speed
+
+к скорости атаки: generic.attack_speed
+скорости атаки: generic.attack_speed
+скорость атаки: generic.attack_speed
+к са: generic.attack_speed
+са: generic.attack_speed
+
+к броне: generic.armor
+брони: generic.armor
+броня: generic.armor
+к бр: generic.armor
+бр: generic.armor
+
+к твердости брони: generic.armor_toughness
+твердости брони: generic.armor_toughness
+твердость брони: generic.armor_toughness
+твердость: generic.armor_toughness
+к твёрдости брони: generic.armor_toughness
+твёрдости брони: generic.armor_toughness
+твёрдость брони: generic.armor_toughness
+твёрдость: generic.armor_toughness
+к тбр: generic.armor_toughness
+тбр: generic.armor_toughness
+
+к удаче: generic.luck
+удачи: generic.luck
+удача: generic.luck
+к везению: generic.luck
+везения: generic.luck
+везение: generic.luck
+к удч: generic.luck
+удч: generic.luck
+
+главная рука: mainhand
+в главной руке: mainhand
+когда в главной руке: mainhand
+ведущая рука: mainhand
+в ведущей руке: mainhand
+когда в ведущей руке: mainhand
+основная рука: mainhand
+в основной руке: mainhand
+когда в основной руке: mainhand
+правая рука: mainhand
+в правой руке: mainhand
+когда в правой руке: mainhand
+первая рука: mainhand
+в первой руке: mainhand
+когда в первой руке: mainhand
+
+вторая рука: offhand
+во второй руке: offhand
+когда во второй руке: offhand
+дополнительная рука: offhand
+в дополнительной руке: offhand
+когда в дополнительной руке: offhand
+второстепенная рука: offhand
+во второстепенной руке: offhand
+когда во второстепенной руке: offhand
+другая рука: offhand
+в другой руке: offhand
+когда в другой руке: offhand
+левая рука: offhand
+в левой руке: offhand
+когда в левой руке: offhand
+
+на голове: head
+когда на голове: head
+когда надето на голову: head
+когда одето на голову: head
+надето на голову: head
+одето на голову: head
+шлем: head
+
+надето: chest
+когда на теле: chest
+когда надето: chest
+когда одето: chest
+когда надето на тело: chest
+когда одето на тело: chest
+надето на тело: chest
+одето на тело: chest
+на теле: chest
+нагрудник: chest
+
+на ногах: legs
+когда на ногах: legs
+когда надето на ноги: legs
+когда одето на ноги: legs
+поножи: legs
+штаны: legs
+
+обуто: feet
+когда обуто: feet
+ботинки: feet
